@@ -1,0 +1,561 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="obstacle_world">
+    <physics name="1ms" type="ignored">
+      <max_step_size>0.004</max_step_size>
+      <real_time_factor>0.25</real_time_factor>
+    </physics>
+    <gravity>0 0 -9.81</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <spherical_coordinates>
+      <surface_model>EARTH_WGS84</surface_model>
+      <world_frame_orientation>ENU</world_frame_orientation>
+      <latitude_deg>47.397971057728974</latitude_deg>
+      <longitude_deg>8.546163739800146</longitude_deg>
+      <elevation>0</elevation>
+    </spherical_coordinates>
+    <atmosphere type="adiabatic" />
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+    <plugin filename="gz-sim-air-pressure-system" name="gz::sim::systems::AirPressure" />
+    <plugin filename="gz-sim-navsat-system" name="gz::sim::systems::NavSat" />
+    <plugin filename="gz-sim-magnetometer-system" name="gz::sim::systems::Magnetometer" />
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>.45 .45 .45 1</ambient>
+      <background>0.7 0.8 0.9 1</background>
+      <shadows>true</shadows>
+    </scene>
+    <light name="sun" type="directional">
+      <pose>0 0 12 0 0 0</pose>
+      <direction>-.4 .2 -1</direction>
+      <diffuse>.8 .8 .75 1</diffuse>
+      <cast_shadows>true</cast_shadows>
+    </light>
+    <model name="floor">
+      <static>true</static>
+      <pose>0 0 -0.1 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_30_20_0.2.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/tiles.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>30 20 0.2</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="back">
+      <static>true</static>
+      <pose>11 0 2.8 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.25_12_5.6.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.25 12 5.6</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="column_-3_-5">
+      <static>true</static>
+      <pose>-3 -5 2.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.45_0.45_4.8.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.45 0.45 4.8</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="bench_-3_-5">
+      <static>true</static>
+      <pose>-3 -3.5 0.45 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_1.6_0.55_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.6 0.55 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="column_2_-5">
+      <static>true</static>
+      <pose>2 -5 2.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.45_0.45_4.8.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.45 0.45 4.8</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="bench_2_-5">
+      <static>true</static>
+      <pose>2 -3.5 0.45 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_1.6_0.55_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.6 0.55 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="column_7_-5">
+      <static>true</static>
+      <pose>7 -5 2.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.45_0.45_4.8.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.45 0.45 4.8</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="bench_7_-5">
+      <static>true</static>
+      <pose>7 -3.5 0.45 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_1.6_0.55_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.6 0.55 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="column_-3_5">
+      <static>true</static>
+      <pose>-3 5 2.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.45_0.45_4.8.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.45 0.45 4.8</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="bench_-3_5">
+      <static>true</static>
+      <pose>-3 3.5 0.45 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_1.6_0.55_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.6 0.55 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="column_2_5">
+      <static>true</static>
+      <pose>2 5 2.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.45_0.45_4.8.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.45 0.45 4.8</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="bench_2_5">
+      <static>true</static>
+      <pose>2 3.5 0.45 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_1.6_0.55_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.6 0.55 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="column_7_5">
+      <static>true</static>
+      <pose>7 5 2.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.45_0.45_4.8.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/plaster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.45 0.45 4.8</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="bench_7_5">
+      <static>true</static>
+      <pose>7 3.5 0.45 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_1.6_0.55_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>1.6 0.55 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="display_target">
+      <static>true</static>
+      <pose>6.15 0 1.05 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.3_1.2_2.1.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/wood.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.3 1.2 2.1</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="display_art">
+      <static>true</static>
+      <pose>5.98 0 1.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_0.025_0.9_0.9_poster.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.75 0.75 0.7 1</ambient>
+            <diffuse>0.75 0.75 0.7 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>model://ai_scene_materials/materials/textures/poster.png</albedo_map>
+                <roughness>0.85</roughness>
+                <metalness>0</metalness>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>0.025 0.9 0.9</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+    <model name="balcony">
+      <static>true</static>
+      <pose>8 0 3.4 0 0 0</pose>
+      <link name="link">
+        <visual name="visual">
+          <geometry>
+            <mesh>
+              <uri>model://ai_scene_materials/meshes/box_2_10_0.15.obj</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.65 0.65 0.6 1</ambient>
+            <diffuse>0.65 0.65 0.6 1</diffuse>
+          </material>
+        </visual>
+        <collision name="collision">
+          <geometry>
+            <box>
+              <size>2 10 0.15</size>
+            </box>
+          </geometry>
+        </collision>
+      </link>
+    </model>
+  </world>
+</sdf>

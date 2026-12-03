@@ -1,0 +1,62 @@
+{
+  "checkpoint": {
+    "source": "da3",
+    "checkpoint": "depth-anything/DA3METRIC-LARGE",
+    "checkpoint_sha256": {
+      "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+    },
+    "torch_version": "2.14.1+cu130",
+    "device": "cuda",
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "total_memory": 6086262784,
+      "capability": [
+        8,
+        6
+      ]
+    },
+    "cuda_runtime": "13.0",
+    "torch_cpu_threads": 8,
+    "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+    "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+    "model_metadata": {
+      "kind": "da3",
+      "model": "DA3-metric-large",
+      "convention": "camera_z_m",
+      "calibration_size": [
+        640,
+        360
+      ],
+      "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+      "distortion_handling": "no_undistortion",
+      "metric3d_saturation_is_unknown": false
+    }
+  },
+  "configuration": {
+    "model": "DA3METRIC-LARGE",
+    "path": "unchanged original PNG wrapper",
+    "resolution": 504,
+    "precision": "official CUDA BF16 autocast",
+    "depth_units": "m optical Z",
+    "focal": "processed width times mean calibrated focal /300"
+  },
+  "dataset": "historical336",
+  "evaluated_frames": 336,
+  "metrics": {
+    "frames": 336,
+    "AbsRel": 0.4233825334287689,
+    "RMSE_m": 1.5869382151701903,
+    "signed_bias_m": -0.6162892895997923,
+    "near_ROI_over_050m": 0.16845967955524047,
+    "static_false_safe_215": 11,
+    "static_false_stop_215": 94,
+    "latency_percentiles_s": {
+      "p50": 0.1109595404996071,
+      "p95": 0.12337617574848991,
+      "p99": 0.13807033129996835
+    },
+    "mean_latency_s": 0.1125106682499704
+  },
+  "historical_max_abs_difference_m": 0.006683826446533203,
+  "timing_caveat": "Reproduction overlapped independent validation capture; compare latency using the isolated development grid instead."
+}

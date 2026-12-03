@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <world name="obstacle_world">
+    <physics name="1ms" type="ignored"><max_step_size>0.004</max_step_size><real_time_factor>0.25</real_time_factor></physics>
+    <gravity>0 0 -9.81</gravity>
+    
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <spherical_coordinates><surface_model>EARTH_WGS84</surface_model><world_frame_orientation>ENU</world_frame_orientation><latitude_deg>47.397971057728974</latitude_deg><longitude_deg>8.546163739800146</longitude_deg><elevation>0</elevation></spherical_coordinates>
+    <atmosphere type="adiabatic" />
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster" />
+    <plugin filename="gz-sim-imu-system" name="gz::sim::systems::Imu" />
+    <plugin filename="gz-sim-air-pressure-system" name="gz::sim::systems::AirPressure" />
+    <plugin filename="gz-sim-navsat-system" name="gz::sim::systems::NavSat" />
+    <plugin filename="gz-sim-magnetometer-system" name="gz::sim::systems::Magnetometer" />
+    <plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" />
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <scene><ambient>.45 .45 .45 1</ambient><background>0.7 0.8 0.9 1</background><shadows>true</shadows></scene>
+    <light name="sun" type="directional"><pose>0 0 12 0 0 0</pose><direction>-.4 .2 -1</direction><diffuse>.8 .8 .75 1</diffuse><cast_shadows>true</cast_shadows></light><model name="ground"><static>true</static><pose>0 0 -0.1 0 0 0</pose><link name="link"><visual name="visual"><geometry><mesh><uri>model://ai_scene_materials/meshes/box_30_30_0.2.obj</uri></mesh></geometry><material><ambient>0.45 0.45 0.45 1</ambient><diffuse>0.45 0.45 0.45 1</diffuse></material></visual><collision name="collision"><geometry><box><size>30 30 0.2</size></box></geometry></collision></link></model><model name="wall"><static>true</static><pose>6.1 0 3 0 0 0</pose><link name="link"><visual name="visual"><geometry><mesh><uri>model://ai_scene_materials/meshes/box_0.2_30_6.obj</uri></mesh></geometry><material><ambient>0.75 0.7 0.6 1</ambient><diffuse>0.75 0.7 0.6 1</diffuse><pbr><metal><albedo_map>model://ai_scene_materials/materials/textures/brick.png</albedo_map><roughness>0.85</roughness><metalness>0</metalness></metal></pbr></material></visual><collision name="collision"><geometry><box><size>0.2 30 6</size></box></geometry></collision></link></model></world>
+</sdf>

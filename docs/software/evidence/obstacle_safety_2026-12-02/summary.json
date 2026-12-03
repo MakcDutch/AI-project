@@ -1,0 +1,2319 @@
+{
+  "qualification_report": false,
+  "flight": false,
+  "splits": {
+    "development": {
+      "fast504": {
+        "baseline": {
+          "frames": 336,
+          "confirmed_misses": 9,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 15,
+          "false_stops": 58,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 151,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 1.1652002285700291e-05,
+            "p95": 2.5959248887374997e-05,
+            "p99": 3.657780362118499e-05
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.05357142857142857,
+          "false_stop_rate_on_GT_forward": 0.4142857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "windows": {
+          "frames": 336,
+          "confirmed_misses": 9,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 15,
+          "false_stops": 58,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0004483085031097289,
+            "p95": 0.002269299746330944,
+            "p99": 0.0028287021963478765
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.05357142857142857,
+          "false_stop_rate_on_GT_forward": 0.4142857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "adaptive": {
+          "frames": 336,
+          "confirmed_misses": 9,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 15,
+          "false_stops": 58,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 145,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0004262374968675431,
+            "p95": 0.0007234379972942406,
+            "p99": 0.0008675463494000713
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.05357142857142857,
+          "false_stop_rate_on_GT_forward": 0.4142857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "components": {
+          "frames": 336,
+          "confirmed_misses": 9,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 15,
+          "false_stops": 58,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0007068625018291641,
+            "p95": 0.0013339857505343389,
+            "p99": 0.001665536549262465
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.05357142857142857,
+          "false_stop_rate_on_GT_forward": 0.4142857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "robust_min": {
+          "frames": 336,
+          "confirmed_misses": 9,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 15,
+          "false_stops": 58,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.000805686999228783,
+            "p95": 0.0016961202527454589,
+            "p99": 0.002014168897585477
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.05357142857142857,
+          "false_stop_rate_on_GT_forward": 0.4142857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "multiscale": {
+          "frames": 336,
+          "confirmed_misses": 8,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 11,
+          "false_stops": 71,
+          "unknown_forward": 0,
+          "new_false_stops": 13,
+          "recovered_misses": 1,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.000940319001529133,
+            "p95": 0.001452191247153678,
+            "p99": 0.0017310058014118085
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.047619047619047616,
+          "false_stop_rate_on_GT_forward": 0.5071428571428571,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "margin": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 12,
+          "false_stops": 68,
+          "unknown_forward": 0,
+          "new_false_stops": 10,
+          "recovered_misses": 2,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0006560819965670817,
+            "p95": 0.000926088250707835,
+            "p99": 0.001020149546457105
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.4857142857142857,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "combined": {
+          "frames": 336,
+          "confirmed_misses": 6,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 9,
+          "false_stops": 71,
+          "unknown_forward": 0,
+          "new_false_stops": 13,
+          "recovered_misses": 3,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0036760324983333703,
+            "p95": 0.005197676749958191,
+            "p99": 0.0059028936491813495
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.03571428571428571,
+          "false_stop_rate_on_GT_forward": 0.5071428571428571,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_multiscale": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 12,
+          "false_stops": 68,
+          "unknown_forward": 0,
+          "new_false_stops": 10,
+          "recovered_misses": 2,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0027734389987017494,
+            "p95": 0.00410732950149395,
+            "p99": 0.005057954948279074
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.4857142857142857,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_margin": {
+          "frames": 336,
+          "confirmed_misses": 8,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 11,
+          "false_stops": 71,
+          "unknown_forward": 0,
+          "new_false_stops": 13,
+          "recovered_misses": 1,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0030987880018074065,
+            "p95": 0.006224220749572851,
+            "p99": 0.007629584895767038
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.047619047619047616,
+          "false_stop_rate_on_GT_forward": 0.5071428571428571,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 5,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "stale_fault": {
+          "frames": 336,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 0,
+          "false_stops": 140,
+          "unknown_forward": 0,
+          "new_false_stops": 82,
+          "recovered_misses": 9,
+          "transitions": 0,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.003425228496780619,
+            "p95": 0.0062510940042557195,
+            "p99": 0.006995965501118916
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 1.0,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        }
+      },
+      "fast336": {
+        "baseline": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 10,
+          "false_stops": 57,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 155,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 9.523002518108115e-06,
+            "p95": 2.1996003852109425e-05,
+            "p99": 3.4599948776303763e-05
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.40714285714285714,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "windows": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 10,
+          "false_stops": 57,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 26,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.00043627649938571267,
+            "p95": 0.0019227079974371009,
+            "p99": 0.0030375407030078347
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.40714285714285714,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "adaptive": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 10,
+          "false_stops": 57,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 146,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0004012260033050552,
+            "p95": 0.0008076409994828282,
+            "p99": 0.00098483269684948
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.40714285714285714,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "components": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 10,
+          "false_stops": 57,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 26,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005357975023798645,
+            "p95": 0.0007300959987333044,
+            "p99": 0.0008817304023978049
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.40714285714285714,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "robust_min": {
+          "frames": 336,
+          "confirmed_misses": 7,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 10,
+          "false_stops": 57,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 26,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0007941364965518005,
+            "p95": 0.001372450751659926,
+            "p99": 0.001625383153441362
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.40714285714285714,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "multiscale": {
+          "frames": 336,
+          "confirmed_misses": 6,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 9,
+          "false_stops": 70,
+          "unknown_forward": 0,
+          "new_false_stops": 13,
+          "recovered_misses": 1,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0009345939979539253,
+            "p95": 0.001614797001820989,
+            "p99": 0.0016835130023537203
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.03571428571428571,
+          "false_stop_rate_on_GT_forward": 0.5,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "margin": {
+          "frames": 336,
+          "confirmed_misses": 6,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 9,
+          "false_stops": 65,
+          "unknown_forward": 0,
+          "new_false_stops": 8,
+          "recovered_misses": 1,
+          "transitions": 26,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0006356994999805465,
+            "p95": 0.0008600340006523766,
+            "p99": 0.0009123001473199104
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.03571428571428571,
+          "false_stop_rate_on_GT_forward": 0.4642857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "combined": {
+          "frames": 336,
+          "confirmed_misses": 5,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 8,
+          "false_stops": 70,
+          "unknown_forward": 0,
+          "new_false_stops": 13,
+          "recovered_misses": 2,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0032115049980347976,
+            "p95": 0.004632711750673479,
+            "p99": 0.005230228498840005
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.02976190476190476,
+          "false_stop_rate_on_GT_forward": 0.5,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_multiscale": {
+          "frames": 336,
+          "confirmed_misses": 6,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 9,
+          "false_stops": 65,
+          "unknown_forward": 0,
+          "new_false_stops": 8,
+          "recovered_misses": 1,
+          "transitions": 26,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.002526773496356327,
+            "p95": 0.0035805610023089685,
+            "p99": 0.004218207145095216
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.03571428571428571,
+          "false_stop_rate_on_GT_forward": 0.4642857142857143,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_margin": {
+          "frames": 336,
+          "confirmed_misses": 6,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 9,
+          "false_stops": 70,
+          "unknown_forward": 0,
+          "new_false_stops": 13,
+          "recovered_misses": 1,
+          "transitions": 28,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.002963486000226112,
+            "p95": 0.0041999342502094805,
+            "p99": 0.006057370150301719
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.03571428571428571,
+          "false_stop_rate_on_GT_forward": 0.5,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 4,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "stale_fault": {
+          "frames": 336,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 168,
+          "GT_forward_frames": 140,
+          "false_safe": 0,
+          "false_stops": 140,
+          "unknown_forward": 0,
+          "new_false_stops": 83,
+          "recovered_misses": 7,
+          "transitions": 0,
+          "obstacle_events": 21,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0033234599977731705,
+            "p95": 0.0071587747497687815,
+            "p99": 0.01290199730210586
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 1.0,
+          "event_recall": 1.0,
+          "scan_episodes": 21,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        }
+      }
+    },
+    "validation": {
+      "fast504": {
+        "baseline": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 27,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 1.0259496775688604e-05,
+            "p95": 1.8066947450279255e-05,
+            "p99": 2.4040229982347233e-05
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "windows": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 4,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0003202045008947607,
+            "p95": 0.0014354131522850365,
+            "p99": 0.0015038116186769912
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "adaptive": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 20,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0004903379995084833,
+            "p95": 0.0009598398974048905,
+            "p99": 0.0010412449286377524
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "components": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 4,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005379274989536498,
+            "p95": 0.0006221861516678473,
+            "p99": 0.0006260706234024838
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "robust_min": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 4,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005071345003671013,
+            "p95": 0.0007486590984626673,
+            "p99": 0.000756999962759437
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "multiscale": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 1,
+          "recovered_misses": 0,
+          "transitions": 2,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.000726124500943115,
+            "p95": 0.0011122788484499325,
+            "p99": 0.0012266548602929107
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "margin": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 18,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 4,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005400659974839073,
+            "p95": 0.0007659905008040368,
+            "p99": 0.0007875554198108148
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.9,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "combined": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 19,
+          "unknown_forward": 0,
+          "new_false_stops": 3,
+          "recovered_misses": 0,
+          "transitions": 2,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.003130316501483321,
+            "p95": 0.004249484948741155,
+            "p99": 0.0051471551073336745
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.95,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_multiscale": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 18,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 4,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.002589789502962958,
+            "p95": 0.003194868798163952,
+            "p99": 0.0035393692256911894
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.9,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_margin": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 1,
+          "recovered_misses": 0,
+          "transitions": 2,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0030931824985600542,
+            "p95": 0.004149045948724961,
+            "p99": 0.005361144745329513
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "stale_fault": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 20,
+          "unknown_forward": 0,
+          "new_false_stops": 4,
+          "recovered_misses": 0,
+          "transitions": 0,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.004248865501722321,
+            "p95": 0.005457006551296217,
+            "p99": 0.005945590291448753
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 1.0,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        }
+      },
+      "fast336": {
+        "baseline": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 28,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 8.275495929410681e-06,
+            "p95": 1.073479688784573e-05,
+            "p99": 1.3760871734120889e-05
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "windows": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.00026938950395560823,
+            "p95": 0.0012471188965719193,
+            "p99": 0.0012576576880383072
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "adaptive": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 21,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0003862334997393191,
+            "p95": 0.0008021622503292747,
+            "p99": 0.0008814952920511133
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "components": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0003651335027825553,
+            "p95": 0.0005845573996339226,
+            "p99": 0.0006444948026910424
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "robust_min": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005586959960055538,
+            "p95": 0.0008088520971796243,
+            "p99": 0.0008205899414315354
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "multiscale": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0006230514991329983,
+            "p95": 0.0008886389485269319,
+            "p99": 0.0009117713320301846
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "margin": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 18,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005428570002550259,
+            "p95": 0.0007605259019328514,
+            "p99": 0.0007877046178327874
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.9,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "combined": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 18,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0030596644974139053,
+            "p95": 0.003375833651080029,
+            "p99": 0.0036718574602855373
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.9,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_multiscale": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 18,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0029875290019845124,
+            "p95": 0.004312101552568492,
+            "p99": 0.004575084128737217
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.9,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_margin": {
+          "frames": 48,
+          "confirmed_misses": 1,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 1,
+          "false_stops": 16,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 5,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.003876448499795515,
+            "p95": 0.006708812047872923,
+            "p99": 0.007502277429375682
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.041666666666666664,
+          "false_stop_rate_on_GT_forward": 0.8,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 1,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "stale_fault": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 20,
+          "unknown_forward": 0,
+          "new_false_stops": 4,
+          "recovered_misses": 1,
+          "transitions": 0,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0032871199982764665,
+            "p95": 0.0038667954533593723,
+            "p99": 0.004306919531736639
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 1.0,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        }
+      }
+    },
+    "test": {
+      "fast504": {
+        "baseline": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 28,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 1.0024003131547943e-05,
+            "p95": 1.5776300642755814e-05,
+            "p99": 2.5009638193296272e-05
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "windows": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.00037509800313273445,
+            "p95": 0.001731696598653798,
+            "p99": 0.002331565561471508
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "adaptive": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 16,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0007646879967069253,
+            "p95": 0.0025445974461035803,
+            "p99": 0.0026116727186308707
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "components": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0005093795043649152,
+            "p95": 0.0007041069537081056,
+            "p99": 0.0008790670370217416
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "robust_min": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0006774089997634292,
+            "p95": 0.0009156873991742031,
+            "p99": 0.0009753182734129951
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "multiscale": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0007930109968583565,
+            "p95": 0.0009537664976960514,
+            "p99": 0.001134339378695586
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "margin": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 5,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.000700582499121083,
+            "p95": 0.0010572715509624686,
+            "p99": 0.0012161509288853268
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "combined": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 5,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.006075949997466523,
+            "p95": 0.009212304699758533,
+            "p99": 0.010591287128409024
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_multiscale": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 5,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.004571375502564479,
+            "p95": 0.006350704547367058,
+            "p99": 0.007238200730789686
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_margin": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 12,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.00388804050089675,
+            "p95": 0.005309250498248729,
+            "p99": 0.006117089659674094
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.6,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "stale_fault": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 20,
+          "unknown_forward": 0,
+          "new_false_stops": 8,
+          "recovered_misses": 0,
+          "transitions": 0,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.005603679997875588,
+            "p95": 0.00734963704853726,
+            "p99": 0.008522095761145466
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 1.0,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        }
+      },
+      "fast336": {
+        "baseline": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 29,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 1.4727000234415755e-05,
+            "p95": 2.3020701701170757e-05,
+            "p99": 4.165540260146376e-05
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "windows": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0003636010005720891,
+            "p95": 0.0013681382024515187,
+            "p99": 0.0014583411928470015
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "adaptive": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 16,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.00047617249947506934,
+            "p95": 0.0015329152472986606,
+            "p99": 0.0015827436689141905
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "components": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0006335020007099956,
+            "p95": 0.0012052612968545871,
+            "p99": 0.0028713248114218036
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "robust_min": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0008787814986135345,
+            "p95": 0.0016977677023533033,
+            "p99": 0.001791890429230989
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "multiscale": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0008135040006891359,
+            "p95": 0.0010044578008091775,
+            "p99": 0.0012012104198220188
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "margin": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0006569715005753096,
+            "p95": 0.0019965974970546085,
+            "p99": 0.0025378448420087813
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "combined": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.004440103999513667,
+            "p95": 0.006478619048357359,
+            "p99": 0.007464920540223831
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_multiscale": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 17,
+          "unknown_forward": 0,
+          "new_false_stops": 2,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.0032748415032983758,
+            "p95": 0.005204757998581044,
+            "p99": 0.005365295285882894
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.85,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "without_margin": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 15,
+          "unknown_forward": 0,
+          "new_false_stops": 0,
+          "recovered_misses": 0,
+          "transitions": 6,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.00422389899904374,
+            "p95": 0.008752748397819232,
+            "p99": 0.009986330421452295
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 0.75,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        },
+        "stale_fault": {
+          "frames": 48,
+          "confirmed_misses": 0,
+          "GT_obstacle_frames": 24,
+          "GT_forward_frames": 20,
+          "false_safe": 0,
+          "false_stops": 20,
+          "unknown_forward": 0,
+          "new_false_stops": 5,
+          "recovered_misses": 0,
+          "transitions": 0,
+          "obstacle_events": 4,
+          "missed_events": 0,
+          "baseline_missed_events": 0,
+          "guard_overhead_s": {
+            "p50": 0.004217432502628071,
+            "p95": 0.007223628251085756,
+            "p99": 0.008704565508087401
+          },
+          "miss_rate_on_GT_obstacle_frames": 0.0,
+          "false_stop_rate_on_GT_forward": 1.0,
+          "event_recall": 1.0,
+          "scan_episodes": 4,
+          "episodes_with_unsafe_forward": 0,
+          "episodes_never_detected": 0,
+          "new_confirmed_misses": 0
+        }
+      }
+    }
+  },
+  "live": {
+    "live_headless": {
+      "qualification_report": false,
+      "flight": false,
+      "no_command_adapter": true,
+      "profile": {
+        "camera_SIM_fps": 30,
+        "target_RTF": 0.25
+      },
+      "gui_recording_requested": false,
+      "acquisition_before_native_wall_s": null,
+      "owned_gui_returncode": null,
+      "owned_recorder_returncode": null,
+      "pooled_warm": {
+        "baseline": {
+          "runs": 3,
+          "effective_FPS_wall": [
+            6.976913438200114,
+            7.447771455021289,
+            6.830242084730251
+          ],
+          "passes": [
+            true,
+            true,
+            false
+          ],
+          "percentiles_s": {
+            "receipt_to_completion_wall_s": {
+              "p50": 0.1071726719965227,
+              "p95": 0.23041467499933788,
+              "p99": 0.31483742750424426
+            },
+            "receipt_to_decision_wall_s": {
+              "p50": 0.11174018799647456,
+              "p95": 0.24598265050008195,
+              "p99": 0.335821044001932
+            },
+            "guard_wall_s": {
+              "p50": 4.5825996494386345e-05,
+              "p95": 0.00013789849617751315,
+              "p99": 0.00019441399854258634
+            },
+            "controller_wall_s": {
+              "p50": 0.0030420020048040897,
+              "p95": 0.01376171400261228,
+              "p99": 0.02195281199965393
+            },
+            "queue_wait_s": {
+              "p50": 9.780300024431199e-05,
+              "p95": 0.07671078399653197,
+              "p99": 0.11165385599815636
+            },
+            "inference_wall_s": {
+              "p50": 0.10128939100104617,
+              "p95": 0.1631039240019163,
+              "p99": 0.20580956100093317
+            }
+          }
+        },
+        "combined": {
+          "runs": 3,
+          "effective_FPS_wall": [
+            7.5827874819571095,
+            7.468772724521925,
+            5.581391890353279
+          ],
+          "passes": [
+            true,
+            true,
+            false
+          ],
+          "percentiles_s": {
+            "receipt_to_completion_wall_s": {
+              "p50": 0.10848842750056065,
+              "p95": 0.2837053425020713,
+              "p99": 0.38193258870334834
+            },
+            "receipt_to_decision_wall_s": {
+              "p50": 0.11582415899829357,
+              "p95": 0.3379030663461889,
+              "p99": 0.42423386032249255
+            },
+            "guard_wall_s": {
+              "p50": 0.005125085503095761,
+              "p95": 0.03742623894650023,
+              "p99": 0.053432670422407694
+            },
+            "controller_wall_s": {
+              "p50": 0.0006957795012567658,
+              "p95": 0.00303549269447103,
+              "p99": 0.007864745642436912
+            },
+            "queue_wait_s": {
+              "p50": 9.819900151342154e-05,
+              "p95": 0.09767570710027933,
+              "p99": 0.11742811593045191
+            },
+            "inference_wall_s": {
+              "p50": 0.10238709000259405,
+              "p95": 0.20455389025046317,
+              "p99": 0.2620229798524088
+            }
+          }
+        }
+      }
+    },
+    "live_gui_record": {
+      "qualification_report": false,
+      "flight": false,
+      "no_command_adapter": true,
+      "profile": {
+        "camera_SIM_fps": 30,
+        "target_RTF": 0.25
+      },
+      "gui_recording_requested": true,
+      "acquisition_before_native_wall_s": null,
+      "owned_gui_returncode": -9,
+      "owned_recorder_returncode": null,
+      "pooled_warm": {}
+    },
+    "live_gui_record_owned": {
+      "qualification_report": false,
+      "flight": false,
+      "no_command_adapter": true,
+      "profile": {
+        "camera_SIM_fps": 30,
+        "target_RTF": 0.25
+      },
+      "gui_recording_requested": true,
+      "acquisition_before_native_wall_s": null,
+      "owned_gui_window_id": "0x520001a",
+      "owned_gui_returncode": 0,
+      "owned_recorder_returncode": 255,
+      "pooled_warm": {
+        "baseline": {
+          "runs": 3,
+          "effective_FPS_wall": [
+            4.718544528714746,
+            4.360010125953589,
+            4.734490050080636
+          ],
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "percentiles_s": {
+            "receipt_to_completion_wall_s": {
+              "p50": 0.26045397899724776,
+              "p95": 0.3875999590018182,
+              "p99": 0.4248626547981985
+            },
+            "receipt_to_decision_wall_s": {
+              "p50": 0.2842893519991776,
+              "p95": 0.40799631900154054,
+              "p99": 0.4580522775970168
+            },
+            "guard_wall_s": {
+              "p50": 0.00011590799840632826,
+              "p95": 0.00024257499899249524,
+              "p99": 0.0006025615992257378
+            },
+            "controller_wall_s": {
+              "p50": 0.015613618001225404,
+              "p95": 0.03158241599885514,
+              "p99": 0.04273550340149087
+            },
+            "queue_wait_s": {
+              "p50": 0.06477730000187876,
+              "p95": 0.1201746139995521,
+              "p99": 0.13717838879820193
+            },
+            "inference_wall_s": {
+              "p50": 0.19180975000199396,
+              "p95": 0.26944891799939796,
+              "p99": 0.2993284640004277
+            }
+          }
+        },
+        "combined": {
+          "runs": 3,
+          "effective_FPS_wall": [
+            4.91514425933721,
+            4.7135444518661895,
+            3.615363209349383
+          ],
+          "passes": [
+            false,
+            false,
+            false
+          ],
+          "percentiles_s": {
+            "receipt_to_completion_wall_s": {
+              "p50": 0.29626016899419483,
+              "p95": 0.42346173199912296,
+              "p99": 0.47218157123963467
+            },
+            "receipt_to_decision_wall_s": {
+              "p50": 0.3378243970000767,
+              "p95": 0.4819903315015835,
+              "p99": 0.5463447929367249
+            },
+            "guard_wall_s": {
+              "p50": 0.030941853001422714,
+              "p95": 0.05920430500336801,
+              "p99": 0.08667709981920795
+            },
+            "controller_wall_s": {
+              "p50": 0.0018287300044903532,
+              "p95": 0.008563448097993382,
+              "p99": 0.012424308398040025
+            },
+            "queue_wait_s": {
+              "p50": 0.07020967900461983,
+              "p95": 0.12705572760532957,
+              "p99": 0.13851040263602052
+            },
+            "inference_wall_s": {
+              "p50": 0.2087516070023412,
+              "p95": 0.33066402580297993,
+              "p99": 0.34828249148151375
+            }
+          }
+        }
+      }
+    }
+  },
+  "GT_upper_bound_diagnostic": {
+    "development": {
+      "frames": 336,
+      "GT_forward_frames": 140,
+      "GT_known_frames": 336,
+      "GT_obstacle_frames": 168,
+      "unsafe_GT_forward": 0,
+      "note": "Separate actual GT ReplayRunner run; not neural model performance."
+    },
+    "validation": {
+      "frames": 48,
+      "GT_forward_frames": 20,
+      "GT_known_frames": 48,
+      "GT_obstacle_frames": 24,
+      "unsafe_GT_forward": 0,
+      "note": "Separate actual GT ReplayRunner run; not neural model performance."
+    },
+    "test": {
+      "frames": 48,
+      "GT_forward_frames": 20,
+      "GT_known_frames": 48,
+      "GT_obstacle_frames": 24,
+      "unsafe_GT_forward": 0,
+      "note": "Separate actual GT ReplayRunner run; not neural model performance."
+    }
+  },
+  "selection": {
+    "variant": "baseline",
+    "model": "fast504",
+    "eligible": [],
+    "audit": {
+      "windows": [
+        "development:no strict miss reduction",
+        "validation:no strict miss reduction"
+      ],
+      "adaptive": [
+        "development:no strict miss reduction",
+        "validation:no strict miss reduction"
+      ],
+      "components": [
+        "development:no strict miss reduction",
+        "validation:no strict miss reduction"
+      ],
+      "robust_min": [
+        "development:no strict miss reduction",
+        "validation:no strict miss reduction"
+      ],
+      "multiscale": [
+        "development:new false stops >2%",
+        "validation:no strict miss reduction",
+        "validation:new false stops >2%"
+      ],
+      "margin": [
+        "development:new false stops >2%",
+        "validation:no strict miss reduction",
+        "validation:new false stops >2%"
+      ],
+      "combined": [
+        "development:new false stops >2%",
+        "validation:no strict miss reduction",
+        "validation:new false stops >2%"
+      ],
+      "without_multiscale": [
+        "development:new false stops >2%",
+        "validation:no strict miss reduction",
+        "validation:new false stops >2%"
+      ],
+      "without_margin": [
+        "development:new false stops >2%",
+        "validation:no strict miss reduction",
+        "validation:new false stops >2%"
+      ]
+    },
+    "protocol_sha256": "d1bb43eee4c06eab4a6b9ecb99b6b67a4eb66aa38c3d3d758af7fe3987ba27c6",
+    "validation_sha256": "9f899c62e478c6cb9c4b496a6d513c0b773a10ead140562e36f1d6deaa907c89",
+    "test_opened": false,
+    "flight_qualified": false
+  },
+  "intervals": {
+    "baseline": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "windows": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "adaptive": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "components": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "robust_min": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "multiscale": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "margin": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "combined": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "without_multiscale": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    },
+    "without_margin": {
+      "environment_clusters": 2,
+      "replicates": 2000,
+      "paired_confirmed_miss_rate_delta_CI95": [
+        0.0,
+        0.0
+      ],
+      "limitation": "Only two held-out fixture families and shared renderer/background. Descriptive, not a safety confidence bound."
+    }
+  },
+  "accuracy": {
+    "development": {
+      "fast504": {
+        "frames": 336,
+        "AbsRel": 0.4233823742675876,
+        "RMSE_m": 1.586935839007805,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -0.616290240634724,
+        "near_ROI_over_050m": 0.16845967955524047,
+        "static_false_safe_215": 11,
+        "static_false_stop_215": 94,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.09621305850305362,
+          "p95": 0.10368801174990949,
+          "p99": 0.15326707295062067
+        },
+        "mean_latency_s": 0.09936840651785349
+      },
+      "fast336": {
+        "frames": 336,
+        "AbsRel": 0.4053179785183583,
+        "RMSE_m": 1.6814704529703133,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -0.7510876728890351,
+        "near_ROI_over_050m": 0.10250186641502014,
+        "static_false_safe_215": 9,
+        "static_false_stop_215": 95,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.05846962349824025,
+          "p95": 0.06226554000386386,
+          "p99": 0.06788951144881138
+        },
+        "mean_latency_s": 0.05916347329152164
+      }
+    },
+    "validation": {
+      "fast504": {
+        "frames": 48,
+        "AbsRel": 0.419848463184951,
+        "RMSE_m": 2.2881361543580767,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -1.8880008487787119,
+        "near_ROI_over_050m": 0.03948553383201376,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 20,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.09322743599841488,
+          "p95": 0.09675349984936474,
+          "p99": 0.18736367357756556
+        },
+        "mean_latency_s": 0.09711627704170193
+      },
+      "fast336": {
+        "frames": 48,
+        "AbsRel": 0.4468531496170109,
+        "RMSE_m": 2.5789071089091955,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -2.0957543518667827,
+        "near_ROI_over_050m": 0.03981760462309074,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 20,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.05586352500176872,
+          "p95": 0.05872904830030166,
+          "p99": 0.059337287470625596
+        },
+        "mean_latency_s": 0.05619902164562518
+      }
+    },
+    "test": {
+      "fast504": {
+        "frames": 48,
+        "AbsRel": 0.41820803571878895,
+        "RMSE_m": 2.5175628481706043,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -2.1231955710639734,
+        "near_ROI_over_050m": 0.26296495600281755,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 17,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.09466325449830038,
+          "p95": 0.10007216674712253,
+          "p99": 0.20649570615918514
+        },
+        "mean_latency_s": 0.0993335156657243
+      },
+      "fast336": {
+        "frames": 48,
+        "AbsRel": 0.450486147857954,
+        "RMSE_m": 2.807101092213599,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -2.361542896871408,
+        "near_ROI_over_050m": 0.2317727235346489,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 18,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.05695479350106325,
+          "p95": 0.059823420054090096,
+          "p99": 0.06074272036275943
+        },
+        "mean_latency_s": 0.05700187756337982
+      }
+    }
+  }
+}

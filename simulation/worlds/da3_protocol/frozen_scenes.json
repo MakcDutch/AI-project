@@ -1,0 +1,53 @@
+{
+  "seed": 20261203,
+  "scene_sha256": {
+    "validation_office": "7fae46e1e8b59d8e8cd8ca9b8acece16b8b184e189b77f5a5455696be9cda621",
+    "validation_workshop": "0502dad09ad5c84b791d498861fe60bc64c6fe36e749dc36419b4d367e76b1cb",
+    "test_atrium": "9ba7bd0e14e30e77469613269676e34633f172b123fc3f41cf1c117629bd0b1f",
+    "test_loading_court": "b85033f3cc1a18765ae38ec390d59b2a5afc16eae040f3c767200d0b46f3c593"
+  },
+  "validation": [
+    "validation_office",
+    "validation_workshop"
+  ],
+  "test": [
+    "test_atrium",
+    "test_loading_court"
+  ],
+  "validation_poses": {
+    "distances": [
+      0.6,
+      1,
+      1.6,
+      2.2,
+      3,
+      5
+    ],
+    "heights": [
+      0.8,
+      1.4
+    ],
+    "yaws": [
+      -0.12,
+      0.12
+    ]
+  },
+  "test_poses": {
+    "distances": [
+      0.7,
+      1.3,
+      1.9,
+      2.7,
+      4,
+      6
+    ],
+    "heights": [
+      0.9,
+      1.5
+    ],
+    "yaws": [
+      -0.16,
+      0.16
+    ]
+  }
+}

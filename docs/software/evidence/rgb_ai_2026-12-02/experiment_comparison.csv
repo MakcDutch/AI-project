@@ -1,0 +1,10 @@
+experiment,source,status,RMSE_m,AbsRel,valid_coverage,mean_inference_latency_s,p95_inference_latency_s,effective_depth_fps_wall,state_transitions,dropped_inference_frames,maximum_frame_age_wall_s,stopping_travel_m,minimum_clearance_all_phases_m,collision_contacts,gt_geometry_supervisor_interventions
+clear,gazebo_gt,PASS actual flight,,,0.9998269984784645,0.0,0.0,7.577320475504318,1,0,0.15457970799980103,,4.10621424016228,0,0
+clear,da3,BLOCKED stationary scale/performance qualification; flight NOT RUN,,,,,,,,,,,,,
+clear,metric3d,BLOCKED stationary scale/performance qualification; flight NOT RUN,,,,,,,,,,,,,
+wall,gazebo_gt,PASS actual flight,,,0.9998371475337404,0.0,0.0,7.511571931332287,24,0,0.16785216100015532,0.27522646644795223,1.3937289632707408,0,0
+wall,da3,BLOCKED stationary scale/performance qualification; flight NOT RUN,,,,,,,,,,,,,
+wall,metric3d,BLOCKED stationary scale/performance qualification; flight NOT RUN,,,,,,,,,,,,,
+stale,gazebo_gt,PASS actual flight,,,0.9999010959201389,0.0,0.0,3.7236733437838927,2,0,16.385557928000708,0.27458684679399964,3.633965876763402,0,0
+stale,da3,BLOCKED stationary scale/performance qualification; flight NOT RUN,,,,,,,,,,,,,
+stale,metric3d,BLOCKED stationary scale/performance qualification; flight NOT RUN,,,,,,,,,,,,,

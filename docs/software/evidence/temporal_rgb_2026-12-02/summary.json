@@ -1,0 +1,3249 @@
+{
+  "selection": {
+    "threshold": 2.0,
+    "method": "lk",
+    "flight_qualified": false,
+    "policy": "development only; no reselection on validation/test"
+  },
+  "flight_qualified": false,
+  "splits": {
+    "development": {
+      "lk_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.021014228891286568,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002035765501204878,
+          "p95": 0.004302042949348105,
+          "p99": 0.006178756927401993
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 16,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 68,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 84,
+        "TTC_absolute_error_mean_s": 0.021014228891286568,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002035765501204878,
+          "p95": 0.004302042949348105,
+          "p99": 0.006178756927401993
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 9,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.021014228891286568,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002035765501204878,
+          "p95": 0.004302042949348105,
+          "p99": 0.006178756927401993
+        },
+        "sequences_with_unsafe_forward": 2,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 6,
+            "false_stops": 0,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 3,
+            "false_stops": 0,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.021014228891286568,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002035765501204878,
+          "p95": 0.004302042949348105,
+          "p99": 0.006178756927401993
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.021014228891286568,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002035765501204878,
+          "p95": 0.004302042949348105,
+          "p99": 0.006178756927401993
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.021014228891286568,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002035765501204878,
+          "p95": 0.004302042949348105,
+          "p99": 0.006178756927401993
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.018443951229181188,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.02605628699893714,
+          "p95": 0.043468743497942317,
+          "p99": 0.070944196290584
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 6,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 173,
+        "TTC_absolute_error_mean_s": 0.018443951229181188,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.02605628699893714,
+          "p95": 0.043468743497942317,
+          "p99": 0.070944196290584
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 1,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 4,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 1,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 1,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.018443951229181188,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.02605628699893714,
+          "p95": 0.043468743497942317,
+          "p99": 0.070944196290584
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 1,
+            "false_stops": 0,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.018443951229181188,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.02605628699893714,
+          "p95": 0.043468743497942317,
+          "p99": 0.070944196290584
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.018443951229181188,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.02605628699893714,
+          "p95": 0.043468743497942317,
+          "p99": 0.070944196290584
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.018443951229181188,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.02605628699893714,
+          "p95": 0.043468743497942317,
+          "p99": 0.070944196290584
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      }
+    },
+    "validation": {
+      "lk_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.02761937193099891,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002255989002151182,
+          "p95": 0.003909752655818011,
+          "p99": 0.004774837386139554
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 16,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 68,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 84,
+        "TTC_absolute_error_mean_s": 0.02761937193099891,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002255989002151182,
+          "p95": 0.003909752655818011,
+          "p99": 0.004774837386139554
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 9,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.02761937193099891,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002255989002151182,
+          "p95": 0.003909752655818011,
+          "p99": 0.004774837386139554
+        },
+        "sequences_with_unsafe_forward": 2,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 6,
+            "false_stops": 0,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 3,
+            "false_stops": 0,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.02761937193099891,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002255989002151182,
+          "p95": 0.003909752655818011,
+          "p99": 0.004774837386139554
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.02761937193099891,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002255989002151182,
+          "p95": 0.003909752655818011,
+          "p99": 0.004774837386139554
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 18,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 154,
+        "TTC_absolute_error_mean_s": 0.02761937193099891,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.002255989002151182,
+          "p95": 0.003909752655818011,
+          "p99": 0.004774837386139554
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 4
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.027647050109082194,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.022258904500631616,
+          "p95": 0.031201325850633982,
+          "p99": 0.07395639162168671
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 1,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.027647050109082194,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.022258904500631616,
+          "p95": 0.031201325850633982,
+          "p99": 0.07395639162168671
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 1,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 1,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.027647050109082194,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.022258904500631616,
+          "p95": 0.031201325850633982,
+          "p99": 0.07395639162168671
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 1,
+            "false_stops": 0,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.027647050109082194,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.022258904500631616,
+          "p95": 0.031201325850633982,
+          "p99": 0.07395639162168671
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.027647050109082194,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.022258904500631616,
+          "p95": 0.031201325850633982,
+          "p99": 0.07395639162168671
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 26,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 178,
+        "TTC_absolute_error_mean_s": 0.027647050109082194,
+        "TTC_evaluated_pairs": 2,
+        "temporal_runtime_s": {
+          "p50": 0.022258904500631616,
+          "p95": 0.031201325850633982,
+          "p99": 0.07395639162168671
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 16
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      }
+    },
+    "test": {
+      "lk_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 19,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 155,
+        "TTC_absolute_error_mean_s": 0.023879101951162014,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.0022919969997019507,
+          "p95": 0.005237835351726969,
+          "p99": 0.007060743131078204
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 5
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 17,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 68,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 85,
+        "TTC_absolute_error_mean_s": 0.023879101951162014,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.0022919969997019507,
+          "p95": 0.005237835351726969,
+          "p99": 0.007060743131078204
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 5
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 19,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 155,
+        "TTC_absolute_error_mean_s": 0.023879101951162014,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.0022919969997019507,
+          "p95": 0.005237835351726969,
+          "p99": 0.007060743131078204
+        },
+        "sequences_with_unsafe_forward": 2,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 6,
+            "false_stops": 0,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 2,
+            "false_stops": 0,
+            "unknown": 5
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 19,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 155,
+        "TTC_absolute_error_mean_s": 0.023879101951162014,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.0022919969997019507,
+          "p95": 0.005237835351726969,
+          "p99": 0.007060743131078204
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 5
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 19,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 155,
+        "TTC_absolute_error_mean_s": 0.023879101951162014,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.0022919969997019507,
+          "p95": 0.005237835351726969,
+          "p99": 0.007060743131078204
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 5
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "lk_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 19,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 155,
+        "TTC_absolute_error_mean_s": 0.023879101951162014,
+        "TTC_evaluated_pairs": 12,
+        "temporal_runtime_s": {
+          "p50": 0.0022919969997019507,
+          "p95": 0.005237835351726969,
+          "p99": 0.007060743131078204
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 6
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 5
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 27,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 180,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.024534871998184826,
+          "p95": 0.03656199095130432,
+          "p99": 0.043461639971355916
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 18
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 27,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 1,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 179,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.024534871998184826,
+          "p95": 0.03656199095130432,
+          "p99": 0.043461639971355916
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 1,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 27,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 180,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.024534871998184826,
+          "p95": 0.03656199095130432,
+          "p99": 0.043461639971355916
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 0,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 27,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 180,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.024534871998184826,
+          "p95": 0.03656199095130432,
+          "p99": 0.043461639971355916
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 18
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 27,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 180,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.024534871998184826,
+          "p95": 0.03656199095130432,
+          "p99": 0.043461639971355916
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 18
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      },
+      "farneback_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 27,
+        "frames": 180,
+        "GT_near": 27,
+        "misses": 0,
+        "false_stops": 143,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 180,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.024534871998184826,
+          "p95": 0.03656199095130432,
+          "p99": 0.043461639971355916
+        },
+        "sequences_with_unsafe_forward": 0,
+        "near_sequences": 3,
+        "by_mode": {
+          "textured": {
+            "misses": 0,
+            "false_stops": 6,
+            "unknown": 18
+          },
+          "ambiguous": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "small": {
+            "misses": 0,
+            "false_stops": 7,
+            "unknown": 18
+          },
+          "pole": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "clutter": {
+            "misses": 0,
+            "false_stops": 11,
+            "unknown": 18
+          },
+          "stationary": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "rotation": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "combined": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "lateral": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          },
+          "dim": {
+            "misses": 0,
+            "false_stops": 17,
+            "unknown": 18
+          }
+        }
+      }
+    },
+    "analogue": {
+      "lk_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.004918005502986489,
+          "p95": 0.009165403002407398,
+          "p99": 0.010961990199284623
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "lk_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 17,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.004918005502986489,
+          "p95": 0.009165403002407398,
+          "p99": 0.010961990199284623
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 17,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "lk_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 17,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.004918005502986489,
+          "p95": 0.009165403002407398,
+          "p99": 0.010961990199284623
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 17,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "lk_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.004918005502986489,
+          "p95": 0.009165403002407398,
+          "p99": 0.010961990199284623
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "lk_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.004918005502986489,
+          "p95": 0.009165403002407398,
+          "p99": 0.010961990199284623
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "lk_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.004918005502986489,
+          "p95": 0.009165403002407398,
+          "p99": 0.010961990199284623
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "farneback_da3": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.026934174999041716,
+          "p95": 0.030588611099665278,
+          "p99": 0.03418781981701612
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "farneback_flow": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 17,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.026934174999041716,
+          "p95": 0.030588611099665278,
+          "p99": 0.03418781981701612
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 17,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "farneback_ttc": {
+        "metric_semantics": "risk classifier, UNKNOWN excluded from confident negatives; not vehicle commands",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 17,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.026934174999041716,
+          "p95": 0.030588611099665278,
+          "p99": 0.03418781981701612
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 17,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "farneback_da3_flow": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.026934174999041716,
+          "p95": 0.030588611099665278,
+          "p99": 0.03418781981701612
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "farneback_da3_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.026934174999041716,
+          "p95": 0.030588611099665278,
+          "p99": 0.03418781981701612
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      },
+      "farneback_da3_flow_ttc": {
+        "metric_semantics": "actual controller/mock replay",
+        "unknown_GT_near_frames": 1,
+        "frames": 18,
+        "GT_near": 18,
+        "misses": 8,
+        "false_stops": 0,
+        "new_false_stops": 0,
+        "recovered_frames": 0,
+        "unknown": 1,
+        "TTC_absolute_error_mean_s": null,
+        "TTC_evaluated_pairs": 0,
+        "temporal_runtime_s": {
+          "p50": 0.026934174999041716,
+          "p95": 0.030588611099665278,
+          "p99": 0.03418781981701612
+        },
+        "sequences_with_unsafe_forward": 1,
+        "near_sequences": 1,
+        "by_mode": {
+          "warehouse": {
+            "misses": 8,
+            "false_stops": 0,
+            "unknown": 1
+          }
+        }
+      }
+    }
+  },
+  "offline_DA3_plus_LK_compute_s": {
+    "development_textured": {
+      "p50": 0.09760427399305627,
+      "p95": 0.1627227775970821,
+      "p99": 0.3479505427167168
+    },
+    "development_ambiguous": {
+      "p50": 0.09391744599997764,
+      "p95": 0.0959686027985299,
+      "p99": 0.09633642296364997
+    },
+    "development_small": {
+      "p50": 0.09648718799871858,
+      "p95": 0.09978583220363361,
+      "p99": 0.10007788083952619
+    },
+    "development_pole": {
+      "p50": 0.09503964200121118,
+      "p95": 0.09681850400666007,
+      "p99": 0.09745972000440815
+    },
+    "development_clutter": {
+      "p50": 0.10188678199483547,
+      "p95": 0.10466859000298427,
+      "p99": 0.10601892599865095
+    },
+    "development_stationary": {
+      "p50": 0.09974043299735058,
+      "p95": 0.10293732499558246,
+      "p99": 0.10293761940061813
+    },
+    "development_rotation": {
+      "p50": 0.10129776599933393,
+      "p95": 0.10537088159908307,
+      "p99": 0.10569257951778127
+    },
+    "development_combined": {
+      "p50": 0.0993969289920642,
+      "p95": 0.1073079598005279,
+      "p99": 0.10765333195769927
+    },
+    "development_lateral": {
+      "p50": 0.09824974699586164,
+      "p95": 0.10230450999952154,
+      "p99": 0.1030477740013157
+    },
+    "development_dim": {
+      "p50": 0.0993113889999222,
+      "p95": 0.10287322899821447,
+      "p99": 0.10413141780562
+    },
+    "validation_textured": {
+      "p50": 0.10262559900002088,
+      "p95": 0.16747933599981468,
+      "p99": 0.2720773135952186
+    },
+    "validation_ambiguous": {
+      "p50": 0.101166070002364,
+      "p95": 0.10653735819942084,
+      "p99": 0.11029207884072093
+    },
+    "validation_small": {
+      "p50": 0.10268716500286246,
+      "p95": 0.11100564000080339,
+      "p99": 0.11751075680251233
+    },
+    "validation_pole": {
+      "p50": 0.09640796199528268,
+      "p95": 0.11526666060090063,
+      "p99": 0.14030574092641473
+    },
+    "validation_clutter": {
+      "p50": 0.10056567400170024,
+      "p95": 0.10840910739789252,
+      "p99": 0.10853886867931578
+    },
+    "validation_stationary": {
+      "p50": 0.09940782099874923,
+      "p95": 0.10440321780188241,
+      "p99": 0.10682902516244212
+    },
+    "validation_rotation": {
+      "p50": 0.09851340299792355,
+      "p95": 0.11445383819664127,
+      "p99": 0.13133451084519038
+    },
+    "validation_combined": {
+      "p50": 0.09888787400268484,
+      "p95": 0.10342470700270497,
+      "p99": 0.10368547819904052
+    },
+    "validation_lateral": {
+      "p50": 0.09820587499416433,
+      "p95": 0.10094316399918171,
+      "p99": 0.10100597679876955
+    },
+    "validation_dim": {
+      "p50": 0.09854338899458526,
+      "p95": 0.09991390479844994,
+      "p99": 0.09994273935561068
+    },
+    "test_textured": {
+      "p50": 0.1048828820057679,
+      "p95": 0.10826427819993115,
+      "p99": 0.10909175083826994
+    },
+    "test_ambiguous": {
+      "p50": 0.09543344700068701,
+      "p95": 0.09987388680165167,
+      "p99": 0.10168315655493643
+    },
+    "test_small": {
+      "p50": 0.0997261139928014,
+      "p95": 0.10504785960365552,
+      "p99": 0.10554693351790774
+    },
+    "test_pole": {
+      "p50": 0.09872768000059295,
+      "p95": 0.10170087019796482,
+      "p99": 0.10354247083771043
+    },
+    "test_clutter": {
+      "p50": 0.09884111299470533,
+      "p95": 0.1316843712033005,
+      "p99": 0.14942569343664217
+    },
+    "test_stationary": {
+      "p50": 0.10066826199181378,
+      "p95": 0.10948332080006366,
+      "p99": 0.11030638896249002
+    },
+    "test_rotation": {
+      "p50": 0.09850425999320578,
+      "p95": 0.10338135900674388,
+      "p99": 0.10367617180803791
+    },
+    "test_combined": {
+      "p50": 0.10099416400043992,
+      "p95": 0.10428644459461793,
+      "p99": 0.10524402411887422
+    },
+    "test_lateral": {
+      "p50": 0.0980890319988248,
+      "p95": 0.10367931880173273,
+      "p99": 0.10524076456320472
+    },
+    "test_dim": {
+      "p50": 0.10045206600625534,
+      "p95": 0.1048375164042227,
+      "p99": 0.10497091928729788
+    },
+    "analogue_warehouse": {
+      "p50": 0.10259261500323191,
+      "p95": 0.10676138439739588,
+      "p99": 0.10775808967708145
+    }
+  },
+  "DA3_predict_wall_s": {
+    "development_textured": {
+      "p50": 0.09484122999856481,
+      "p95": 0.15954409419646232,
+      "p99": 0.344832459637837
+    },
+    "development_ambiguous": {
+      "p50": 0.09325819899822818,
+      "p95": 0.09518442760163452,
+      "p99": 0.09561500872427132
+    },
+    "development_small": {
+      "p50": 0.09474784399935743,
+      "p95": 0.09684176960290643,
+      "p99": 0.09802137792372377
+    },
+    "development_pole": {
+      "p50": 0.09372559500479838,
+      "p95": 0.09519195620378014,
+      "p99": 0.09567480804340449
+    },
+    "development_clutter": {
+      "p50": 0.09923905199684668,
+      "p95": 0.10224848159850808,
+      "p99": 0.10345975391828688
+    },
+    "development_stationary": {
+      "p50": 0.09685730299679562,
+      "p95": 0.09994552659773034,
+      "p99": 0.10015131412044866
+    },
+    "development_rotation": {
+      "p50": 0.09685630099556874,
+      "p95": 0.09911171739804558,
+      "p99": 0.10025663067935967
+    },
+    "development_combined": {
+      "p50": 0.09670922500663437,
+      "p95": 0.10341512620216235,
+      "p99": 0.103442909240257
+    },
+    "development_lateral": {
+      "p50": 0.09601326999836601,
+      "p95": 0.09954293519840575,
+      "p99": 0.10087654864066281
+    },
+    "development_dim": {
+      "p50": 0.09879844600072829,
+      "p95": 0.10228446259570774,
+      "p99": 0.10355591732019093
+    },
+    "validation_textured": {
+      "p50": 0.09980038700450677,
+      "p95": 0.1651300732002709,
+      "p99": 0.2691623042387073
+    },
+    "validation_ambiguous": {
+      "p50": 0.10064738600340206,
+      "p95": 0.10610063879721565,
+      "p99": 0.10982249735825463
+    },
+    "validation_small": {
+      "p50": 0.10039659599715378,
+      "p95": 0.10986667840188602,
+      "p99": 0.11622225408355007
+    },
+    "validation_pole": {
+      "p50": 0.09500464799930342,
+      "p95": 0.11404700820276045,
+      "p99": 0.13910223444399888
+    },
+    "validation_clutter": {
+      "p50": 0.0968610509953578,
+      "p95": 0.10481066219799687,
+      "p99": 0.10525069484312553
+    },
+    "validation_stationary": {
+      "p50": 0.09644979899894679,
+      "p95": 0.10136752859980333,
+      "p99": 0.10381705371954013
+    },
+    "validation_rotation": {
+      "p50": 0.09617641600198112,
+      "p95": 0.11147223239677258,
+      "p99": 0.12884454728016861
+    },
+    "validation_combined": {
+      "p50": 0.09646722199977376,
+      "p95": 0.10105174160416937,
+      "p99": 0.10118054671998834
+    },
+    "validation_lateral": {
+      "p50": 0.09464184600074077,
+      "p95": 0.09716315979894716,
+      "p99": 0.09734186956018676
+    },
+    "validation_dim": {
+      "p50": 0.09794402399711544,
+      "p95": 0.09916513319913065,
+      "p99": 0.09940936103783315
+    },
+    "test_textured": {
+      "p50": 0.09861942599673057,
+      "p95": 0.10206211379700107,
+      "p99": 0.10231595315475715
+    },
+    "test_ambiguous": {
+      "p50": 0.09490809099952457,
+      "p95": 0.09930359499994665,
+      "p99": 0.10106537739746273
+    },
+    "test_small": {
+      "p50": 0.09860291599761695,
+      "p95": 0.10314557959791273,
+      "p99": 0.10328804871998727
+    },
+    "test_pole": {
+      "p50": 0.09757881400582846,
+      "p95": 0.10054438120132544,
+      "p99": 0.10230577384034405
+    },
+    "test_clutter": {
+      "p50": 0.09633213399501983,
+      "p95": 0.12944973700068657,
+      "p99": 0.14677293059736257
+    },
+    "test_stationary": {
+      "p50": 0.09757181099848822,
+      "p95": 0.10561822159943403,
+      "p99": 0.10731250512209954
+    },
+    "test_rotation": {
+      "p50": 0.09556723899731878,
+      "p95": 0.10006492780521511,
+      "p99": 0.10053505196236073
+    },
+    "test_combined": {
+      "p50": 0.09790198099653935,
+      "p95": 0.10162044659664389,
+      "p99": 0.10217559412063565
+    },
+    "test_lateral": {
+      "p50": 0.09527103300206363,
+      "p95": 0.09965980760025558,
+      "p99": 0.10096195671911118
+    },
+    "test_dim": {
+      "p50": 0.0998574400000507,
+      "p95": 0.10416555979900295,
+      "p99": 0.10435264396161074
+    },
+    "analogue_warehouse": {
+      "p50": 0.09581573600007687,
+      "p95": 0.10016897399764275,
+      "p99": 0.10064323319907999
+    }
+  }
+}

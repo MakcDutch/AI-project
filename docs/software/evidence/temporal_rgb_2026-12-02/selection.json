@@ -1,0 +1,6 @@
+{
+  "threshold": 2.0,
+  "method": "lk",
+  "flight_qualified": false,
+  "policy": "development only; no reselection on validation/test"
+}

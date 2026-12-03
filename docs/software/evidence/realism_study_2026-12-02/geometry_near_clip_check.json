@@ -1,0 +1,5 @@
+{
+  "minimum_camera_to_box_distance_m": 0.4625000000000004,
+  "scope": "All box collision geometry, all 336 nominal optical origins; trees cylinder/sphere are laterally remote",
+  "depth_near_clip_m": 0.2
+}

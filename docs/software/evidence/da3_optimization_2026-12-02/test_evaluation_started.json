@@ -1,0 +1,9 @@
+{
+  "selection_sha256": "ec9c0df49a28810d0e1c3d7ad957cf045092b83ac479c28155356fefc90f6d53",
+  "configs": [
+    "baseline",
+    "fast336",
+    "metric3d"
+  ],
+  "policy": "single final evaluation; no reselection"
+}

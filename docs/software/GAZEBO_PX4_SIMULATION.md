@@ -6,6 +6,28 @@ commands and the existing Reactive Controller. No mock flight backend or neural
 model was substituted. Everything remained virtual; no Tello commands,
 physical-flight operations, commits or pushes were performed.
 
+## RGB / real-model update — 2026-12-02
+
+Real X500 RGB and pretrained DA3/Metric3D inference have now been exercised.
+**Both models fail stationary metric-scale qualification in the tested ground
+view; no neural-driven flight is claimed.** Source switching and fail-closed
+admission are implemented. Detailed geometry, actual measurements, environment,
+commands and limitations are in [RGB_AI_INTEGRATION.md](RGB_AI_INTEGRATION.md).
+The follow-up [depth accuracy investigation](RGB_DEPTH_ACCURACY.md) evaluates
+96 stationary poses and documents why both neural sources remain blocked.
+The separate [realistic scene study](REALISTIC_SCENE_STUDY.md) provides
+camera-only corridor, warehouse and courtyard worlds, 336 rendered frames,
+and independent projection/clipping checks. It does not authorize flight.
+The older flight results below remain historical evidence, separate from this
+new RGB campaign. The old `/tmp` build was missing and has been restored under
+`outputs/simulation/vendor/PX4-v1.16`; export `PX4_ROOT` as documented there.
+
+The existing manual stages remain: prepare → GUI / RGB preview → operator
+recording → explicit start → stop. `demo_start.sh` now accepts
+`--depth-source gazebo_gt|da3|metric3d` and `--experiment clear|wall|stale`.
+Neural sources additionally require their matching stationary qualification
+report. The current failed reports **reject flight before arming**.
+
 ## Interactive recording demonstration (manual flight start)
 
 From the AI-project directory, use these four separate commands. They select

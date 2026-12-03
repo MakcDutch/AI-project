@@ -1,0 +1,67 @@
+{
+  "schema": "obstacle_safety_protocol_v1",
+  "historical_role": "all previously examined data is development",
+  "splits": {
+    "validation": [
+      "panel_gallery",
+      "pipe_service"
+    ],
+    "test": [
+      "slat_barrier",
+      "stone_pier"
+    ]
+  },
+  "split_unit": "whole geometry/material/obstacle family",
+  "no_training": true,
+  "distances": [
+    4.0,
+    3.0,
+    2.4,
+    1.8,
+    1.3,
+    0.8
+  ],
+  "heights": [
+    1.1,
+    1.6
+  ],
+  "yaws": [
+    -0.1,
+    0.1
+  ],
+  "variants": [
+    "baseline",
+    "windows",
+    "adaptive",
+    "components",
+    "robust_min",
+    "multiscale",
+    "margin",
+    "combined",
+    "without_multiscale",
+    "without_margin"
+  ],
+  "threshold_m": 1.8,
+  "hysteresis_m": 0.35,
+  "fixed_support": {
+    "component_pixels": 16,
+    "robust_pixels": 4,
+    "windows_grid": 3,
+    "window_percentile": 5,
+    "adaptive_ratio": 0.75
+  },
+  "selection": "fast504 only; strict confirmed-miss reduction on development AND validation; new false stops <=2% of GT-FORWARD frames on BOTH; no increase unknown-GT forward; prefer fewer misses then fewer false stops then P95 overhead. Otherwise baseline. Ablations predeclared; never reselect on test.",
+  "test_policy": "capture/infer/replay only after selection lock; one replay evaluation; test used only for final assessment",
+  "flight_qualified": false,
+  "scene_hashes": {
+    "panel_gallery": "f3cc89c78200f1fca05acad6bc005b056d6826220d4dea3e10c3f12f1635ed6d",
+    "pipe_service": "544a0f6a1e1e4c6786dd58c077ff3471e11fac5b45822bb0ac4b5d020cbf5fab",
+    "slat_barrier": "fcc6f6b4cf9519b305953baa94469f19e28ba750b8c473c02defefd5b4744e6e",
+    "stone_pier": "5fb6cd4521073afd95cb9eb5e9498454df0b1a726c338cb8720df6cb9e8f7a5f"
+  },
+  "source_hashes": {
+    "tello_nav/replay/obstacle_guard.py": "5546e0665b6fb4d0e326151264e26d6d76bd33f22f7b641e5ff1203bd1d734b5",
+    "tello_nav/simulation/obstacle_study.py": "f989199e25257422adbfeb78044166da3107b26cec72f7dd02c1893b3472179c",
+    "tello_nav/replay/da3_optimized.py": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732"
+  }
+}

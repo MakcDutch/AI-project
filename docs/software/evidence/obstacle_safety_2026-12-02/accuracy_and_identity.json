@@ -1,0 +1,368 @@
+{
+  "development": {
+    "fast504": {
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda:0",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "shared_adapter_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large-opt-in",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false,
+          "inference_configuration": {
+            "resolution": 504,
+            "precision": "native",
+            "path": "fast",
+            "sky_policy": "legacy_fill"
+          }
+        }
+      },
+      "summary": {
+        "frames": 336,
+        "AbsRel": 0.4233823742675876,
+        "RMSE_m": 1.586935839007805,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -0.616290240634724,
+        "near_ROI_over_050m": 0.16845967955524047,
+        "static_false_safe_215": 11,
+        "static_false_stop_215": 94,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.09621305850305362,
+          "p95": 0.10368801174990949,
+          "p99": 0.15326707295062067
+        },
+        "mean_latency_s": 0.09936840651785349
+      },
+      "torch_peak_allocated_mib": 1466.41650390625
+    },
+    "fast336": {
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda:0",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "shared_adapter_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large-opt-in",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false,
+          "inference_configuration": {
+            "resolution": 336,
+            "precision": "native",
+            "path": "fast",
+            "sky_policy": "legacy_fill"
+          }
+        }
+      },
+      "summary": {
+        "frames": 336,
+        "AbsRel": 0.4053179785183583,
+        "RMSE_m": 1.6814704529703133,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -0.7510876728890351,
+        "near_ROI_over_050m": 0.10250186641502014,
+        "static_false_safe_215": 9,
+        "static_false_stop_215": 95,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.05846962349824025,
+          "p95": 0.06226554000386386,
+          "p99": 0.06788951144881138
+        },
+        "mean_latency_s": 0.05916347329152164
+      },
+      "torch_peak_allocated_mib": 1370.9365234375
+    }
+  },
+  "validation": {
+    "fast504": {
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda:0",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "shared_adapter_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large-opt-in",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false,
+          "inference_configuration": {
+            "resolution": 504,
+            "precision": "native",
+            "path": "fast",
+            "sky_policy": "legacy_fill"
+          }
+        }
+      },
+      "summary": {
+        "frames": 48,
+        "AbsRel": 0.419848463184951,
+        "RMSE_m": 2.2881361543580767,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -1.8880008487787119,
+        "near_ROI_over_050m": 0.03948553383201376,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 20,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.09322743599841488,
+          "p95": 0.09675349984936474,
+          "p99": 0.18736367357756556
+        },
+        "mean_latency_s": 0.09711627704170193
+      },
+      "torch_peak_allocated_mib": 1466.41650390625
+    },
+    "fast336": {
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda:0",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "shared_adapter_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large-opt-in",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false,
+          "inference_configuration": {
+            "resolution": 336,
+            "precision": "native",
+            "path": "fast",
+            "sky_policy": "legacy_fill"
+          }
+        }
+      },
+      "summary": {
+        "frames": 48,
+        "AbsRel": 0.4468531496170109,
+        "RMSE_m": 2.5789071089091955,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -2.0957543518667827,
+        "near_ROI_over_050m": 0.03981760462309074,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 20,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.05586352500176872,
+          "p95": 0.05872904830030166,
+          "p99": 0.059337287470625596
+        },
+        "mean_latency_s": 0.05619902164562518
+      },
+      "torch_peak_allocated_mib": 1370.9365234375
+    }
+  },
+  "test": {
+    "fast504": {
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda:0",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "shared_adapter_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large-opt-in",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false,
+          "inference_configuration": {
+            "resolution": 504,
+            "precision": "native",
+            "path": "fast",
+            "sky_policy": "legacy_fill"
+          }
+        }
+      },
+      "summary": {
+        "frames": 48,
+        "AbsRel": 0.41820803571878895,
+        "RMSE_m": 2.5175628481706043,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -2.1231955710639734,
+        "near_ROI_over_050m": 0.26296495600281755,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 17,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.09466325449830038,
+          "p95": 0.10007216674712253,
+          "p99": 0.20649570615918514
+        },
+        "mean_latency_s": 0.0993335156657243
+      },
+      "torch_peak_allocated_mib": 1466.41650390625
+    },
+    "fast336": {
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda:0",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "shared_adapter_sha256": "b962e26612fa8797f1f05a7aa625c6e25485854f69c28241baafab4f0efea732",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large-opt-in",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false,
+          "inference_configuration": {
+            "resolution": 336,
+            "precision": "native",
+            "path": "fast",
+            "sky_policy": "legacy_fill"
+          }
+        }
+      },
+      "summary": {
+        "frames": 48,
+        "AbsRel": 0.450486147857954,
+        "RMSE_m": 2.807101092213599,
+        "paired_coverage": 1.0,
+        "near_paired_coverage": 1.0,
+        "signed_bias_m": -2.361542896871408,
+        "near_ROI_over_050m": 0.2317727235346489,
+        "static_false_safe_215": 0,
+        "static_false_stop_215": 18,
+        "unknown_inhibited_GT_clear": 0,
+        "latency_percentiles_s": {
+          "p50": 0.05695479350106325,
+          "p95": 0.059823420054090096,
+          "p99": 0.06074272036275943
+        },
+        "mean_latency_s": 0.05700187756337982
+      },
+      "torch_peak_allocated_mib": 1370.9365234375
+    }
+  }
+}

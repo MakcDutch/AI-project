@@ -1,0 +1,27 @@
+{
+  "flown": false,
+  "ready": true,
+  "processes_alive": {
+    "supervisor": true,
+    "launcher": true,
+    "gui": true
+  },
+  "px4_alive": true,
+  "pose": {
+    "x": -7.102878759122327e-11,
+    "y": -3.540704258644662e-18,
+    "z": -0.013000902413891346,
+    "qw": 1.0,
+    "qx": -1.4509487820188818e-17,
+    "qy": 2.6946703666509706e-09,
+    "qz": -5.3489985757625154e-18
+  },
+  "collision": false,
+  "commander": "INFO  [commander] Disarmed\nINFO  [commander] navigation mode: Hold\nINFO  [commander] user intended navigation mode: Hold\nINFO  [commander] in failsafe: no\ncommander: cycle: 67933 events, 0us elapsed, 0.00us avg, min 0us max 0us 14.789us rms\ncommander: preflight check: 7550 events, 0us elapsed, 0.00us avg, min 0us max 0us 0.000us rms\n",
+  "RGB_settings": [
+    640,
+    360,
+    30
+  ],
+  "verification": "read-only; all experiments remain manually triggered"
+}

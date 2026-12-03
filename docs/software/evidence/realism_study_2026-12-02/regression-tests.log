@@ -1,0 +1,174 @@
+test_all_blocked_stops (test_controller.ControllerTests.test_all_blocked_stops) ... ok
+test_avoidance_recovery_brakes_before_forward (test_controller.ControllerTests.test_avoidance_recovery_brakes_before_forward) ... ok
+test_center_brakes_then_avoids_left (test_controller.ControllerTests.test_center_brakes_then_avoids_left) ... ok
+test_choose_left_when_right_blocked (test_controller.ControllerTests.test_choose_left_when_right_blocked) ... ok
+test_choose_right_when_left_blocked (test_controller.ControllerTests.test_choose_right_when_left_blocked) ... ok
+test_config_and_command_validation (test_controller.ControllerTests.test_config_and_command_validation) ... ok
+test_dynamic_distance (test_controller.ControllerTests.test_dynamic_distance) ... ok
+test_dynamic_distance_overflow_stops (test_controller.ControllerTests.test_dynamic_distance_overflow_stops) ... ok
+test_failure_requires_recovery (test_controller.ControllerTests.test_failure_requires_recovery) ... ok
+test_free_path_and_bounds (test_controller.ControllerTests.test_free_path_and_bounds) ... ok
+test_hysteresis (test_controller.ControllerTests.test_hysteresis) ... ok
+test_invalid_values_and_missing_maps (test_controller.ControllerTests.test_invalid_values_and_missing_maps) ... ok
+test_lateral_disabled_by_default (test_controller.ControllerTests.test_lateral_disabled_by_default) ... ok
+test_left_or_right_obstacle_does_not_force_center_avoidance (test_controller.ControllerTests.test_left_or_right_obstacle_does_not_force_center_avoidance) ... ok
+test_no_direct_left_right_switch (test_controller.ControllerTests.test_no_direct_left_right_switch) ... ok
+test_partial_coverage_unknown (test_controller.ControllerTests.test_partial_coverage_unknown) ... ok
+test_single_pixel_obstacle_is_not_lost_in_percentile (test_controller.ControllerTests.test_single_pixel_obstacle_is_not_lost_in_percentile) ... ok
+test_small_invalid_patch_is_ignored (test_controller.ControllerTests.test_small_invalid_patch_is_ignored) ... ok
+test_stale_future_and_duplicate (test_controller.ControllerTests.test_stale_future_and_duplicate) ... ok
+test_invalid_roi (test_controller.SectorTests.test_invalid_roi) ... ok
+test_roi_excludes_unobserved_area (test_controller.SectorTests.test_roi_excludes_unobserved_area) ... ok
+test_tiny_or_empty_roi_is_unknown (test_controller.SectorTests.test_tiny_or_empty_roi_is_unknown) ... ok
+test_analytic_wall_and_floor_use_optical_z_not_range (test_depth_accuracy.AccuracyTests.test_analytic_wall_and_floor_use_optical_z_not_range) ... ok
+test_camera_edge_coordinates_are_converted_to_remap_indices (test_depth_accuracy.AccuracyTests.test_camera_edge_coordinates_are_converted_to_remap_indices) ... ok
+test_near_roi_does_not_hide_or_misattribute_outside_outliers (test_depth_accuracy.AccuracyTests.test_near_roi_does_not_hide_or_misattribute_outside_outliers) ... ok
+test_no_gt_fitted_scale_or_invalid_fill (test_depth_accuracy.AccuracyTests.test_no_gt_fitted_scale_or_invalid_fill) ... ok
+test_signed_errors_keep_overestimation_and_missing_near_pixels (test_depth_accuracy.AccuracyTests.test_signed_errors_keep_overestimation_and_missing_near_pixels) ... ok
+test_static_false_free_requires_all_known_clear_sectors (test_depth_accuracy.AccuracyTests.test_static_false_free_requires_all_known_clear_sectors) ... ok
+test_command_error_latches_and_watchdog_retries_stop (test_drone.DroneTests.test_command_error_latches_and_watchdog_retries_stop) ... ok
+test_connection_error (test_drone.DroneTests.test_connection_error) ... ok
+test_disconnected_adapter_cannot_send (test_drone.DroneTests.test_disconnected_adapter_cannot_send) ... ok
+test_factory_defaults_to_mock_and_replay_commands_work (test_drone.DroneTests.test_factory_defaults_to_mock_and_replay_commands_work) ... ok
+test_fake_live_sdk_video_telemetry_commands_and_close (test_drone.DroneTests.test_fake_live_sdk_video_telemetry_commands_and_close) ... ok
+test_freshness_and_command_limits (test_drone.DroneTests.test_freshness_and_command_limits) ... ok
+test_live_requires_two_explicit_gates (test_drone.DroneTests.test_live_requires_two_explicit_gates) ... ok
+test_mock_and_replay_do_not_import_sdk (test_drone.DroneTests.test_mock_and_replay_do_not_import_sdk) ... ok
+test_repeated_new_commands_cannot_extend_old_observation (test_drone.DroneTests.test_repeated_new_commands_cannot_extend_old_observation) ... ok
+test_video_and_telemetry_errors_inhibit_motion (test_drone.DroneTests.test_video_and_telemetry_errors_inhibit_motion) ... ok
+test_watchdog_and_operator_override_latch (test_drone.DroneTests.test_watchdog_and_operator_override_latch) ... ok
+test_watchdog_runs_without_new_controller_commands (test_drone.DroneTests.test_watchdog_runs_without_new_controller_commands) ... ok
+test_da3_actual_predict_preprocess_and_scale (test_model_integration.ExistingWrapperTransformTests.test_da3_actual_predict_preprocess_and_scale) ... ok
+test_metric3d_actual_predict_preprocess_scale_and_inf_clamp (test_model_integration.ExistingWrapperTransformTests.test_metric3d_actual_predict_preprocess_scale_and_inf_clamp) ... ok
+test_bad_calibration (test_model_integration.ModelIntegrationTests.test_bad_calibration) ... ok
+test_calibration_preserves_team_focal_convention (test_model_integration.ModelIntegrationTests.test_calibration_preserves_team_focal_convention) ... ok
+test_cli_models_manifest_and_mock_execution (test_model_integration.ModelIntegrationTests.test_cli_models_manifest_and_mock_execution) ... ok
+test_download_gate_precedes_model_import (test_model_integration.ModelIntegrationTests.test_download_gate_precedes_model_import) ... ok
+test_factory_uses_existing_constructor_signatures (test_model_integration.ModelIntegrationTests.test_factory_uses_existing_constructor_signatures) ... ok
+test_invalid_and_saturated_output_is_unknown (test_model_integration.ModelIntegrationTests.test_invalid_and_saturated_output_is_unknown) ... ok
+test_mock_execution_and_failure_and_delay (test_model_integration.ModelIntegrationTests.test_mock_execution_and_failure_and_delay) ... ok
+test_model_dependency_error_has_context (test_model_integration.ModelIntegrationTests.test_model_dependency_error_has_context) ... ok
+test_out_of_order_adapter_command_is_rejected (test_model_integration.ModelIntegrationTests.test_out_of_order_adapter_command_is_rejected) ... ok
+test_rgb_focal_alignment_and_no_double_scaling (test_model_integration.ModelIntegrationTests.test_rgb_focal_alignment_and_no_double_scaling) ... ok
+test_wrong_shape_and_bad_rgb_fail_closed (test_model_integration.ModelIntegrationTests.test_wrong_shape_and_bad_rgb_fail_closed) ... ok
+test_calibration_and_video_hash_mismatch (test_prediction_exchange.PredictionExchangeTests.test_calibration_and_video_hash_mismatch) ... ok
+test_cli_multiple_models_and_logs (test_prediction_exchange.PredictionExchangeTests.test_cli_multiple_models_and_logs) ... ok
+test_correct_hash_cannot_hide_bad_npy_dtype_or_shape (test_prediction_exchange.PredictionExchangeTests.test_correct_hash_cannot_hide_bad_npy_dtype_or_shape) ... ok
+test_correct_hash_cannot_hide_corrupted_npy (test_prediction_exchange.PredictionExchangeTests.test_correct_hash_cannot_hide_corrupted_npy) ... ok
+test_corrupted_and_missing_files_fail_closed (test_prediction_exchange.PredictionExchangeTests.test_corrupted_and_missing_files_fail_closed) ... ok
+test_deterministic_replay_and_virtual_delays (test_prediction_exchange.PredictionExchangeTests.test_deterministic_replay_and_virtual_delays) ... ok
+test_export_preserves_invalid_values_and_latency (test_prediction_exchange.PredictionExchangeTests.test_export_preserves_invalid_values_and_latency) ... ok
+test_export_rejects_dtype_shape_and_duplicate (test_prediction_exchange.PredictionExchangeTests.test_export_rejects_dtype_shape_and_duplicate) ... ok
+test_frame_geometry_and_intrinsics_rejected (test_prediction_exchange.PredictionExchangeTests.test_frame_geometry_and_intrinsics_rejected) ... ok
+test_incomplete_export_is_not_published (test_prediction_exchange.PredictionExchangeTests.test_incomplete_export_is_not_published) ... ok
+test_invalid_json_and_missing_essential_metadata (test_prediction_exchange.PredictionExchangeTests.test_invalid_json_and_missing_essential_metadata) ... ok
+test_missing_duplicate_or_invalid_frame_id (test_prediction_exchange.PredictionExchangeTests.test_missing_duplicate_or_invalid_frame_id) ... ok
+test_nonmetric_units_and_radial_depth_rejected (test_prediction_exchange.PredictionExchangeTests.test_nonmetric_units_and_radial_depth_rejected) ... ok
+test_path_traversal_and_symlink_rejected (test_prediction_exchange.PredictionExchangeTests.test_path_traversal_and_symlink_rejected) ... ok
+test_prediction_count_must_match_full_video (test_prediction_exchange.PredictionExchangeTests.test_prediction_count_must_match_full_video) ... ok
+test_saturation_is_explicit_unknown (test_prediction_exchange.PredictionExchangeTests.test_saturation_is_explicit_unknown) ... ok
+test_scenario_camera_id_and_calibration_id_checks (test_prediction_exchange.PredictionExchangeTests.test_scenario_camera_id_and_calibration_id_checks) ... ok
+test_step_by_step_import (test_prediction_exchange.PredictionExchangeTests.test_step_by_step_import) ... ok
+test_synthetic_requires_explicit_opt_in (test_prediction_exchange.PredictionExchangeTests.test_synthetic_requires_explicit_opt_in) ... ok
+test_timestamp_mismatch_stops_then_requires_recovery (test_prediction_exchange.PredictionExchangeTests.test_timestamp_mismatch_stops_then_requires_recovery) ... ok
+test_timestamp_source_and_rgb_identity_checks (test_prediction_exchange.PredictionExchangeTests.test_timestamp_source_and_rgb_identity_checks) ... ok
+test_two_model_exports_import_replay_and_mock_execution (test_prediction_exchange.PredictionExchangeTests.test_two_model_exports_import_replay_and_mock_execution) ... ok
+test_unknown_provisional_or_unverified_calibration_is_blocked (test_prediction_exchange.PredictionExchangeTests.test_unknown_provisional_or_unverified_calibration_is_blocked) ... ok
+test_holdout_split_and_collision_geometry (test_realistic_scenes.RealismTests.test_holdout_split_and_collision_geometry) ... ok
+test_lighting_only_pair_preserves_geometry_and_materials (test_realistic_scenes.RealismTests.test_lighting_only_pair_preserves_geometry_and_materials) ... ok
+test_material_only_pair_preserves_exact_geometry (test_realistic_scenes.RealismTests.test_material_only_pair_preserves_exact_geometry) ... ok
+test_optical_axes_and_pixel_center_projection (test_realistic_scenes.RealismTests.test_optical_axes_and_pixel_center_projection) ... ok
+test_static_false_stop_is_distinct_from_unknown (test_realistic_scenes.RealismTests.test_static_false_stop_is_distinct_from_unknown) ... ok
+test_cli_synthetic_headless (test_replay.RecordedVideoTests.test_cli_synthetic_headless) ... ok
+test_missing_and_malformed_video (test_replay.RecordedVideoTests.test_missing_and_malformed_video) ... ok
+test_multiple_recorded_scenarios_cli (test_replay.RecordedVideoTests.test_multiple_recorded_scenarios_cli) ... ok
+test_timestamp_validation (test_replay.RecordedVideoTests.test_timestamp_validation) ... ok
+test_video_indices_rgb_and_timestamp_sources (test_replay.RecordedVideoTests.test_video_indices_rgb_and_timestamp_sources) ... ok
+test_all_synthetic_scenarios_and_determinism (test_replay.ReplayTests.test_all_synthetic_scenarios_and_determinism) ... ok
+test_bad_sequence_and_invalid_config (test_replay.ReplayTests.test_bad_sequence_and_invalid_config) ... ok
+test_decisions_do_not_modify_recorded_observations (test_replay.ReplayTests.test_decisions_do_not_modify_recorded_observations) ... ok
+test_inference_failure_stops_and_recovers (test_replay.ReplayTests.test_inference_failure_stops_and_recovers) ... ok
+test_json_and_csv_logs (test_replay.ReplayTests.test_json_and_csv_logs) ... ok
+test_late_frames_are_logged_as_stop (test_replay.ReplayTests.test_late_frames_are_logged_as_stop) ... ok
+test_npy_alignment_missing_and_wrong_shape (test_replay.ReplayTests.test_npy_alignment_missing_and_wrong_shape) ... ok
+test_realtime_pacing_with_fake_clock (test_replay.ReplayTests.test_realtime_pacing_with_fake_clock) ... ok
+test_realtime_slow_inference_causes_stop (test_replay.ReplayTests.test_realtime_slow_inference_causes_stop) ... ok
+test_step_iterator_is_lazy (test_replay.ReplayTests.test_step_iterator_is_lazy) ... ok
+test_virtual_inference_and_communication_age (test_replay.ReplayTests.test_virtual_inference_and_communication_age) ... ok
+test_visualization_renders_without_a_display (test_replay.ReplayTests.test_visualization_renders_without_a_display) ... ok
+test_confirmed_landing_disarms (test_simulation_adapter.AdapterFailureTests.test_confirmed_landing_disarms) ... ok
+test_failed_setpoint_is_propagated (test_simulation_adapter.AdapterFailureTests.test_failed_setpoint_is_propagated) ... ok
+test_landing_failure_never_disarms (test_simulation_adapter.AdapterFailureTests.test_landing_failure_never_disarms) ... ok
+test_controller_accepts_decoded_metric_frame (test_simulation_adapter.CameraTests.test_controller_accepts_decoded_metric_frame) ... ok
+test_invalid_metadata (test_simulation_adapter.CameraTests.test_invalid_metadata) ... ok
+test_invalid_values_unknown (test_simulation_adapter.CameraTests.test_invalid_values_unknown) ... ok
+test_padding (test_simulation_adapter.CameraTests.test_padding) ... ok
+test_units_shape_stamp (test_simulation_adapter.CameraTests.test_units_shape_stamp) ... ok
+test_entity_ids_without_names_still_latch_wall_collision (test_simulation_adapter.ContactTests.test_entity_ids_without_names_still_latch_wall_collision) ... ok
+test_ambiguous_depth_topics_rejected (test_simulation_adapter.DiscoveryTests.test_ambiguous_depth_topics_rejected) ... ok
+test_transport_publisher_uses_property (test_simulation_adapter.DiscoveryTests.test_transport_publisher_uses_property) ... ok
+test_stalled_command_loop_terminates_only_owned_sdk (test_simulation_adapter.IndependentWatchdogTests.test_stalled_command_loop_terminates_only_owned_sdk) ... ok
+test_coordinates (test_simulation_adapter.MappingTests.test_coordinates) ... ok
+test_forward_si (test_simulation_adapter.MappingTests.test_forward_si) ... ok
+test_guard_rejects_unrelated_process (test_simulation_adapter.MappingTests.test_guard_rejects_unrelated_process) ... ok
+test_invalid_rc (test_simulation_adapter.MappingTests.test_invalid_rc) ... ok
+test_right_up_yaw_and_diagonal_limit (test_simulation_adapter.MappingTests.test_right_up_yaw_and_diagonal_limit) ... ok
+test_stop_brake (test_simulation_adapter.MappingTests.test_stop_brake) ... ok
+test_delayed_mode_telemetry_keeps_watchdog_fresh_with_zero_stream (test_simulation_adapter.OffboardEntryTests.test_delayed_mode_telemetry_keeps_watchdog_fresh_with_zero_stream) ... ok
+test_receipt_clocks_stay_in_their_original_domains (test_simulation_adapter.TelemetryClockTests.test_receipt_clocks_stay_in_their_original_domains) ... ok
+test_gui_config_does_not_offer_pause_reset_controls (test_simulation_demo.DemoLifecycleTests.test_gui_config_does_not_offer_pause_reset_controls) ... ok
+test_owned_process_can_be_stopped_without_affecting_other_process (test_simulation_demo.DemoLifecycleTests.test_owned_process_can_be_stopped_without_affecting_other_process) ... ok
+test_prepare_is_idempotent_and_never_starts_flight (test_simulation_demo.DemoLifecycleTests.test_prepare_is_idempotent_and_never_starts_flight) ... ok
+test_recycled_pid_is_never_signalled (test_simulation_demo.DemoLifecycleTests.test_recycled_pid_is_never_signalled) ... ok
+test_smoke_and_flight_commands_are_separate_and_use_verified_config (test_simulation_demo.DemoLifecycleTests.test_smoke_and_flight_commands_are_separate_and_use_verified_config) ... ok
+test_start_rejects_missing_demo_before_spawning_anything (test_simulation_demo.DemoLifecycleTests.test_start_rejects_missing_demo_before_spawning_anything) ... ok
+test_start_rejects_reusing_flown_spawn (test_simulation_demo.DemoLifecycleTests.test_start_rejects_reusing_flown_spawn) ... ok
+test_stop_with_no_live_owned_process_is_harmless (test_simulation_demo.DemoLifecycleTests.test_stop_with_no_live_owned_process_is_harmless) ... ok
+test_actual_neural_provider_and_px4_without_flight (test_simulation_live.LiveNeuralSmoke.test_actual_neural_provider_and_px4_without_flight) ... skipped 'requires actual pretrained weights, CUDA and running X500/PX4; NEVER arms'
+test_real_rgb_pair_calibration_and_independent_gt (test_simulation_live.LiveRGBSmoke.test_real_rgb_pair_calibration_and_independent_gt) ... skipped 'requires actual rendered Gazebo RGB/depth'
+test_sensor_and_telemetry (test_simulation_live.LiveSmoke.test_sensor_and_telemetry) ... skipped 'requires running real Gazebo/PX4 SITL'
+test_rgb_settings_preserve_reference_sensor_and_upstream_source (test_simulation_rgb.CameraOverlayTests.test_rgb_settings_preserve_reference_sensor_and_upstream_source) ... ok
+test_partial_ipc_reads_and_truncation (test_simulation_rgb.NativeBoundaryTests.test_partial_ipc_reads_and_truncation) ... ok
+test_rgb_keeps_native_receipt_before_pipe_queue_delay (test_simulation_rgb.NativeBoundaryTests.test_rgb_keeps_native_receipt_before_pipe_queue_delay) ... ok
+test_camera_info_dimensions_are_enforced (test_simulation_rgb.PairingTests.test_camera_info_dimensions_are_enforced) ... ok
+test_pair_rejects_mismatched_capture_stamp_and_reset (test_simulation_rgb.PairingTests.test_pair_rejects_mismatched_capture_stamp_and_reset) ... ok
+test_rgb_transport_fault_is_latched (test_simulation_rgb.PairingTests.test_rgb_transport_fault_is_latched) ... ok
+test_bounded_queue_drops_intermediate_inputs (test_simulation_rgb.ProviderTests.test_bounded_queue_drops_intermediate_inputs) ... ok
+test_demo_model_and_scenario_flags_reach_existing_runner (test_simulation_rgb.ProviderTests.test_demo_model_and_scenario_flags_reach_existing_runner) ... ok
+test_estimate_rejects_relative_units_and_shape (test_simulation_rgb.ProviderTests.test_estimate_rejects_relative_units_and_shape) ... ok
+test_inference_exception_latches_no_prediction (test_simulation_rgb.ProviderTests.test_inference_exception_latches_no_prediction) ... ok
+test_neural_source_never_uses_gt_and_keeps_capture_age (test_simulation_rgb.ProviderTests.test_neural_source_never_uses_gt_and_keeps_capture_age) ... ok
+test_no_moving_gate_for_slow_or_bad_scale (test_simulation_rgb.ProviderTests.test_no_moving_gate_for_slow_or_bad_scale) ... ok
+test_stale_capture_stops_even_with_recent_processing (test_simulation_rgb.ProviderTests.test_stale_capture_stops_even_with_recent_processing) ... ok
+test_intrinsics_reject_nonfinite_distortion_and_zero_focal (test_simulation_rgb.RGBTests.test_intrinsics_reject_nonfinite_distortion_and_zero_focal) ... ok
+test_metrics_do_not_rescale_or_fill_holes (test_simulation_rgb.RGBTests.test_metrics_do_not_rescale_or_fill_holes) ... ok
+test_projection_uses_fov_not_naive_resize (test_simulation_rgb.RGBTests.test_projection_uses_fov_not_naive_resize) ... ok
+test_reject_bad_encoding_size_bytes_and_time (test_simulation_rgb.RGBTests.test_reject_bad_encoding_size_bytes_and_time) ... ok
+test_rgb_bgr_alpha_stride_and_capture_time (test_simulation_rgb.RGBTests.test_rgb_bgr_alpha_stride_and_capture_time) ... ok
+test_failure_invalidates_good_measurements (test_simulation_safety.MeasurementTests.test_failure_invalidates_good_measurements) ... ok
+test_measured_stopping_metrics (test_simulation_safety.MeasurementTests.test_measured_stopping_metrics) ... ok
+test_no_contact_monitor_cannot_claim_collision_free (test_simulation_safety.MeasurementTests.test_no_contact_monitor_cannot_claim_collision_free) ... ok
+test_zero_setpoint_does_not_prove_stop (test_simulation_safety.MeasurementTests.test_zero_setpoint_does_not_prove_stop) ... ok
+test_invalid_telemetry_keeps_failure_report_serializable (test_simulation_safety.MissingTelemetrySummaryTests.test_invalid_telemetry_keeps_failure_report_serializable) ... ok
+test_plot_measured_log_schema (test_simulation_safety.PlotTests.test_plot_measured_log_schema) ... /home/marko/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-3lw9662y because there was an issue with the default path ({configdir}); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+/home/marko/.local/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+ok
+test_empty_log_cannot_report_flight_success (test_simulation_safety.SafetyTests.test_empty_log_cannot_report_flight_success) ... ok
+test_envelope_rejection (test_simulation_safety.SafetyTests.test_envelope_rejection) ... ok
+test_independent_faults_latch_zero (test_simulation_safety.SafetyTests.test_independent_faults_latch_zero) ... ok
+test_invalid_config (test_simulation_safety.SafetyTests.test_invalid_config) ... ok
+test_valid (test_simulation_safety.SafetyTests.test_valid) ... ok
+
+----------------------------------------------------------------------
+Ran 158 tests in 3.734s
+
+OK (skipped=3)
+Wrote 6 decisions to /tmp/tmpafgypqra/results.json
+Wrote 16 decisions to /tmp/tmpvugnszow/fixture/log.json
+Wrote 8 decisions to /tmp/tmpvugnszow/fixture/single.csv
+Wrote 6 decisions to /tmp/tmp0r676vc_/synthetic.csv
+Wrote 8 decisions to /tmp/tmpjg6km7sc/results.json
+Demo already prepared; no flight started. GUI/start are separate commands.
+Demo stopped. Only recorded demo processes were signalled; logs retained.

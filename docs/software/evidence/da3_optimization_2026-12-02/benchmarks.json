@@ -1,0 +1,954 @@
+{
+  "development_grid": {
+    "schema": "da3_configuration_study_v1",
+    "subset": "development",
+    "corpus": "outputs/simulation/realism_study/corpus_v2",
+    "qualification_report": false,
+    "identity": {
+      "source": "da3",
+      "checkpoint": "depth-anything/DA3METRIC-LARGE",
+      "checkpoint_sha256": {
+        "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+      },
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_memory": 6086262784,
+        "capability": [
+          8,
+          6
+        ]
+      },
+      "cuda_runtime": "13.0",
+      "torch_cpu_threads": 8,
+      "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+      "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+      "model_metadata": {
+        "kind": "da3",
+        "model": "DA3-metric-large",
+        "convention": "camera_z_m",
+        "calibration_size": [
+          640,
+          360
+        ],
+        "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+        "distortion_handling": "no_undistortion",
+        "metric3d_saturation_is_unknown": false
+      }
+    },
+    "parameter_count": 334171394,
+    "configs": {
+      "baseline": {
+        "config": null,
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5432364653615809,
+          "RMSE_m": 1.7947838585964082,
+          "signed_bias_m": -0.62993156097263,
+          "near_ROI_over_050m": 0.3425742012559879,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.11033226549989195,
+            "p95": 0.11998706879894597,
+            "p99": 0.1569970064988229
+          },
+          "mean_latency_s": 0.11301744567851658
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3405.16015625
+      },
+      "array504": {
+        "config": {
+          "resolution": 504,
+          "precision": "native",
+          "path": "array_api"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5432353782044628,
+          "RMSE_m": 1.7947684204433627,
+          "signed_bias_m": -0.629938270394926,
+          "near_ROI_over_050m": 0.3425742012559879,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.09982577099981427,
+            "p95": 0.1045114996495613,
+            "p99": 0.10732179373731925
+          },
+          "mean_latency_s": 0.10051099885712185
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3405.16015625
+      },
+      "fast336": {
+        "config": {
+          "resolution": 336,
+          "precision": "native",
+          "path": "fast"
+        },
+        "status": "failed",
+        "error": "TypeError: argument of type 'NoneType' is not iterable"
+      },
+      "fast392": {
+        "config": {
+          "resolution": 392,
+          "precision": "native",
+          "path": "fast"
+        },
+        "status": "failed",
+        "error": "TypeError: argument of type 'NoneType' is not iterable"
+      },
+      "fast504": {
+        "config": {
+          "resolution": 504,
+          "precision": "native",
+          "path": "fast"
+        },
+        "status": "failed",
+        "error": "TypeError: argument of type 'NoneType' is not iterable"
+      },
+      "fast672": {
+        "config": {
+          "resolution": 672,
+          "precision": "native",
+          "path": "fast"
+        },
+        "status": "failed",
+        "error": "TypeError: argument of type 'NoneType' is not iterable"
+      },
+      "fast504fp16": {
+        "config": {
+          "resolution": 504,
+          "precision": "fp16",
+          "path": "fast"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5402421273652217,
+          "RMSE_m": 1.8012411191356474,
+          "signed_bias_m": -0.6406523217294235,
+          "near_ROI_over_050m": 0.32158190512178847,
+          "static_false_safe_215": 7,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.09353055649989983,
+            "p95": 0.09688370645217219,
+            "p99": 0.09869615330324451
+          },
+          "mean_latency_s": 0.09405108227682442
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3405.16015625
+      },
+      "fast504fp32": {
+        "config": {
+          "resolution": 504,
+          "precision": "fp32",
+          "path": "fast"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5404251976820985,
+          "RMSE_m": 1.801438711022919,
+          "signed_bias_m": -0.6398811012151402,
+          "near_ROI_over_050m": 0.32232870336118924,
+          "static_false_safe_215": 7,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.18295448749995558,
+            "p95": 0.1888321923013791,
+            "p99": 0.19025427081054658
+          },
+          "mean_latency_s": 0.18365829854441731
+        },
+        "torch_peak_allocated_mib": 1467.15087890625,
+        "torch_peak_reserved_mib": 1592.0,
+        "process_peak_RSS_mib": 3405.16015625
+      }
+    }
+  },
+  "development_confirmed": {
+    "schema": "da3_configuration_study_v1",
+    "subset": "development",
+    "corpus": "outputs/simulation/realism_study/corpus_v2",
+    "qualification_report": false,
+    "identity": {
+      "source": "da3",
+      "checkpoint": "depth-anything/DA3METRIC-LARGE",
+      "checkpoint_sha256": {
+        "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+      },
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_memory": 6086262784,
+        "capability": [
+          8,
+          6
+        ]
+      },
+      "cuda_runtime": "13.0",
+      "torch_cpu_threads": 8,
+      "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+      "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+      "model_metadata": {
+        "kind": "da3",
+        "model": "DA3-metric-large",
+        "convention": "camera_z_m",
+        "calibration_size": [
+          640,
+          360
+        ],
+        "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+        "distortion_handling": "no_undistortion",
+        "metric3d_saturation_is_unknown": false
+      }
+    },
+    "parameter_count": 334171394,
+    "configs": {
+      "baseline": {
+        "config": null,
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.543235164137402,
+          "RMSE_m": 1.7947653668227432,
+          "paired_coverage": 1.0,
+          "signed_bias_m": -0.629939282031045,
+          "near_ROI_over_050m": 0.3425742012559879,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.10991082100008498,
+            "p95": 0.12012171329988629,
+            "p99": 0.16922789650961934
+          },
+          "mean_latency_s": 0.11166427359847018
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.91796875
+      },
+      "fast336": {
+        "config": {
+          "resolution": 336,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.49432172765472837,
+          "RMSE_m": 1.899224620963016,
+          "paired_coverage": 1.0,
+          "signed_bias_m": -0.7751373565566277,
+          "near_ROI_over_050m": 0.21151990195743417,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 30,
+          "latency_percentiles_s": {
+            "p50": 0.05561700349971943,
+            "p95": 0.05923563695032499,
+            "p99": 0.06325390697093099
+          },
+          "mean_latency_s": 0.056227171366150026
+        },
+        "torch_peak_allocated_mib": 1370.9365234375,
+        "torch_peak_reserved_mib": 1416.0,
+        "process_peak_RSS_mib": 3404.91796875
+      },
+      "fast392": {
+        "config": {
+          "resolution": 392,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5238493004930963,
+          "RMSE_m": 1.8398010072299582,
+          "paired_coverage": 1.0,
+          "signed_bias_m": -0.683892106327412,
+          "near_ROI_over_050m": 0.2861826401092694,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 30,
+          "latency_percentiles_s": {
+            "p50": 0.06795921350021672,
+            "p95": 0.07087902089806448,
+            "p99": 0.07473628686773737
+          },
+          "mean_latency_s": 0.06836066214279006
+        },
+        "torch_peak_allocated_mib": 1400.68310546875,
+        "torch_peak_reserved_mib": 1474.0,
+        "process_peak_RSS_mib": 3404.91796875
+      },
+      "fast504": {
+        "config": {
+          "resolution": 504,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.543235164137402,
+          "RMSE_m": 1.7947653668227432,
+          "paired_coverage": 1.0,
+          "signed_bias_m": -0.629939282031045,
+          "near_ROI_over_050m": 0.3425742012559879,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.09497288850070618,
+            "p95": 0.10083122200048819,
+            "p99": 0.10767392877885869
+          },
+          "mean_latency_s": 0.09600249735711129
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.91796875
+      },
+      "fast672": {
+        "config": {
+          "resolution": 672,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5376046408779872,
+          "RMSE_m": 1.7498407686256645,
+          "paired_coverage": 1.0,
+          "signed_bias_m": -0.5882412135357685,
+          "near_ROI_over_050m": 0.312754358451875,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.1603609409994533,
+            "p95": 0.18280881515038339,
+            "p99": 0.2026516853805515
+          },
+          "mean_latency_s": 0.1641930617502112
+        },
+        "torch_peak_allocated_mib": 1576.50927734375,
+        "torch_peak_reserved_mib": 1916.0,
+        "process_peak_RSS_mib": 3404.91796875
+      },
+      "fast504fp16": {
+        "config": {
+          "resolution": 504,
+          "precision": "fp16",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5402422330768368,
+          "RMSE_m": 1.8012432717533104,
+          "paired_coverage": 1.0,
+          "signed_bias_m": -0.64065095313771,
+          "near_ROI_over_050m": 0.32158190512178847,
+          "static_false_safe_215": 7,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.09487267499753216,
+            "p95": 0.09962593695017857,
+            "p99": 0.10813696361816255
+          },
+          "mean_latency_s": 0.09596254177686855
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.91796875
+      },
+      "fast504sky": {
+        "config": {
+          "resolution": 504,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "unknown"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.5403342992885224,
+          "RMSE_m": 1.7840500553788943,
+          "paired_coverage": 0.9859092846032821,
+          "signed_bias_m": -0.6722821083820638,
+          "near_ROI_over_050m": 0.3425742012559879,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 33,
+          "latency_percentiles_s": {
+            "p50": 0.09575461849999556,
+            "p95": 0.10138732279974647,
+            "p99": 0.10438271542978328
+          },
+          "mean_latency_s": 0.09661212963387047
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.91796875
+      }
+    }
+  },
+  "development252": {
+    "schema": "da3_configuration_study_v1",
+    "subset": "development",
+    "corpus": "outputs/simulation/realism_study/corpus_v2",
+    "qualification_report": false,
+    "identity": {
+      "source": "da3",
+      "checkpoint": "depth-anything/DA3METRIC-LARGE",
+      "checkpoint_sha256": {
+        "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+      },
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_memory": 6086262784,
+        "capability": [
+          8,
+          6
+        ]
+      },
+      "cuda_runtime": "13.0",
+      "torch_cpu_threads": 8,
+      "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+      "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+      "model_metadata": {
+        "kind": "da3",
+        "model": "DA3-metric-large",
+        "convention": "camera_z_m",
+        "calibration_size": [
+          640,
+          360
+        ],
+        "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+        "distortion_handling": "no_undistortion",
+        "metric3d_saturation_is_unknown": false
+      }
+    },
+    "parameter_count": 334171394,
+    "configs": {
+      "fast252": {
+        "config": {
+          "resolution": 252,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 112,
+          "AbsRel": 0.4965725273726938,
+          "RMSE_m": 2.0646074625057955,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.7782482597753784,
+          "near_ROI_over_050m": 0.13188669236059572,
+          "static_false_safe_215": 8,
+          "static_false_stop_215": 34,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.038965762500083656,
+            "p95": 0.04136973384938755,
+            "p99": 0.08040861217181375
+          },
+          "mean_latency_s": 0.04076657595585077
+        },
+        "torch_peak_allocated_mib": 1333.77490234375,
+        "torch_peak_reserved_mib": 1368.0,
+        "process_peak_RSS_mib": 3404.62890625
+      }
+    }
+  },
+  "validation_grid": {
+    "schema": "da3_configuration_study_v1",
+    "subset": "validation",
+    "corpus": "outputs/simulation/da3_improvement/validation",
+    "qualification_report": false,
+    "identity": {
+      "source": "da3",
+      "checkpoint": "depth-anything/DA3METRIC-LARGE",
+      "checkpoint_sha256": {
+        "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+      },
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_memory": 6086262784,
+        "capability": [
+          8,
+          6
+        ]
+      },
+      "cuda_runtime": "13.0",
+      "torch_cpu_threads": 8,
+      "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+      "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+      "model_metadata": {
+        "kind": "da3",
+        "model": "DA3-metric-large",
+        "convention": "camera_z_m",
+        "calibration_size": [
+          640,
+          360
+        ],
+        "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+        "distortion_handling": "no_undistortion",
+        "metric3d_saturation_is_unknown": false
+      }
+    },
+    "parameter_count": 334171394,
+    "configs": {
+      "baseline": {
+        "config": null,
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.33640912564498027,
+          "RMSE_m": 0.9517062156057411,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.42304799163996526,
+          "near_ROI_over_050m": 0.15508221361931912,
+          "static_false_safe_215": 5,
+          "static_false_stop_215": 2,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.10806441249951604,
+            "p95": 0.11735496524925111,
+            "p99": 0.18452730020952018
+          },
+          "mean_latency_s": 0.11197927358330162
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.6796875
+      },
+      "fast252": {
+        "config": {
+          "resolution": 252,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.28201583142443176,
+          "RMSE_m": 1.1227696932345321,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.5844623505664156,
+          "near_ROI_over_050m": 0.09815511471752586,
+          "static_false_safe_215": 5,
+          "static_false_stop_215": 0,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.03939380399970105,
+            "p95": 0.04202778369999578,
+            "p99": 0.04288768296068156
+          },
+          "mean_latency_s": 0.03958228052094152
+        },
+        "torch_peak_allocated_mib": 1333.18701171875,
+        "torch_peak_reserved_mib": 1368.0,
+        "process_peak_RSS_mib": 3404.6796875
+      },
+      "fast336": {
+        "config": {
+          "resolution": 336,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.31632811059718857,
+          "RMSE_m": 1.0975483445193568,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.5738481275655664,
+          "near_ROI_over_050m": 0.1271267275674441,
+          "static_false_safe_215": 4,
+          "static_false_stop_215": 2,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.05547974349974538,
+            "p95": 0.05723571479993552,
+            "p99": 0.05742526297079167
+          },
+          "mean_latency_s": 0.055696232916564746
+        },
+        "torch_peak_allocated_mib": 1370.9365234375,
+        "torch_peak_reserved_mib": 1416.0,
+        "process_peak_RSS_mib": 3404.6796875
+      },
+      "fast392": {
+        "config": {
+          "resolution": 392,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.32415740768598533,
+          "RMSE_m": 1.016255421964588,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.5047258522319283,
+          "near_ROI_over_050m": 0.17038183280719532,
+          "static_false_safe_215": 4,
+          "static_false_stop_215": 3,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.0668434579984023,
+            "p95": 0.06909666630217544,
+            "p99": 0.07185042074957892
+          },
+          "mean_latency_s": 0.06723378045823362
+        },
+        "torch_peak_allocated_mib": 1400.68310546875,
+        "torch_peak_reserved_mib": 1474.0,
+        "process_peak_RSS_mib": 3404.6796875
+      },
+      "fast504": {
+        "config": {
+          "resolution": 504,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.33640912564498027,
+          "RMSE_m": 0.9517062156057411,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.42304799163996526,
+          "near_ROI_over_050m": 0.15508221361931912,
+          "static_false_safe_215": 5,
+          "static_false_stop_215": 2,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.09401518750019022,
+            "p95": 0.09719619600145961,
+            "p99": 0.0987075396004002
+          },
+          "mean_latency_s": 0.0942812056874421
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.6796875
+      },
+      "fast504fp16": {
+        "config": {
+          "resolution": 504,
+          "precision": "fp16",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.3365932290976226,
+          "RMSE_m": 0.9540870011742565,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -0.426449688605177,
+          "near_ROI_over_050m": 0.15555215327748736,
+          "static_false_safe_215": 5,
+          "static_false_stop_215": 2,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.09325109850033186,
+            "p95": 0.09548645134891558,
+            "p99": 0.0973785656999462
+          },
+          "mean_latency_s": 0.09356243589589515
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.6796875
+      }
+    }
+  },
+  "final_test": {
+    "schema": "da3_configuration_study_v1",
+    "subset": "test",
+    "corpus": "outputs/simulation/da3_improvement/test",
+    "qualification_report": false,
+    "identity": {
+      "source": "da3",
+      "checkpoint": "depth-anything/DA3METRIC-LARGE",
+      "checkpoint_sha256": {
+        "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+      },
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_memory": 6086262784,
+        "capability": [
+          8,
+          6
+        ]
+      },
+      "cuda_runtime": "13.0",
+      "torch_cpu_threads": 8,
+      "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+      "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+      "model_metadata": {
+        "kind": "da3",
+        "model": "DA3-metric-large",
+        "convention": "camera_z_m",
+        "calibration_size": [
+          640,
+          360
+        ],
+        "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+        "distortion_handling": "no_undistortion",
+        "metric3d_saturation_is_unknown": false
+      }
+    },
+    "parameter_count": 334171394,
+    "configs": {
+      "baseline": {
+        "config": null,
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.3117569545107152,
+          "RMSE_m": 1.6268315573298093,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -1.1276371648455203,
+          "near_ROI_over_050m": 0.21457642679193936,
+          "static_false_safe_215": 0,
+          "static_false_stop_215": 4,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.11238106800010428,
+            "p95": 0.13580279009856894,
+            "p99": 0.28793925197049275
+          },
+          "mean_latency_s": 0.12056984545824889
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.734375
+      },
+      "fast336": {
+        "config": {
+          "resolution": 336,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.3464845416384705,
+          "RMSE_m": 2.0000961623369777,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -1.4191967765827904,
+          "near_ROI_over_050m": 0.15357610031749092,
+          "static_false_safe_215": 0,
+          "static_false_stop_215": 5,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.05691311750160821,
+            "p95": 0.06126193685176986,
+            "p99": 0.06440851839026436
+          },
+          "mean_latency_s": 0.057523887854586064
+        },
+        "torch_peak_allocated_mib": 1370.9365234375,
+        "torch_peak_reserved_mib": 1416.0,
+        "process_peak_RSS_mib": 3404.734375
+      },
+      "metric3d": {
+        "config": null,
+        "status": "measured",
+        "summary": {
+          "frames": 48,
+          "AbsRel": 0.41568217851056993,
+          "RMSE_m": 2.053261704755703,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -1.3777904529766536,
+          "near_ROI_over_050m": 0.34142489663468384,
+          "static_false_safe_215": 0,
+          "static_false_stop_215": 8,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.31444813100097235,
+            "p95": 0.32280667904888105,
+            "p99": 0.32339940265930633
+          },
+          "mean_latency_s": 0.3155324231662083
+        },
+        "torch_peak_allocated_mib": 1986.9716796875,
+        "torch_peak_reserved_mib": 2264.0,
+        "process_peak_RSS_mib": 3404.734375,
+        "identity": {
+          "source": "metric3d",
+          "checkpoint": "metric_depth_vit_small_800k.pth",
+          "checkpoint_sha256": {
+            "metric_depth_vit_small_800k.pth": "b34b2a2be9148054991cef7e417930e1320602ba7bc503b0ee4e7888543728f6"
+          },
+          "torch_version": "2.14.1+cu130",
+          "device": "cuda",
+          "gpu": {
+            "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+            "total_memory": 6086262784,
+            "capability": [
+              8,
+              6
+            ]
+          },
+          "cuda_runtime": "13.0",
+          "torch_cpu_threads": 8,
+          "wrapper_sha256": "d049c19c3790855af2543bf94987ced6291da137dd75f01dbd629459fa391e23",
+          "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+          "model_metadata": {
+            "kind": "metric3d",
+            "model": "metric3d_vit_small",
+            "convention": "camera_z_m",
+            "calibration_size": [
+              640,
+              360
+            ],
+            "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+            "distortion_handling": "no_undistortion",
+            "metric3d_saturation_is_unknown": true
+          }
+        }
+      }
+    }
+  },
+  "approach_predictions": {
+    "schema": "da3_configuration_study_v1",
+    "subset": "sequence",
+    "corpus": "outputs/simulation/da3_improvement/approach",
+    "qualification_report": false,
+    "identity": {
+      "source": "da3",
+      "checkpoint": "depth-anything/DA3METRIC-LARGE",
+      "checkpoint_sha256": {
+        "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+      },
+      "torch_version": "2.14.1+cu130",
+      "device": "cuda",
+      "gpu": {
+        "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "total_memory": 6086262784,
+        "capability": [
+          8,
+          6
+        ]
+      },
+      "cuda_runtime": "13.0",
+      "torch_cpu_threads": 8,
+      "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+      "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+      "model_metadata": {
+        "kind": "da3",
+        "model": "DA3-metric-large",
+        "convention": "camera_z_m",
+        "calibration_size": [
+          640,
+          360
+        ],
+        "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+        "distortion_handling": "no_undistortion",
+        "metric3d_saturation_is_unknown": false
+      }
+    },
+    "parameter_count": 334171394,
+    "configs": {
+      "baseline": {
+        "config": null,
+        "status": "measured",
+        "summary": {
+          "frames": 42,
+          "AbsRel": 0.43261183862958424,
+          "RMSE_m": 1.3326245187536014,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -1.1402372870992659,
+          "near_ROI_over_050m": 0.0,
+          "static_false_safe_215": 0,
+          "static_false_stop_215": 25,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.1107861074997345,
+            "p95": 0.11710356635048809,
+            "p99": 0.1196953218087583
+          },
+          "mean_latency_s": 0.11118737119059438
+        },
+        "torch_peak_allocated_mib": 1466.41650390625,
+        "torch_peak_reserved_mib": 1588.0,
+        "process_peak_RSS_mib": 3404.7890625
+      },
+      "fast336": {
+        "config": {
+          "resolution": 336,
+          "precision": "native",
+          "path": "fast",
+          "sky_policy": "legacy_fill"
+        },
+        "status": "measured",
+        "summary": {
+          "frames": 42,
+          "AbsRel": 0.4439556479637125,
+          "RMSE_m": 1.3727877620479831,
+          "paired_coverage": 1.0,
+          "near_paired_coverage": 1.0,
+          "signed_bias_m": -1.174839040330369,
+          "near_ROI_over_050m": 0.0,
+          "static_false_safe_215": 0,
+          "static_false_stop_215": 25,
+          "unknown_inhibited_GT_clear": 0,
+          "latency_percentiles_s": {
+            "p50": 0.05470898499879695,
+            "p95": 0.05593729704851284,
+            "p99": 0.05685116642005596
+          },
+          "mean_latency_s": 0.05485609788082088
+        },
+        "torch_peak_allocated_mib": 1370.9365234375,
+        "torch_peak_reserved_mib": 1414.0,
+        "process_peak_RSS_mib": 3404.7890625
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "splits": [
+    "development",
+    "validation",
+    "test"
+  ],
+  "modes": [
+    "textured",
+    "ambiguous",
+    "small",
+    "pole",
+    "clutter",
+    "stationary",
+    "rotation",
+    "combined",
+    "lateral",
+    "dim"
+  ],
+  "frames_per_sequence": 18,
+  "thresholds": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "selection": "development minimize confirmed misses then new false stops; validation descriptive; test once after lock",
+  "sampling": "frame-sampled kinematic camera trajectory; no physical dynamics or motion blur; observed paused-world poses checked",
+  "source_sha256": "9d97c994f1f6a6bb16ef84514701675bf3213d9f7a9bb273b2d4c1de3b81960f",
+  "flight_qualified": false,
+  "sampling_note": "Before any model evaluation, wait condition corrected to use rendered image stamps rather than paused simulation clock. All original captures preserved.",
+  "scene_recipe_sha256": "5225fff577eccb1eda4aef1b9a3b9e0e19cb53f1dca6d4068f17655de2a3261a",
+  "scope_note": "All modes of a generated context belong to one split; shared templates/material families limit scene independence. Warehouse analogue is separate postselection diagnosis."
+}

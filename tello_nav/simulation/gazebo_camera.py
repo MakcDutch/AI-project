@@ -140,5 +140,11 @@ class GazeboCamera:
                         collision_events=list(self.collision_events))
 
     def close(self):
-        for topic in self.node.subscribed_topics():
-            self.node.unsubscribe(topic)
+        # Destroy the native transport node while Python is still fully alive.
+        # Leaving its callback threads for interpreter teardown can abort after
+        # an otherwise successful smoke test (observed with the provider owner).
+        node, self.node = self.node, None
+        if node is not None:
+            for topic in node.subscribed_topics():
+                node.unsubscribe(topic)
+            del node

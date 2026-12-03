@@ -1,0 +1,39 @@
+{
+  "schema": "da3_improvement_protocol_v1",
+  "seed": 20261203,
+  "historical_baseline": "outputs/simulation/realism_study/corpus_v2",
+  "historical_all_previously_examined": true,
+  "development_scenes": [
+    "wall_plain",
+    "wall_textured",
+    "corridor_empty",
+    "corridor_detailed",
+    "corridor_dim",
+    "warehouse",
+    "courtyard"
+  ],
+  "validation_scenes": [
+    "validation_office",
+    "validation_workshop"
+  ],
+  "test_scenes": [
+    "test_atrium",
+    "test_loading_court"
+  ],
+  "split_unit": "whole environment identity; all material/lighting/view/distance variants stay together",
+  "selection": "Only development and validation. Prefer non-increased actual-controller false-safe count, non-increased near-ROI >0.5m overestimation, then AbsRel and latency. If no accuracy-improving candidate meets non-regression, select numerically equivalent fast native 504 as pipeline-only improvement.",
+  "test_policy": "Generate and evaluate only after selection.json is locked; no reselection from test results.",
+  "navigation_admission_wall_s": 0.15,
+  "training": "none unless first-party metric tuning support and memory feasibility are established",
+  "predeclared_selection_detail": {
+    "eligible": "paired and near paired coverage >=.9999; actual-controller false-safe disagreements, static false-safe and near-ROI >.5m errors must not exceed baseline on BOTH development and validation; offline inference P95 <=.15",
+    "ranking": [
+      "validation actual-controller false-safe",
+      "validation near-ROI >.5m error",
+      "validation AbsRel",
+      "P95 inference"
+    ],
+    "fallback": "fast504 numerical parity baseline, pipeline-only improvement; no navigation qualification claim",
+    "test_only_after_selection": true
+  }
+}

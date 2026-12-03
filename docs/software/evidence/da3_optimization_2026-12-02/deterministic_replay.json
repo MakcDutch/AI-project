@@ -1,0 +1,7 @@
+{
+  "frames": 42,
+  "same_original_timestamps": true,
+  "actual_controller_and_mock": true,
+  "records_identical": true,
+  "CPU_profiling_excluded": true
+}

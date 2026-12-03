@@ -1,0 +1,14 @@
+{
+  "qualification_report": false,
+  "flight": false,
+  "no_command_adapter": true,
+  "profile": {
+    "camera_SIM_fps": 30,
+    "target_RTF": 0.25
+  },
+  "gui_recording_requested": true,
+  "acquisition_before_native_wall_s": null,
+  "runs": [],
+  "owned_gui_returncode": -9,
+  "owned_recorder_returncode": null
+}

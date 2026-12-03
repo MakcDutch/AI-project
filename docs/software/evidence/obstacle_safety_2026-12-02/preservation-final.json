@@ -1,0 +1,18 @@
+{
+  "previous_optimization": {
+    "verified_files": 2774,
+    "mismatches": []
+  },
+  "historical_336": {
+    "verified_files": 1685,
+    "mismatches": []
+  },
+  "historical_96": {
+    "verified_files": 480,
+    "mismatches": []
+  },
+  "GT_flights": {
+    "verified_files": 9,
+    "mismatches": []
+  }
+}

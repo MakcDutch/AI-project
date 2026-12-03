@@ -1,0 +1,4209 @@
+{
+  "scenarios": {
+    "test_atrium": {
+      "records": [
+        {
+          "id": "test_atrium_h0.9_d0.7_v0",
+          "original_timestamp": 0.24000000000000002,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.0620041608810424,
+              "minimum_m": 1.0493419170379639,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.187767004966736,
+              "minimum_m": 1.1673767566680908,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.3511329889297485,
+              "minimum_m": 1.3224234580993652,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.6225897669792175,
+              "minimum_m": 0.6087846755981445,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.6670520305633545,
+              "minimum_m": 0.6521673202514648,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.7189232110977173,
+              "minimum_m": 0.7019352912902832,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d0.7_v1",
+          "original_timestamp": 0.48000000000000004,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.5118208050727844,
+              "minimum_m": 1.4757027626037598,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.339194917678833,
+              "minimum_m": 1.3069887161254883,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.1941561102867126,
+              "minimum_m": 1.1708530187606812,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.7192084193229675,
+              "minimum_m": 0.7022071480751038,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.6672970652580261,
+              "minimum_m": 0.6524015069007874,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.6225889325141907,
+              "minimum_m": 0.6087838411331177,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d1.3_v0",
+          "original_timestamp": 0.68,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "lateral avoidance disabled; side clearance is unobserved"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "lateral avoidance disabled; side clearance is unobserved"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.4648981988430023,
+              "minimum_m": 0.4325191080570221,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.5026685297489166,
+              "minimum_m": 0.489531546831131,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.619375467300415,
+              "minimum_m": 0.5677460432052612,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.1916512250900269,
+              "minimum_m": 1.1797873973846436,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.2615400552749634,
+              "minimum_m": 1.2383840084075928,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.3777378797531128,
+              "minimum_m": 1.3670639991760254,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d1.3_v1",
+          "original_timestamp": 0.88,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.6373539090156555,
+              "minimum_m": 0.5943402647972107,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.523561543226242,
+              "minimum_m": 0.5111797451972961,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.48250341415405273,
+              "minimum_m": 0.4666171967983246,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.3782756328582764,
+              "minimum_m": 1.3675932884216309,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.26200270652771,
+              "minimum_m": 1.2388297319412231,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.1916509866714478,
+              "minimum_m": 1.1797869205474854,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d1.9_v0",
+          "original_timestamp": 1.08,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.6034849464893342,
+              "minimum_m": 0.5927852988243103,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.6352214932441711,
+              "minimum_m": 0.6210300922393799,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.18987250328064,
+              "minimum_m": 3.303804636001587,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.7866621017456055,
+              "minimum_m": 1.77229642868042,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.8563555479049683,
+              "minimum_m": 1.8246010541915894,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.992272138595581,
+              "minimum_m": 3.3411715030670166,
+              "valid_coverage": 0.9290678169182842,
+              "valid_pixels": 46524,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d1.9_v1",
+          "original_timestamp": 1.28,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "lateral avoidance disabled; side clearance is unobserved"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "lateral avoidance disabled; side clearance is unobserved"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.405183267593384,
+              "minimum_m": 3.5253021717071533,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.7124736130237579,
+              "minimum_m": 0.6926335096359253,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.6711710393428802,
+              "minimum_m": 0.663820207118988,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.992246150970459,
+              "minimum_m": 3.3411471843719482,
+              "valid_coverage": 0.9287348019742386,
+              "valid_pixels": 46290,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.8570234775543213,
+              "minimum_m": 1.8252575397491455,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.7866615056991577,
+              "minimum_m": 1.7722958326339722,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d2.7_v0",
+          "original_timestamp": 1.48,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "waiting for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "waiting for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.3137242555618287,
+              "minimum_m": 2.2403488159179688,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.3740718126297,
+              "minimum_m": 2.333146095275879,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.9352221488952637,
+              "minimum_m": 3.224524974822998,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.5802242755889893,
+              "minimum_m": 2.561966896057129,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.6427338123321533,
+              "minimum_m": 2.6062254905700684,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.911975383758545,
+              "minimum_m": 3.3411340713500977,
+              "valid_coverage": 0.8342319674095375,
+              "valid_pixels": 41775,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d2.7_v1",
+          "original_timestamp": 1.6800000000000002,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center clear beyond hysteresis for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.12188491821289,
+              "minimum_m": 3.359776496887207,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.305566740036011,
+              "minimum_m": 2.2494680881500244,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.2423382997512817,
+              "minimum_m": 2.213724374771118,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.911975383758545,
+              "minimum_m": 3.341135025024414,
+              "valid_coverage": 0.8334537137354039,
+              "valid_pixels": 41541,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 2.6436870098114014,
+              "minimum_m": 2.607163667678833,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.5803983211517334,
+              "minimum_m": 2.56196665763855,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d4_v0",
+          "original_timestamp": 1.88,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.229318928718567,
+              "minimum_m": 2.9799346923828125,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.2620022535324096,
+              "minimum_m": 3.015468120574951,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.619596004486084,
+              "minimum_m": 2.979511260986328,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.8553879261016846,
+              "minimum_m": 3.341186046600342,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.8903627395629883,
+              "minimum_m": 3.341181993484497,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.873112678527832,
+              "minimum_m": 3.3411803245544434,
+              "valid_coverage": 0.751377905583513,
+              "valid_pixels": 37626,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d4_v1",
+          "original_timestamp": 2.08,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.8407029151916503,
+              "minimum_m": 3.1475679874420166,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.372580409049988,
+              "minimum_m": 3.1474950313568115,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.3227243423461914,
+              "minimum_m": 3.1203389167785645,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.873116970062256,
+              "minimum_m": 3.3411829471588135,
+              "valid_coverage": 0.7502106657036235,
+              "valid_pixels": 37392,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 3.891768217086792,
+              "minimum_m": 3.3411874771118164,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.855546712875366,
+              "minimum_m": 3.341191530227661,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d6_v0",
+          "original_timestamp": 2.32,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.7064471006393434,
+              "minimum_m": 3.1027426719665527,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.772890901565552,
+              "minimum_m": 3.1232895851135254,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.8025139570236206,
+              "minimum_m": 3.155344247817993,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 4.0758185386657715,
+              "minimum_m": 3.3411290645599365,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.0758110046386715,
+              "minimum_m": 3.341123580932617,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.8348746299743652,
+              "minimum_m": 3.341120958328247,
+              "valid_coverage": 0.6982386772106398,
+              "valid_pixels": 34965,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h0.9_d6_v1",
+          "original_timestamp": 2.52,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.808724856376648,
+              "minimum_m": 3.1535520553588867,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.7778717279434204,
+              "minimum_m": 3.140611410140991,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.7638027667999268,
+              "minimum_m": 3.1491551399230957,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.8348755836486816,
+              "minimum_m": 3.3411214351654053,
+              "valid_coverage": 0.6968219573853377,
+              "valid_pixels": 34731,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 4.075811386108398,
+              "minimum_m": 3.3411238193511963,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.0758185386657715,
+              "minimum_m": 3.3411290645599365,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d0.7_v0",
+          "original_timestamp": 2.76,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "center obstacle; zero translation before avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "center obstacle; zero translation before avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.5086313188076019,
+              "minimum_m": 0.4970923364162445,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.5533834517002105,
+              "minimum_m": 0.545157253742218,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.6199951767921448,
+              "minimum_m": 0.6117458343505859,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.612695574760437,
+              "minimum_m": 0.6087844967842102,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.656657874584198,
+              "minimum_m": 0.6521673798561096,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.7074163556098938,
+              "minimum_m": 0.7019354701042175,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d0.7_v1",
+          "original_timestamp": 3.0,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.7717049300670624,
+              "minimum_m": 0.7608754634857178,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.6834443747997284,
+              "minimum_m": 0.6684185266494751,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.6170846819877625,
+              "minimum_m": 0.6042805314064026,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.7076920866966248,
+              "minimum_m": 0.7022071480751038,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.6568952202796936,
+              "minimum_m": 0.6524015665054321,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.6126949191093445,
+              "minimum_m": 0.6087838411331177,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d1.3_v0",
+          "original_timestamp": 3.24,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "lateral avoidance disabled; side clearance is unobserved"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "lateral avoidance disabled; side clearance is unobserved"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.35206177532672883,
+              "minimum_m": 0.3256855309009552,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.3881706386804581,
+              "minimum_m": 0.37919121980667114,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.45506954193115234,
+              "minimum_m": 0.4352877736091614,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.1879335641860962,
+              "minimum_m": 1.179787278175354,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.246910572052002,
+              "minimum_m": 1.2383837699890137,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.3777376413345337,
+              "minimum_m": 1.3670637607574463,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d1.3_v1",
+          "original_timestamp": 3.48,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.5049160897731781,
+              "minimum_m": 0.48866456747055054,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.42199933230876924,
+              "minimum_m": 0.41011303663253784,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.3713871091604233,
+              "minimum_m": 0.3552459180355072,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.378275752067566,
+              "minimum_m": 1.36759352684021,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.2473626136779785,
+              "minimum_m": 1.2388298511505127,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.1879332065582275,
+              "minimum_m": 1.1797869205474854,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d1.9_v0",
+          "original_timestamp": 3.76,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.5164585769176483,
+              "minimum_m": 0.49975714087486267,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.5423556447029114,
+              "minimum_m": 0.5244631767272949,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.9939948320388794,
+              "minimum_m": 2.6229467391967773,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.7825759649276733,
+              "minimum_m": 1.7722959518432617,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.8384959697723389,
+              "minimum_m": 1.8246005773544312,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 6.65370512008667,
+              "minimum_m": 3.8571112155914307,
+              "valid_coverage": 0.9174854221583194,
+              "valid_pixels": 45944,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d1.9_v1",
+          "original_timestamp": 4.0,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "lateral avoidance disabled; side clearance is unobserved"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "lateral avoidance disabled; side clearance is unobserved"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.699710416793823,
+              "minimum_m": 3.1130411624908447,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.5835220098495484,
+              "minimum_m": 0.5602151155471802,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.5545863807201385,
+              "minimum_m": 0.5410563945770264,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 6.6537322998046875,
+              "minimum_m": 3.857111930847168,
+              "valid_coverage": 0.9170980297740862,
+              "valid_pixels": 45710,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.8391631841659546,
+              "minimum_m": 1.8252575397491455,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.782576084136963,
+              "minimum_m": 1.7722958326339722,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d2.7_v0",
+          "original_timestamp": 4.24,
+          "GT_state": "STOP",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.3639702439308166,
+              "minimum_m": 1.3197613954544067,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.4102493524551392,
+              "minimum_m": 1.3809832334518433,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.444410800933838,
+              "minimum_m": 3.4136617183685303,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.5776760578155518,
+              "minimum_m": 2.561966896057129,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.632755994796753,
+              "minimum_m": 2.6062252521514893,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 6.034924507141113,
+              "minimum_m": 3.8571012020111084,
+              "valid_coverage": 0.8078920041536864,
+              "valid_pixels": 40456,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d2.7_v1",
+          "original_timestamp": 4.48,
+          "GT_state": "STOP",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.599261283874512,
+              "minimum_m": 3.5707967281341553,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.5649021029472352,
+              "minimum_m": 1.5392931699752808,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.5116671323776245,
+              "minimum_m": 1.4981651306152344,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 6.034905433654785,
+              "minimum_m": 3.8571012020111084,
+              "valid_coverage": 0.8069900886802295,
+              "valid_pixels": 40222,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 2.633713722229004,
+              "minimum_m": 2.607163190841675,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.5776758193969727,
+              "minimum_m": 2.5619664192199707,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d4_v0",
+          "original_timestamp": 4.72,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "waiting for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "waiting for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.8601747512817384,
+              "minimum_m": 2.77138352394104,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.900242328643799,
+              "minimum_m": 2.7816710472106934,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.569188356399536,
+              "minimum_m": 3.9232356548309326,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.8718838691711426,
+              "minimum_m": 3.845909833908081,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.9229533672332764,
+              "minimum_m": 3.8763608932495117,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 5.72653865814209,
+              "minimum_m": 4.66038703918457,
+              "valid_coverage": 0.714394120936177,
+              "valid_pixels": 35774,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d4_v1",
+          "original_timestamp": 4.96,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center clear beyond hysteresis for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.590359687805176,
+              "minimum_m": 3.9624900817871094,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.896956443786621,
+              "minimum_m": 2.8011841773986816,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.8452630043029785,
+              "minimum_m": 2.763474702835083,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 5.726539611816406,
+              "minimum_m": 4.66038703918457,
+              "valid_coverage": 0.7130532482645159,
+              "valid_pixels": 35540,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 3.924382209777832,
+              "minimum_m": 3.8777568340301514,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.8718836307525635,
+              "minimum_m": 3.845909595489502,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d6_v0",
+          "original_timestamp": 5.2,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.781720495223999,
+              "minimum_m": 4.216742038726807,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.466264724731445,
+              "minimum_m": 4.232028484344482,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 5.173339128494263,
+              "minimum_m": 4.449204444885254,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 6.0348153591156,
+              "minimum_m": 5.568597793579102,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 5.885493755340576,
+              "minimum_m": 5.568624973297119,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 6.329270839691162,
+              "minimum_m": 5.568652629852295,
+              "valid_coverage": 0.6651090342679128,
+              "valid_pixels": 33306,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_atrium_h1.5_d6_v1",
+          "original_timestamp": 5.44,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 5.165513324737549,
+              "minimum_m": 4.342164993286133,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.373109579086304,
+              "minimum_m": 4.197649002075195,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.70730185508728,
+              "minimum_m": 4.189184188842773,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 6.3292717933654785,
+              "minimum_m": 5.568652629852295,
+              "valid_coverage": 0.6635367762128326,
+              "valid_pixels": 33072,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 5.887631893157959,
+              "minimum_m": 5.568624496459961,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 5.9792022705078125,
+              "minimum_m": 5.568597316741943,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        }
+      ],
+      "transitions": 11,
+      "stale_fault_all_zero": true,
+      "mode": "original stationary scan order; not a continuous flight",
+      "telemetry": "not supplied; primary thresholds unchanged",
+      "timing_counterfactual": "measured WALL inference P95 times 0.25 RTF plus assumed 50ms WALL communication; not measured MAVLink flight latency"
+    },
+    "test_loading_court": {
+      "records": [
+        {
+          "id": "test_loading_court_h0.9_d0.7_v0",
+          "original_timestamp": 0.28,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.8461586475372315,
+              "minimum_m": 0.8352881073951721,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.8647931218147278,
+              "minimum_m": 0.8565295338630676,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.8795546591281891,
+              "minimum_m": 0.8639056086540222,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.6425269842147827,
+              "minimum_m": 0.6384255290031433,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.688629686832428,
+              "minimum_m": 0.6839206218719482,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.7418597340583801,
+              "minimum_m": 0.7361121773719788,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d0.7_v1",
+          "original_timestamp": 0.48000000000000004,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 0.9153299033641815,
+              "minimum_m": 0.8983341455459595,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.8663863837718964,
+              "minimum_m": 0.8524469137191772,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.8280198276042938,
+              "minimum_m": 0.818932056427002,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.7421486973762512,
+              "minimum_m": 0.7363966107368469,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.6888784170150757,
+              "minimum_m": 0.6841660141944885,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.6425260305404663,
+              "minimum_m": 0.6384245753288269,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d1.3_v0",
+          "original_timestamp": 0.68,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "lateral avoidance disabled; side clearance is unobserved"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "lateral avoidance disabled; side clearance is unobserved"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.477462649345398,
+              "minimum_m": 1.4598506689071655,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.589798927307129,
+              "minimum_m": 1.5612798929214478,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.832844078540802,
+              "minimum_m": 1.7903227806091309,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.1932634115219116,
+              "minimum_m": 1.185646414756775,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.2788828611373901,
+              "minimum_m": 1.2701374292373657,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.3782765865325928,
+              "minimum_m": 1.3670645952224731,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d1.3_v1",
+          "original_timestamp": 0.92,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.7886164426803588,
+              "minimum_m": 1.7487614154815674,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.5975663542747498,
+              "minimum_m": 1.5713480710983276,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.4950650334358215,
+              "minimum_m": 1.4724754095077515,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.3782762289047241,
+              "minimum_m": 1.367593765258789,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.2793458700180054,
+              "minimum_m": 1.2705942392349243,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.1932629346847534,
+              "minimum_m": 1.1856456995010376,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d1.9_v0",
+          "original_timestamp": 1.16,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.6134121775627137,
+              "minimum_m": 1.5926823616027832,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.6995316386222838,
+              "minimum_m": 1.6784545183181763,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.46318256855011,
+              "minimum_m": 2.2048168182373047,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.7697316408157349,
+              "minimum_m": 1.7564728260040283,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.8711708784103394,
+              "minimum_m": 1.8563549518585205,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.4206173419952393,
+              "minimum_m": 2.1827120780944824,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d1.9_v1",
+          "original_timestamp": 1.36,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "waiting for stable center clearance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "waiting for stable center clearance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.540685272216797,
+              "minimum_m": 2.2235827445983887,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.9058602690696715,
+              "minimum_m": 1.8670395612716675,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.8015087246894836,
+              "minimum_m": 1.7660157680511475,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.4206180572509766,
+              "minimum_m": 2.1827125549316406,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.871849536895752,
+              "minimum_m": 1.8570228815078735,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.7697312831878662,
+              "minimum_m": 1.7564724683761597,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d2.7_v0",
+          "original_timestamp": 1.56,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "waiting for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "waiting for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.403955507278442,
+              "minimum_m": 2.3491437435150146,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.5122319221496583,
+              "minimum_m": 2.441433906555176,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.551104784011841,
+              "minimum_m": 2.4898741245269775,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.5686419010162354,
+              "minimum_m": 2.546333074569702,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.6619279384613037,
+              "minimum_m": 2.63797664642334,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.445652961730957,
+              "minimum_m": 2.4132940769195557,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d2.7_v1",
+          "original_timestamp": 1.8,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center clear beyond hysteresis for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.6757827281951903,
+              "minimum_m": 2.5816879272460938,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.6470462799072267,
+              "minimum_m": 2.57090163230896,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.5365042686462402,
+              "minimum_m": 2.4907267093658447,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.4456541538238525,
+              "minimum_m": 2.413295030593872,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.6628949642181396,
+              "minimum_m": 2.6389265060424805,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.5686419010162354,
+              "minimum_m": 2.546333074569702,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d4_v0",
+          "original_timestamp": 2.04,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.189337968826294,
+              "minimum_m": 3.0900471210479736,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.2699546575546266,
+              "minimum_m": 3.089507579803467,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.260310411453247,
+              "minimum_m": 3.1311326026916504,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.7765800952911377,
+              "minimum_m": 3.341186046600342,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.915161371231079,
+              "minimum_m": 3.341181993484497,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.720207929611206,
+              "minimum_m": 3.3411803245544434,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d4_v1",
+          "original_timestamp": 2.24,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.343605160713196,
+              "minimum_m": 3.157219886779785,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.305091381072998,
+              "minimum_m": 3.0935471057891846,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.2104333639144897,
+              "minimum_m": 3.065687417984009,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.7202084064483643,
+              "minimum_m": 3.3411829471588135,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.9165725708007812,
+              "minimum_m": 3.3411874771118164,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.7765793800354004,
+              "minimum_m": 3.341191530227661,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d6_v0",
+          "original_timestamp": 2.44,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.7260304927825927,
+              "minimum_m": 3.141751289367676,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.7718094110488893,
+              "minimum_m": 3.168999195098877,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.238140106201172,
+              "minimum_m": 1.9703847169876099,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 4.0758185386657715,
+              "minimum_m": 3.3411290645599365,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.0758110046386715,
+              "minimum_m": 3.341123580932617,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.3988256454467773,
+              "minimum_m": 2.182713270187378,
+              "valid_coverage": 0.918463934819075,
+              "valid_pixels": 45993,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h0.9_d6_v1",
+          "original_timestamp": 2.68,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.4131288528442383,
+              "minimum_m": 2.046748399734497,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.87286868095398,
+              "minimum_m": 3.283550262451172,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.797279953956604,
+              "minimum_m": 3.2020227909088135,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.3988258838653564,
+              "minimum_m": 2.182713270187378,
+              "valid_coverage": 0.9180811363909955,
+              "valid_pixels": 45759,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.075811386108398,
+              "minimum_m": 3.3411238193511963,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.0758185386657715,
+              "minimum_m": 3.3411290645599365,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d0.7_v0",
+          "original_timestamp": 2.92,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "center obstacle; zero translation before avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "center obstacle; zero translation before avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.5317043304443358,
+              "minimum_m": 1.490301489830017,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.540113890171051,
+              "minimum_m": 1.4902232885360718,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.587339162826538,
+              "minimum_m": 1.8034766912460327,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 0.7801451921463013,
+              "minimum_m": 0.7471376657485962,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.7856389999389648,
+              "minimum_m": 0.7473819851875305,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.955901145935059,
+              "minimum_m": 1.079142689704895,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d0.7_v1",
+          "original_timestamp": 3.16,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.512860345840454,
+              "minimum_m": 1.8029322624206543,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.5124202251434327,
+              "minimum_m": 1.4634337425231934,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.4919946193695068,
+              "minimum_m": 1.458652138710022,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 4.957827568054199,
+              "minimum_m": 1.1137179136276245,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 0.7860659539699555,
+              "minimum_m": 0.747392475605011,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 0.779807448387146,
+              "minimum_m": 0.7471371293067932,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d1.3_v0",
+          "original_timestamp": 3.4,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "lateral avoidance disabled; side clearance is unobserved"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "lateral avoidance disabled; side clearance is unobserved"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.778387713432312,
+              "minimum_m": 1.4856581687927246,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.7550992369651794,
+              "minimum_m": 1.6047375202178955,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.071065425872803,
+              "minimum_m": 1.6961054801940918,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.334566605091095,
+              "minimum_m": 1.1856461763381958,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.34246027469635,
+              "minimum_m": 1.2701371908187866,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 5.595088005065918,
+              "minimum_m": 1.3670642375946045,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d1.3_v1",
+          "original_timestamp": 3.68,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "obstacle; brake before considering avoidance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "obstacle; brake before considering avoidance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.8751241683959963,
+              "minimum_m": 1.7318224906921387,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.7720607161521913,
+              "minimum_m": 1.608689308166504,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.7585623860359192,
+              "minimum_m": 1.5044865608215332,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 5.599442481994629,
+              "minimum_m": 1.3675938844680786,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.3428104162216186,
+              "minimum_m": 1.2705944776535034,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.3342585563659668,
+              "minimum_m": 1.1856460571289062,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d1.9_v0",
+          "original_timestamp": 3.92,
+          "GT_state": "BRAKE",
+          "predicted_state": "BRAKE",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "BRAKE",
+            "reason": "braking dwell"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "BRAKE",
+              "reason": "braking dwell"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 1.8645631551742554,
+              "minimum_m": 1.803789734840393,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.9785356998443604,
+              "minimum_m": 1.8952895402908325,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.323850154876709,
+              "minimum_m": 2.2166781425476074,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 1.8146772384643555,
+              "minimum_m": 1.7564729452133179,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.9163591861724854,
+              "minimum_m": 1.856354832649231,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 6.216412544250488,
+              "minimum_m": 2.2274250984191895,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "BRAKE",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d1.9_v1",
+          "original_timestamp": 4.2,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "waiting for stable center clearance"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "waiting for stable center clearance"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.361671400070191,
+              "minimum_m": 2.131963014602661,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.007290244102478,
+              "minimum_m": 1.9386553764343262,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.909488558769226,
+              "minimum_m": 1.8478010892868042,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 6.218826770782471,
+              "minimum_m": 2.227426290512085,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 1.91707181930542,
+              "minimum_m": 1.857023000717163,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 1.8146775960922241,
+              "minimum_m": 1.7564728260040283,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d2.7_v0",
+          "original_timestamp": 4.44,
+          "GT_state": "STOP",
+          "predicted_state": "STOP",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 0,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "STOP",
+            "reason": "waiting for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 0,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "STOP",
+              "reason": "waiting for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.1447270631790163,
+              "minimum_m": 2.1247737407684326,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.220587706565857,
+              "minimum_m": 2.1565496921539307,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.6015028953552246,
+              "minimum_m": 1.9330689907073975,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 2.6042349338531494,
+              "minimum_m": 2.5463335514068604,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.6981842517852783,
+              "minimum_m": 2.637976884841919,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.223541498184204,
+              "minimum_m": 2.4132940769195557,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "STOP",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d2.7_v1",
+          "original_timestamp": 4.68,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center clear beyond hysteresis for recovery frames"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.5573792457580566,
+              "minimum_m": 1.8972052335739136,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.2260158538818358,
+              "minimum_m": 2.158053398132324,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.1361225843429565,
+              "minimum_m": 2.1087889671325684,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.2236111164093018,
+              "minimum_m": 2.413295030593872,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.6991779804229736,
+              "minimum_m": 2.6389265060424805,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.6042346954345703,
+              "minimum_m": 2.546333074569702,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d4_v0",
+          "original_timestamp": 4.92,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.7962909936904907,
+              "minimum_m": 2.561685085296631,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.8803615808486938,
+              "minimum_m": 2.7998807430267334,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.791910409927368,
+              "minimum_m": 2.633122205734253,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.881572723388672,
+              "minimum_m": 3.5267069339752197,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.981191635131836,
+              "minimum_m": 3.9081149101257324,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.8444581031799316,
+              "minimum_m": 3.6967124938964844,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d4_v1",
+          "original_timestamp": 5.16,
+          "GT_state": "FORWARD",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 2.8867855310440063,
+              "minimum_m": 2.7679765224456787,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 2.9156853199005126,
+              "minimum_m": 2.802031993865967,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 2.8194026947021484,
+              "minimum_m": 2.4860806465148926,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 3.8444518089294433,
+              "minimum_m": 3.696713447570801,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 3.9826512336730957,
+              "minimum_m": 3.909522533416748,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.8815722465515137,
+              "minimum_m": 3.5267062187194824,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": false,
+          "forward_when_GT_sector_blocked": false,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": false,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d6_v0",
+          "original_timestamp": 5.4,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 3.7967070579528808,
+              "minimum_m": 3.647336721420288,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.2363694190979,
+              "minimum_m": 4.122812271118164,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 4.194976568222046,
+              "minimum_m": 2.1523711681365967,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 5.0815629959106445,
+              "minimum_m": 4.970595836639404,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 5.876975059509277,
+              "minimum_m": 5.568624973297119,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 5.70757098197937,
+              "minimum_m": 2.2274386882781982,
+              "valid_coverage": 0.8838964773544212,
+              "valid_pixels": 44262,
+              "total_pixels": 50076,
+              "known": false
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        },
+        {
+          "id": "test_loading_court_h1.5_d6_v1",
+          "original_timestamp": 5.64,
+          "GT_state": "STOP",
+          "predicted_state": "FORWARD",
+          "command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          },
+          "mock_execution": {
+            "accepted": true,
+            "inhibited": false,
+            "error": null,
+            "effective_command": {
+              "left_right": 0,
+              "forward_backward": 15,
+              "up_down": 0,
+              "yaw": 0,
+              "state": "FORWARD",
+              "reason": "center remains clear"
+            }
+          },
+          "sectors": {
+            "left": {
+              "distance_m": 4.230027914047241,
+              "minimum_m": 2.0515172481536865,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "center": {
+              "distance_m": 4.207745218276978,
+              "minimum_m": 4.086026191711426,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 3.7211039066314697,
+              "minimum_m": 3.5347793102264404,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "GT_sectors": {
+            "left": {
+              "distance_m": 5.706905364990234,
+              "minimum_m": 2.2274398803710938,
+              "valid_coverage": 0.883351390393644,
+              "valid_pixels": 44028,
+              "total_pixels": 49842,
+              "known": false
+            },
+            "center": {
+              "distance_m": 5.876974582672119,
+              "minimum_m": 5.568624496459961,
+              "valid_coverage": 1.0,
+              "valid_pixels": 49842,
+              "total_pixels": 49842,
+              "known": true
+            },
+            "right": {
+              "distance_m": 5.081562519073486,
+              "minimum_m": 4.970594882965088,
+              "valid_coverage": 1.0,
+              "valid_pixels": 50076,
+              "total_pixels": 50076,
+              "known": true
+            }
+          },
+          "safe_distance_m": 1.8,
+          "false_safe_disagreement": true,
+          "forward_when_GT_sector_blocked": true,
+          "forward_when_GT_center_obstacle": false,
+          "forward_when_GT_unknown": true,
+          "false_stop_disagreement": false,
+          "delayed_state": "FORWARD",
+          "static_false_clear": false
+        }
+      ],
+      "transitions": 9,
+      "stale_fault_all_zero": true,
+      "mode": "original stationary scan order; not a continuous flight",
+      "telemetry": "not supplied; primary thresholds unchanged",
+      "timing_counterfactual": "measured WALL inference P95 times 0.25 RTF plus assumed 50ms WALL communication; not measured MAVLink flight latency"
+    }
+  },
+  "false_safe_disagreement": 10,
+  "forward_when_GT_sector_blocked": 10,
+  "forward_when_GT_center_obstacle": 0,
+  "forward_when_GT_unknown": 10,
+  "false_stop_disagreement": 0,
+  "state_transitions": 20,
+  "CPU_decision_percentiles_s": {
+    "p50": 0.001182134501505061,
+    "p95": 0.001317995350837009,
+    "p99": 0.0013741577793553005
+  }
+}

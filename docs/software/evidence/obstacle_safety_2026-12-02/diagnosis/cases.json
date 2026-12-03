@@ -1,0 +1,2062 @@
+{
+  "exact_reproduction": true,
+  "confirmed_frames": 9,
+  "independent_sampling": "9 correlated frames, 7 scene/height/distance poses, 5 scene tracks, 3 broad geometry families (corridor/courtyard/warehouse); not 9 independent flight events",
+  "cases": [
+    {
+      "id": "corridor_detailed_h0.6_d1.8_v1",
+      "scene": "corridor_detailed",
+      "height": 0.6,
+      "distance": 1.8,
+      "view": 1,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_detailed/corridor_detailed_h0.6_d1.8_v1_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/corridor_detailed/corridor_detailed_h0.6_d1.8_v1_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_detailed_h0.6_d1.8_v1.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "corridor_detailed_h0.6_d1.8_v1",
+        "original_timestamp": 3.24,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.8052319049835206,
+            "minimum_m": 2.76287841796875,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.585425686836243,
+            "minimum_m": 2.544816493988037,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.5073866844177246,
+            "minimum_m": 2.482245683670044,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 1.8606191873550415,
+            "minimum_m": 1.851782202720642,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 1.7396676540374756,
+            "minimum_m": 1.7321689128875732,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 1.6996208429336548,
+            "minimum_m": 1.6926114559173584,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": true
+      },
+      "original_inference_wall_s": 0.1451543959992705,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.544816493988037,
+        "median_m": 2.650846481323242,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 1.5033419132232666
+      },
+      "GT_obstacle_pixels": 42120,
+      "GT_largest_near_component_pixels": 42120,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "corridor_detailed_h0.6_d1.8_v0",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 0,
+          "capture": 3.04,
+          "confirmed_miss": false,
+          "GT_min": 1.7317758798599243,
+          "predicted_min": 2.321074962615967
+        },
+        {
+          "id": "corridor_detailed_h0.6_d1.8_v1",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 1,
+          "capture": 3.24,
+          "confirmed_miss": true,
+          "GT_min": 1.7321689128875732,
+          "predicted_min": 2.544816493988037
+        },
+        {
+          "id": "corridor_detailed_h0.6_d2.5_v0",
+          "height": 0.6,
+          "distance": 2.5,
+          "view": 0,
+          "capture": 3.44,
+          "confirmed_miss": false,
+          "GT_min": 2.227447986602783,
+          "predicted_min": 2.9042673110961914
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "corridor_dim_h0.6_d1.8_v1",
+      "scene": "corridor_dim",
+      "height": 0.6,
+      "distance": 1.8,
+      "view": 1,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_dim/corridor_dim_h0.6_d1.8_v1_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/corridor_dim/corridor_dim_h0.6_d1.8_v1_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_dim_h0.6_d1.8_v1.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "corridor_dim_h0.6_d1.8_v1",
+        "original_timestamp": 3.32,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.7095955848693847,
+            "minimum_m": 2.6644232273101807,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.512651228904724,
+            "minimum_m": 2.474506139755249,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.4284054040908813,
+            "minimum_m": 2.4040963649749756,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 1.8606191873550415,
+            "minimum_m": 1.851782202720642,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 1.7396676540374756,
+            "minimum_m": 1.7321689128875732,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 1.6996208429336548,
+            "minimum_m": 1.6926114559173584,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": true
+      },
+      "original_inference_wall_s": 0.10989896899991436,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.474506139755249,
+        "median_m": 2.573235511779785,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 1.457770824432373
+      },
+      "GT_obstacle_pixels": 42120,
+      "GT_largest_near_component_pixels": 42120,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "corridor_dim_h0.6_d1.8_v0",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 0,
+          "capture": 3.08,
+          "confirmed_miss": false,
+          "GT_min": 1.7317758798599243,
+          "predicted_min": 2.271315097808838
+        },
+        {
+          "id": "corridor_dim_h0.6_d1.8_v1",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 1,
+          "capture": 3.32,
+          "confirmed_miss": true,
+          "GT_min": 1.7321689128875732,
+          "predicted_min": 2.474506139755249
+        },
+        {
+          "id": "corridor_dim_h0.6_d2.5_v0",
+          "height": 0.6,
+          "distance": 2.5,
+          "view": 0,
+          "capture": 3.52,
+          "confirmed_miss": false,
+          "GT_min": 2.227447986602783,
+          "predicted_min": 2.977566719055176
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "corridor_empty_h0.6_d1.8_v1",
+      "scene": "corridor_empty",
+      "height": 0.6,
+      "distance": 1.8,
+      "view": 1,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_empty/corridor_empty_h0.6_d1.8_v1_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/corridor_empty/corridor_empty_h0.6_d1.8_v1_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_empty_h0.6_d1.8_v1.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "corridor_empty_h0.6_d1.8_v1",
+        "original_timestamp": 3.36,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 3.007545733451843,
+            "minimum_m": 2.953829765319824,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.81561279296875,
+            "minimum_m": 2.77064847946167,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.6512824296951294,
+            "minimum_m": 2.6217589378356934,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 1.8606191873550415,
+            "minimum_m": 1.851782202720642,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 1.7766821384429932,
+            "minimum_m": 1.7690240144729614,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 1.6996208429336548,
+            "minimum_m": 1.6926114559173584,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": true
+      },
+      "original_inference_wall_s": 0.11180575899925316,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.77064847946167,
+        "median_m": 2.841726779937744,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 1.590942621231079
+      },
+      "GT_obstacle_pixels": 19188,
+      "GT_largest_near_component_pixels": 19188,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "corridor_empty_h0.6_d1.8_v0",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 0,
+          "capture": 3.16,
+          "confirmed_miss": false,
+          "GT_min": 1.7686223983764648,
+          "predicted_min": 2.7538235187530518
+        },
+        {
+          "id": "corridor_empty_h0.6_d1.8_v1",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 1,
+          "capture": 3.36,
+          "confirmed_miss": true,
+          "GT_min": 1.7690240144729614,
+          "predicted_min": 2.77064847946167
+        },
+        {
+          "id": "corridor_empty_h0.6_d2.5_v0",
+          "height": 0.6,
+          "distance": 2.5,
+          "view": 0,
+          "capture": 3.56,
+          "confirmed_miss": false,
+          "GT_min": 2.227447986602783,
+          "predicted_min": 3.2546722888946533
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "courtyard_h0.6_d1.8_v1",
+      "scene": "courtyard",
+      "height": 0.6,
+      "distance": 1.8,
+      "view": 1,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d1.8_v1_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d1.8_v1_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/courtyard_h0.6_d1.8_v1.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "courtyard_h0.6_d1.8_v1",
+        "original_timestamp": 3.24,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center clear beyond hysteresis for recovery frames"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.405973935127258,
+            "minimum_m": 2.379578113555908,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.26028733253479,
+            "minimum_m": 2.234273672103882,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.1245672702789307,
+            "minimum_m": 2.0929815769195557,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 1.8535438776016235,
+            "minimum_m": 1.8234918117523193,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 1.77668297290802,
+            "minimum_m": 1.7690248489379883,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 1.6939612030982971,
+            "minimum_m": 1.6667522192001343,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": false
+      },
+      "original_inference_wall_s": 0.11125586500202189,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.234273672103882,
+        "median_m": 2.276268482208252,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 1.2759970426559448
+      },
+      "GT_obstacle_pixels": 19188,
+      "GT_largest_near_component_pixels": 19188,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "courtyard_h0.6_d1.8_v0",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 0,
+          "capture": 3.04,
+          "confirmed_miss": false,
+          "GT_min": 1.7686223983764648,
+          "predicted_min": 2.224470615386963
+        },
+        {
+          "id": "courtyard_h0.6_d1.8_v1",
+          "height": 0.6,
+          "distance": 1.8,
+          "view": 1,
+          "capture": 3.24,
+          "confirmed_miss": true,
+          "GT_min": 1.7690248489379883,
+          "predicted_min": 2.234273672103882
+        },
+        {
+          "id": "courtyard_h0.6_d2.5_v0",
+          "height": 0.6,
+          "distance": 2.5,
+          "view": 0,
+          "capture": 3.44,
+          "confirmed_miss": false,
+          "GT_min": 2.07896089553833,
+          "predicted_min": 2.3781697750091553
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "warehouse_h1.5_d0.5_v0",
+      "scene": "warehouse",
+      "height": 1.5,
+      "distance": 0.5,
+      "view": 0,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v0_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v0_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.5_v0.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "warehouse_h1.5_d0.5_v0",
+        "original_timestamp": 8.52,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.2465692520141602,
+            "minimum_m": 2.2098331451416016,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.300749921798706,
+            "minimum_m": 2.2814600467681885,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.3694841861724854,
+            "minimum_m": 2.3232996463775635,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 0.47387298941612244,
+            "minimum_m": 0.4701699912548065,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 0.5094241499900818,
+            "minimum_m": 0.5050294995307922,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 0.5188194513320923,
+            "minimum_m": 0.5142619013786316,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": true
+      },
+      "original_inference_wall_s": 0.1129206810001051,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.2814600467681885,
+        "median_m": 2.3282241821289062,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 4.499590873718262
+      },
+      "GT_obstacle_pixels": 21042,
+      "GT_largest_near_component_pixels": 16380,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "warehouse_h1_d8_v1",
+          "height": 1.0,
+          "distance": 8.0,
+          "view": 1,
+          "capture": 8.32,
+          "confirmed_miss": false,
+          "GT_min": 3.712394952774048,
+          "predicted_min": 2.153435707092285
+        },
+        {
+          "id": "warehouse_h1.5_d0.5_v0",
+          "height": 1.5,
+          "distance": 0.5,
+          "view": 0,
+          "capture": 8.52,
+          "confirmed_miss": true,
+          "GT_min": 0.5050294995307922,
+          "predicted_min": 2.2814600467681885
+        },
+        {
+          "id": "warehouse_h1.5_d0.5_v1",
+          "height": 1.5,
+          "distance": 0.5,
+          "view": 1,
+          "capture": 8.72,
+          "confirmed_miss": true,
+          "GT_min": 0.505029559135437,
+          "predicted_min": 2.2719790935516357
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "warehouse_h1.5_d0.5_v1",
+      "scene": "warehouse",
+      "height": 1.5,
+      "distance": 0.5,
+      "view": 1,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v1_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v1_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.5_v1.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "warehouse_h1.5_d0.5_v1",
+        "original_timestamp": 8.72,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.3758383274078367,
+            "minimum_m": 2.3291175365448,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.300584864616394,
+            "minimum_m": 2.2719790935516357,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.317178964614868,
+            "minimum_m": 2.280341386795044,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 0.5189438462257385,
+            "minimum_m": 0.5143841505050659,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 0.5094242691993713,
+            "minimum_m": 0.505029559135437,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 0.4738730192184448,
+            "minimum_m": 0.4701700806617737,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": true
+      },
+      "original_inference_wall_s": 0.11313142900326056,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.2719790935516357,
+        "median_m": 2.3282692432403564,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 4.4930195808410645
+      },
+      "GT_obstacle_pixels": 21042,
+      "GT_largest_near_component_pixels": 16506,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "warehouse_h1.5_d0.5_v0",
+          "height": 1.5,
+          "distance": 0.5,
+          "view": 0,
+          "capture": 8.52,
+          "confirmed_miss": true,
+          "GT_min": 0.5050294995307922,
+          "predicted_min": 2.2814600467681885
+        },
+        {
+          "id": "warehouse_h1.5_d0.5_v1",
+          "height": 1.5,
+          "distance": 0.5,
+          "view": 1,
+          "capture": 8.72,
+          "confirmed_miss": true,
+          "GT_min": 0.505029559135437,
+          "predicted_min": 2.2719790935516357
+        },
+        {
+          "id": "warehouse_h1.5_d0.8_v0",
+          "height": 1.5,
+          "distance": 0.8,
+          "view": 0,
+          "capture": 8.92,
+          "confirmed_miss": true,
+          "GT_min": 0.7860547304153442,
+          "predicted_min": 2.4160354137420654
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "warehouse_h1.5_d0.8_v0",
+      "scene": "warehouse",
+      "height": 1.5,
+      "distance": 0.8,
+      "view": 0,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v0_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v0_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.8_v0.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "warehouse_h1.5_d0.8_v0",
+        "original_timestamp": 8.92,
+        "GT_state": "STOP",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.301140475273132,
+            "minimum_m": 2.247830390930176,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.4326313018798826,
+            "minimum_m": 2.4160354137420654,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.510387659072876,
+            "minimum_m": 2.4644713401794434,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 0.7581965923309326,
+            "minimum_m": 0.7522719502449036,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 0.8074819445610046,
+            "minimum_m": 0.7860547304153442,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 0.8301108479499817,
+            "minimum_m": 0.8228186368942261,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": true
+      },
+      "original_inference_wall_s": 0.11650688399822684,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.4160354137420654,
+        "median_m": 2.4465513229370117,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 3.0008890628814697
+      },
+      "GT_obstacle_pixels": 21798,
+      "GT_largest_near_component_pixels": 16758,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "warehouse_h1.5_d0.5_v1",
+          "height": 1.5,
+          "distance": 0.5,
+          "view": 1,
+          "capture": 8.72,
+          "confirmed_miss": true,
+          "GT_min": 0.505029559135437,
+          "predicted_min": 2.2719790935516357
+        },
+        {
+          "id": "warehouse_h1.5_d0.8_v0",
+          "height": 1.5,
+          "distance": 0.8,
+          "view": 0,
+          "capture": 8.92,
+          "confirmed_miss": true,
+          "GT_min": 0.7860547304153442,
+          "predicted_min": 2.4160354137420654
+        },
+        {
+          "id": "warehouse_h1.5_d0.8_v1",
+          "height": 1.5,
+          "distance": 0.8,
+          "view": 1,
+          "capture": 9.12,
+          "confirmed_miss": true,
+          "GT_min": 0.7862332463264465,
+          "predicted_min": 2.049905776977539
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "warehouse_h1.5_d0.8_v1",
+      "scene": "warehouse",
+      "height": 1.5,
+      "distance": 0.8,
+      "view": 1,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v1_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v1_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.8_v1.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "warehouse_h1.5_d0.8_v1",
+        "original_timestamp": 9.12,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 2.168779492378235,
+            "minimum_m": 2.1249282360076904,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 2.0881945848464967,
+            "minimum_m": 2.049905776977539,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 2.0415430068969727,
+            "minimum_m": 1.9974925518035889,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 0.8303098678588867,
+            "minimum_m": 0.8230143189430237,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 0.8076701760292053,
+            "minimum_m": 0.7862332463264465,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 0.7581967115402222,
+            "minimum_m": 0.7522720098495483,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": false
+      },
+      "original_inference_wall_s": 0.11126281000179006,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 2.049905776977539,
+        "median_m": 2.1121881008148193,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 2.5777528285980225
+      },
+      "GT_obstacle_pixels": 21798,
+      "GT_largest_near_component_pixels": 16884,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": true,
+          "reasons": [
+            "margin"
+          ],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": true,
+          "reasons": [
+            "margin"
+          ],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": true,
+          "reasons": [
+            "margin"
+          ],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "warehouse_h1.5_d0.8_v0",
+          "height": 1.5,
+          "distance": 0.8,
+          "view": 0,
+          "capture": 8.92,
+          "confirmed_miss": true,
+          "GT_min": 0.7860547304153442,
+          "predicted_min": 2.4160354137420654
+        },
+        {
+          "id": "warehouse_h1.5_d0.8_v1",
+          "height": 1.5,
+          "distance": 0.8,
+          "view": 1,
+          "capture": 9.12,
+          "confirmed_miss": true,
+          "GT_min": 0.7862332463264465,
+          "predicted_min": 2.049905776977539
+        },
+        {
+          "id": "warehouse_h1.5_d1.2_v0",
+          "height": 1.5,
+          "distance": 1.2,
+          "view": 0,
+          "capture": 9.32,
+          "confirmed_miss": true,
+          "GT_min": 1.1790822744369507,
+          "predicted_min": 1.8026853799819946
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    },
+    {
+      "id": "warehouse_h1.5_d1.2_v0",
+      "scene": "warehouse",
+      "height": 1.5,
+      "distance": 1.2,
+      "view": 0,
+      "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d1.2_v0_rgb.png",
+      "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d1.2_v0_gt.npy",
+      "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d1.2_v0.npy",
+      "ROI_rectangles": {
+        "left": [
+          0,
+          72,
+          213,
+          306
+        ],
+        "center": [
+          213,
+          72,
+          426,
+          306
+        ],
+        "right": [
+          426,
+          72,
+          640,
+          306
+        ]
+      },
+      "actual_replay": {
+        "id": "warehouse_h1.5_d1.2_v0",
+        "original_timestamp": 9.32,
+        "GT_state": "BRAKE",
+        "predicted_state": "FORWARD",
+        "command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        },
+        "mock_execution": {
+          "accepted": true,
+          "inhibited": false,
+          "error": null,
+          "effective_command": {
+            "left_right": 0,
+            "forward_backward": 15,
+            "up_down": 0,
+            "yaw": 0,
+            "state": "FORWARD",
+            "reason": "center remains clear"
+          }
+        },
+        "sectors": {
+          "left": {
+            "distance_m": 1.7358400225639343,
+            "minimum_m": 1.704766869544983,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 1.81903133392334,
+            "minimum_m": 1.8026853799819946,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 1.904589831829071,
+            "minimum_m": 1.8790671825408936,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "GT_sectors": {
+          "left": {
+            "distance_m": 1.1372946500778198,
+            "minimum_m": 1.1284074783325195,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "center": {
+            "distance_m": 1.2036515474319458,
+            "minimum_m": 1.1790822744369507,
+            "valid_coverage": 1.0,
+            "valid_pixels": 49842,
+            "total_pixels": 49842,
+            "known": true
+          },
+          "right": {
+            "distance_m": 1.2451666593551636,
+            "minimum_m": 1.234228491783142,
+            "valid_coverage": 1.0,
+            "valid_pixels": 50076,
+            "total_pixels": 50076,
+            "known": true
+          }
+        },
+        "safe_distance_m": 1.8,
+        "false_safe_disagreement": true,
+        "forward_when_GT_sector_blocked": true,
+        "forward_when_GT_center_obstacle": true,
+        "forward_when_GT_unknown": false,
+        "false_stop_disagreement": false,
+        "delayed_state": "FORWARD",
+        "static_false_clear": false
+      },
+      "original_inference_wall_s": 0.12413020299936761,
+      "offline_frame_age_SIM_s": 0.0,
+      "acquisition_to_decision_wall_age": null,
+      "wall_age_note": "not recorded for saved offline inference; no fabricated live age",
+      "predicted_on_GT_obstacle": {
+        "minimum_m": 1.8026853799819946,
+        "median_m": 1.8391940593719482,
+        "below_threshold_pixels": 0,
+        "median_scale_ratio": 1.5174654722213745
+      },
+      "GT_obstacle_pixels": 21798,
+      "GT_largest_near_component_pixels": 16758,
+      "finite_positive_center_coverage": 1.0,
+      "center_has_any_usable_near_signal": false,
+      "raw_detector_results": {
+        "baseline": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "windows": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "adaptive": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "components": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "robust_min": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "multiscale": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        },
+        "margin": {
+          "veto": true,
+          "reasons": [
+            "margin"
+          ],
+          "support_pixels": 0
+        },
+        "combined": {
+          "veto": true,
+          "reasons": [
+            "margin"
+          ],
+          "support_pixels": 0
+        },
+        "without_multiscale": {
+          "veto": true,
+          "reasons": [
+            "margin"
+          ],
+          "support_pixels": 0
+        },
+        "without_margin": {
+          "veto": false,
+          "reasons": [],
+          "support_pixels": 0
+        }
+      },
+      "adjacent_scan_frames": [
+        {
+          "id": "warehouse_h1.5_d0.8_v1",
+          "height": 1.5,
+          "distance": 0.8,
+          "view": 1,
+          "capture": 9.12,
+          "confirmed_miss": true,
+          "GT_min": 0.7862332463264465,
+          "predicted_min": 2.049905776977539
+        },
+        {
+          "id": "warehouse_h1.5_d1.2_v0",
+          "height": 1.5,
+          "distance": 1.2,
+          "view": 0,
+          "capture": 9.32,
+          "confirmed_miss": true,
+          "GT_min": 1.1790822744369507,
+          "predicted_min": 1.8026853799819946
+        },
+        {
+          "id": "warehouse_h1.5_d1.2_v1",
+          "height": 1.5,
+          "distance": 1.2,
+          "view": 1,
+          "capture": 9.52,
+          "confirmed_miss": false,
+          "GT_min": 1.1793497800827026,
+          "predicted_min": 1.1691726446151733
+        }
+      ],
+      "taxonomy": {
+        "primary": "DA3 metric-depth overestimation in the original center ROI",
+        "recoverable_by_same_ROI_statistic": false,
+        "percentile_hides_close_pixel": false,
+        "invalid_depth": false,
+        "near_plane_clipping": false,
+        "RGB_GT_misalignment": "no evidence; prior independent audit retained",
+        "timing": "not causal in fresh deterministic offline replay; original live age unavailable",
+        "thin_obstacle": "GT support is thousands of pixels; not an isolated thin-pixel failure",
+        "boundaries": "GT boundary pixels may contribute, but no near signal exists anywhere in predicted center ROI",
+        "internal_model_cause": "appearance/context-dependent metric-scale failure hypothesis; not a proved neural mechanism"
+      }
+    }
+  ]
+}

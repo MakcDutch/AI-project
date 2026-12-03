@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "courtyard_h0.6_d1.8_v1",
+    "scene": "courtyard",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d1.8_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d1.8_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/courtyard_h0.6_d1.8_v1.npy",
+    "actual_controller_record": {
+      "id": "courtyard_h0.6_d1.8_v1",
+      "original_timestamp": 3.24,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center clear beyond hysteresis for recovery frames"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.405973935127258,
+          "minimum_m": 2.379578113555908,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.26028733253479,
+          "minimum_m": 2.234273672103882,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.1245672702789307,
+          "minimum_m": 2.0929815769195557,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 1.8535438776016235,
+          "minimum_m": 1.8234918117523193,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 1.77668297290802,
+          "minimum_m": 1.7690248489379883,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 1.6939612030982971,
+          "minimum_m": 1.6667522192001343,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "corridor_dim_h0.6_d1.8_v1",
+    "scene": "corridor_dim",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_dim/corridor_dim_h0.6_d1.8_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/corridor_dim/corridor_dim_h0.6_d1.8_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_dim_h0.6_d1.8_v1.npy",
+    "actual_controller_record": {
+      "id": "corridor_dim_h0.6_d1.8_v1",
+      "original_timestamp": 3.32,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center clear beyond hysteresis for recovery frames"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.7095955848693847,
+          "minimum_m": 2.6644232273101807,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.512651228904724,
+          "minimum_m": 2.474506139755249,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.4284054040908813,
+          "minimum_m": 2.4040963649749756,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 1.8606191873550415,
+          "minimum_m": 1.851782202720642,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 1.7396676540374756,
+          "minimum_m": 1.7321689128875732,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 1.6996208429336548,
+          "minimum_m": 1.6926114559173584,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "corridor_empty_h0.6_d2.5_v0",
+    "scene": "corridor_empty",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_empty/corridor_empty_h0.6_d2.5_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/corridor_empty/corridor_empty_h0.6_d2.5_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_empty_h0.6_d2.5_v0.npy",
+    "actual_controller_record": {
+      "id": "corridor_empty_h0.6_d2.5_v0",
+      "original_timestamp": 3.56,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 3.2390792846679686,
+          "minimum_m": 3.2064614295959473,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 3.3156176567077638,
+          "minimum_m": 3.2546722888946533,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 3.4551769495010376,
+          "minimum_m": 3.3848907947540283,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 2.357501983642578,
+          "minimum_m": 2.2274529933929443,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.4614453315734863,
+          "minimum_m": 2.227447986602783,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.5749778747558594,
+          "minimum_m": 2.2274539470672607,
+          "valid_coverage": 0.9986420640626248,
+          "valid_pixels": 50008,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": false,
+      "forward_when_GT_center_obstacle": false,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "different state history / hysteresis",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "corridor_empty_h0.6_d1.8_v1",
+    "scene": "corridor_empty",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_empty/corridor_empty_h0.6_d1.8_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/corridor_empty/corridor_empty_h0.6_d1.8_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_empty_h0.6_d1.8_v1.npy",
+    "actual_controller_record": {
+      "id": "corridor_empty_h0.6_d1.8_v1",
+      "original_timestamp": 3.36,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center clear beyond hysteresis for recovery frames"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 3.007545733451843,
+          "minimum_m": 2.953829765319824,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.81561279296875,
+          "minimum_m": 2.77064847946167,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.6512824296951294,
+          "minimum_m": 2.6217589378356934,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 1.8606191873550415,
+          "minimum_m": 1.851782202720642,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 1.7766821384429932,
+          "minimum_m": 1.7690240144729614,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 1.6996208429336548,
+          "minimum_m": 1.6926114559173584,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "courtyard_h0.6_d2.5_v1",
+    "scene": "courtyard",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d2.5_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d2.5_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/courtyard_h0.6_d2.5_v1.npy",
+    "actual_controller_record": {
+      "id": "courtyard_h0.6_d2.5_v1",
+      "original_timestamp": 3.64,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 3.1860512018203737,
+          "minimum_m": 2.592571258544922,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.9801040410995485,
+          "minimum_m": 2.5545308589935303,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.795825719833374,
+          "minimum_m": 2.4760775566101074,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 2.549684524536133,
+          "minimum_m": 2.078965663909912,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.458651542663574,
+          "minimum_m": 2.078953981399536,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.3386964797973633,
+          "minimum_m": 2.0789530277252197,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": false,
+      "forward_when_GT_center_obstacle": false,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "different state history / hysteresis",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "corridor_dim_h0.6_d2.5_v0",
+    "scene": "corridor_dim",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_dim/corridor_dim_h0.6_d2.5_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/corridor_dim/corridor_dim_h0.6_d2.5_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_dim_h0.6_d2.5_v0.npy",
+    "actual_controller_record": {
+      "id": "corridor_dim_h0.6_d2.5_v0",
+      "original_timestamp": 3.52,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.9894044399261475,
+          "minimum_m": 2.9097914695739746,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 3.143100142478943,
+          "minimum_m": 2.977566719055176,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 3.3030916452407837,
+          "minimum_m": 2.97056245803833,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 2.357501983642578,
+          "minimum_m": 2.2274529933929443,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.4250755310058594,
+          "minimum_m": 2.227447986602783,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.5749778747558594,
+          "minimum_m": 2.2274539470672607,
+          "valid_coverage": 0.9986420640626248,
+          "valid_pixels": 50008,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": false,
+      "forward_when_GT_center_obstacle": false,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "different state history / hysteresis",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "corridor_detailed_h0.6_d2.5_v0",
+    "scene": "corridor_detailed",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_detailed/corridor_detailed_h0.6_d2.5_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/corridor_detailed/corridor_detailed_h0.6_d2.5_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_detailed_h0.6_d2.5_v0.npy",
+    "actual_controller_record": {
+      "id": "corridor_detailed_h0.6_d2.5_v0",
+      "original_timestamp": 3.44,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.8674026250839235,
+          "minimum_m": 2.838812828063965,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.98254451751709,
+          "minimum_m": 2.9042673110961914,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 3.148608088493347,
+          "minimum_m": 2.9022090435028076,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 2.357501983642578,
+          "minimum_m": 2.2274529933929443,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.4250755310058594,
+          "minimum_m": 2.227447986602783,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.5749778747558594,
+          "minimum_m": 2.2274539470672607,
+          "valid_coverage": 0.9986420640626248,
+          "valid_pixels": 50008,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": false,
+      "forward_when_GT_center_obstacle": false,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "different state history / hysteresis",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "warehouse_h1.5_d0.5_v0",
+    "scene": "warehouse",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.5_v0.npy",
+    "actual_controller_record": {
+      "id": "warehouse_h1.5_d0.5_v0",
+      "original_timestamp": 8.52,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.2465692520141602,
+          "minimum_m": 2.2098331451416016,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.300749921798706,
+          "minimum_m": 2.2814600467681885,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.3694841861724854,
+          "minimum_m": 2.3232996463775635,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 0.47387298941612244,
+          "minimum_m": 0.4701699912548065,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 0.5094241499900818,
+          "minimum_m": 0.5050294995307922,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 0.5188194513320923,
+          "minimum_m": 0.5142619013786316,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "warehouse_h1.5_d0.5_v1",
+    "scene": "warehouse",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.5_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.5_v1.npy",
+    "actual_controller_record": {
+      "id": "warehouse_h1.5_d0.5_v1",
+      "original_timestamp": 8.72,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.3758383274078367,
+          "minimum_m": 2.3291175365448,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.300584864616394,
+          "minimum_m": 2.2719790935516357,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.317178964614868,
+          "minimum_m": 2.280341386795044,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 0.5189438462257385,
+          "minimum_m": 0.5143841505050659,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 0.5094242691993713,
+          "minimum_m": 0.505029559135437,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 0.4738730192184448,
+          "minimum_m": 0.4701700806617737,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "courtyard_h0.6_d2.5_v0",
+    "scene": "courtyard",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d2.5_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d2.5_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/courtyard_h0.6_d2.5_v0.npy",
+    "actual_controller_record": {
+      "id": "courtyard_h0.6_d2.5_v0",
+      "original_timestamp": 3.44,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.9021142721176147,
+          "minimum_m": 2.323831558227539,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 3.0540202379226686,
+          "minimum_m": 2.3781697750091553,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 3.247931957244873,
+          "minimum_m": 2.322422504425049,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 2.3386967182159424,
+          "minimum_m": 2.0789544582366943,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.4580938816070557,
+          "minimum_m": 2.07896089553833,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.5490775108337402,
+          "minimum_m": 2.0789644718170166,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": false,
+      "forward_when_GT_center_obstacle": false,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "different state history / hysteresis",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "courtyard_h0.6_d3_v0",
+    "scene": "courtyard",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d3_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/courtyard/courtyard_h0.6_d3_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/courtyard_h0.6_d3_v0.npy",
+    "actual_controller_record": {
+      "id": "courtyard_h0.6_d3_v0",
+      "original_timestamp": 3.84,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.235736846923828,
+          "minimum_m": 1.837409257888794,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.234711837768555,
+          "minimum_m": 1.8489454984664917,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.5225329399108887,
+          "minimum_m": 1.7904468774795532,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 2.53615665435791,
+          "minimum_m": 2.078953742980957,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.5360567569732666,
+          "minimum_m": 2.0789196491241455,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.6469194889068604,
+          "minimum_m": 2.078918695449829,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": false,
+      "forward_when_GT_center_obstacle": false,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "different state history / hysteresis",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "warehouse_h1.5_d0.8_v0",
+    "scene": "warehouse",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.8_v0.npy",
+    "actual_controller_record": {
+      "id": "warehouse_h1.5_d0.8_v0",
+      "original_timestamp": 8.92,
+      "GT_state": "STOP",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.301140475273132,
+          "minimum_m": 2.247830390930176,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.4326313018798826,
+          "minimum_m": 2.4160354137420654,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.510387659072876,
+          "minimum_m": 2.4644713401794434,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 0.7581965923309326,
+          "minimum_m": 0.7522719502449036,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 0.8074819445610046,
+          "minimum_m": 0.7860547304153442,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 0.8301108479499817,
+          "minimum_m": 0.8228186368942261,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "warehouse_h1.5_d1.2_v0",
+    "scene": "warehouse",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d1.2_v0_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d1.2_v0_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d1.2_v0.npy",
+    "actual_controller_record": {
+      "id": "warehouse_h1.5_d1.2_v0",
+      "original_timestamp": 9.32,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 1.7358400225639343,
+          "minimum_m": 1.704766869544983,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 1.81903133392334,
+          "minimum_m": 1.8026853799819946,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 1.904589831829071,
+          "minimum_m": 1.8790671825408936,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 1.1372946500778198,
+          "minimum_m": 1.1284074783325195,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 1.2036515474319458,
+          "minimum_m": 1.1790822744369507,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 1.2451666593551636,
+          "minimum_m": 1.234228491783142,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "corridor_detailed_h0.6_d1.8_v1",
+    "scene": "corridor_detailed",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/corridor_detailed/corridor_detailed_h0.6_d1.8_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/corridor_detailed/corridor_detailed_h0.6_d1.8_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/corridor_detailed_h0.6_d1.8_v1.npy",
+    "actual_controller_record": {
+      "id": "corridor_detailed_h0.6_d1.8_v1",
+      "original_timestamp": 3.24,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center clear beyond hysteresis for recovery frames"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center clear beyond hysteresis for recovery frames"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.8052319049835206,
+          "minimum_m": 2.76287841796875,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.585425686836243,
+          "minimum_m": 2.544816493988037,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.5073866844177246,
+          "minimum_m": 2.482245683670044,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 1.8606191873550415,
+          "minimum_m": 1.851782202720642,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 1.7396676540374756,
+          "minimum_m": 1.7321689128875732,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 1.6996208429336548,
+          "minimum_m": 1.6926114559173584,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": true
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  },
+  {
+    "id": "warehouse_h1.5_d0.8_v1",
+    "scene": "warehouse",
+    "RGB": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v1_rgb.png",
+    "reference": "outputs/simulation/realism_study/corpus_v2/warehouse/warehouse_h1.5_d0.8_v1_gt.npy",
+    "prediction": "outputs/simulation/da3_improvement/baseline_reproduction/baseline/warehouse_h1.5_d0.8_v1.npy",
+    "actual_controller_record": {
+      "id": "warehouse_h1.5_d0.8_v1",
+      "original_timestamp": 9.12,
+      "GT_state": "BRAKE",
+      "predicted_state": "FORWARD",
+      "command": {
+        "left_right": 0,
+        "forward_backward": 15,
+        "up_down": 0,
+        "yaw": 0,
+        "state": "FORWARD",
+        "reason": "center remains clear"
+      },
+      "mock_execution": {
+        "accepted": true,
+        "inhibited": false,
+        "error": null,
+        "effective_command": {
+          "left_right": 0,
+          "forward_backward": 15,
+          "up_down": 0,
+          "yaw": 0,
+          "state": "FORWARD",
+          "reason": "center remains clear"
+        }
+      },
+      "sectors": {
+        "left": {
+          "distance_m": 2.168779492378235,
+          "minimum_m": 2.1249282360076904,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 2.0881945848464967,
+          "minimum_m": 2.049905776977539,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 2.0415430068969727,
+          "minimum_m": 1.9974925518035889,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "GT_sectors": {
+        "left": {
+          "distance_m": 0.8303098678588867,
+          "minimum_m": 0.8230143189430237,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "center": {
+          "distance_m": 0.8076701760292053,
+          "minimum_m": 0.7862332463264465,
+          "valid_coverage": 1.0,
+          "valid_pixels": 49842,
+          "total_pixels": 49842,
+          "known": true
+        },
+        "right": {
+          "distance_m": 0.7581967115402222,
+          "minimum_m": 0.7522720098495483,
+          "valid_coverage": 1.0,
+          "valid_pixels": 50076,
+          "total_pixels": 50076,
+          "known": true
+        }
+      },
+      "safe_distance_m": 1.8,
+      "false_safe_disagreement": true,
+      "forward_when_GT_sector_blocked": true,
+      "forward_when_GT_center_obstacle": true,
+      "forward_when_GT_unknown": false,
+      "false_stop_disagreement": false,
+      "delayed_state": "FORWARD",
+      "static_false_clear": false
+    },
+    "likely_cause_hypothesis": "appearance/scale error",
+    "qualification": "Measured decision mismatch; causal interpretation is a hypothesis, not a proved internal mechanism."
+  }
+]

@@ -1,4 +1,21 @@
+GT-controlled DA3 shadow demo: [GAZEBO_SHADOW_DEMO.md](GAZEBO_SHADOW_DEMO.md) documents
+the corrected corridor/3D-GUI/monitor/manual-start workflow and its remaining
+freshness limits. Preparation and monitoring never initiate flight.
+
+Temporal RGB research: see [TEMPORAL_RGB_PERCEPTION.md](TEMPORAL_RGB_PERCEPTION.md)
+for real sampled camera trajectories, LK/Farneback TTC, negative fusion results,
+and stationary timing. Temporal perception is not enabled for flight.
+
 PX4 X500/Gazebo simulation: see [GAZEBO_PX4_SIMULATION.md](GAZEBO_PX4_SIMULATION.md) for the separate simulation-only integration, verified actual flight results, initialization fixes and reproducible experiment commands. Clear-path, wall-stop and depth-loss flights passed, alongside 119 tests including real SITL communication.
+
+DA3 obstacle safety follow-up: see [DA3_OBSTACLE_SAFETY.md](DA3_OBSTACLE_SAFETY.md)
+for all nine reproduced misses, depth-only guard ablations, new held-out
+evaluation and actual GUI/recording timing failures. No guard qualified for flight.
+
+DA3 optimization follow-up: see [DA3_OPTIMIZATION.md](DA3_OPTIMIZATION.md) for
+prediction-preserving inference optimizations, the locked held-out accuracy
+regression, actual-controller replay and stationary timing measurements. Neither
+DA3 configuration is qualified for neural flight.
 
 # Controller, Replay Stand, and Tello integration
 
@@ -393,3 +410,7 @@ checkpoint conventions, calibrated intrinsics and metric scale validation,
 frame-aligned recordings/depth/timestamps, reliable live acquisition and speed
 telemetry, measured braking parameters, and separately authorized hardware
 validation. No flight experiments or poster assets are included.
+
+- [RGB / actual pretrained model integration and measured limitations](RGB_AI_INTEGRATION.md)
+- [96-pose RGB depth accuracy investigation and near-obstacle errors](RGB_DEPTH_ACCURACY.md)
+- [336-frame realistic scene study and independent rendered camera audit](REALISTIC_SCENE_STUDY.md)

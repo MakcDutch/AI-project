@@ -1,0 +1,487 @@
+{
+  "date": "2026-12-02",
+  "branch": "main",
+  "synchronized_commit": "ec06c6df3a7ae1f48e7315afb21648ab5ba3f252",
+  "incoming_commits": [
+    "ab76225",
+    "ec06c6d"
+  ],
+  "px4_commit": "6ea3539157ca358c70a515878b77077af7d4611d",
+  "gazebo_models_commit": "e05f4312d3f28aa621157610584a4870406cb6d3",
+  "world_target_realtime_factor": 0.25,
+  "stationary_pose": "actual unarmed X500 on ground, optical center approximately 0.248 m above ground",
+  "rgb_size": [
+    640,
+    360
+  ],
+  "gt_size": [
+    640,
+    480
+  ],
+  "model_input_geometry": "aligned to RGB; native team preprocessing; no GT scale fit",
+  "models": {
+    "final_da3": {
+      "status": "measured",
+      "eligible_for_navigation": false,
+      "identity": {
+        "source": "da3",
+        "checkpoint": "depth-anything/DA3METRIC-LARGE",
+        "checkpoint_sha256": {
+          "model.safetensors": "bbea5b0b3ee389849cffa7ddae89de064a90abd2b055fc5aa99aac68db324776"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "ef1668bf8c7d2ccec2341031e26387a2c1eab39cac9517e0a99fc4c2ca05dc6f",
+        "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+        "model_metadata": {
+          "kind": "da3",
+          "model": "DA3-metric-large",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": false
+        }
+      },
+      "mean_latency_s": 0.1915774839999358,
+      "p95_latency_s": 0.21009801299951505,
+      "effective_fps_wall": 3.287415422600387,
+      "mean_AbsRel": 0.5483437506269471,
+      "mean_RMSE_m": 3.2210508919234284,
+      "valid_coverage": 1.0,
+      "max_pair_delta_s": 0.0,
+      "peak_torch_cuda_allocated_mib": 1466.41650390625,
+      "peak_torch_cuda_reserved_mib": 1588.0,
+      "peak_process_rss_mib": 3457.0859375,
+      "p95_receipt_to_completion_wall_s": 0.39564493979978577,
+      "maximum_observed_capture_age_sim_s": 0.1039999999999992,
+      "transport_dropped_frames_including_initialization_and_preview": 15,
+      "schema": "gazebo_rgb_perception_v2",
+      "calibration_source": "verified_sdf_pinhole",
+      "camera_info_received": {
+        "rgb_info_received": true,
+        "depth_info_received": true
+      },
+      "dry_run_states": [
+        "BRAKE",
+        "BRAKE",
+        "BRAKE",
+        "STOP",
+        "BRAKE"
+      ],
+      "artifact_directory": "outputs/simulation/rgb_verification/final_da3"
+    },
+    "final_metric3d": {
+      "status": "measured",
+      "eligible_for_navigation": false,
+      "identity": {
+        "source": "metric3d",
+        "checkpoint": "metric_depth_vit_small_800k.pth",
+        "checkpoint_sha256": {
+          "metric_depth_vit_small_800k.pth": "b34b2a2be9148054991cef7e417930e1320602ba7bc503b0ee4e7888543728f6"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "d049c19c3790855af2543bf94987ced6291da137dd75f01dbd629459fa391e23",
+        "shared_adapter_sha256": "129a142ff6b4e8ae6c7b8bc5dc26471f8212123bc29b6c725f0a213afd5f3a72",
+        "model_metadata": {
+          "kind": "metric3d",
+          "model": "metric3d_vit_small",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": true
+        }
+      },
+      "mean_latency_s": 0.33462946219988227,
+      "p95_latency_s": 0.3397889652000231,
+      "effective_fps_wall": 2.6361118193379816,
+      "mean_AbsRel": 0.5452027780371772,
+      "mean_RMSE_m": 3.1846826356431133,
+      "valid_coverage": 1.0,
+      "max_pair_delta_s": 0.0,
+      "peak_torch_cuda_allocated_mib": 708.13037109375,
+      "peak_torch_cuda_reserved_mib": 746.0,
+      "peak_process_rss_mib": 1536.76953125,
+      "p95_receipt_to_completion_wall_s": 0.4229259949997868,
+      "maximum_observed_capture_age_sim_s": 0.10800000000000409,
+      "transport_dropped_frames_including_initialization_and_preview": 11,
+      "schema": "gazebo_rgb_perception_v2",
+      "calibration_source": "verified_sdf_pinhole",
+      "camera_info_received": {
+        "rgb_info_received": true,
+        "depth_info_received": true
+      },
+      "dry_run_states": [
+        "BRAKE",
+        "BRAKE",
+        "STOP",
+        "BRAKE",
+        "BRAKE"
+      ],
+      "artifact_directory": "outputs/simulation/rgb_verification/final_metric3d"
+    },
+    "final_metric3d_fp16": {
+      "status": "measured",
+      "eligible_for_navigation": false,
+      "identity": {
+        "source": "metric3d",
+        "checkpoint": "metric_depth_vit_small_800k.pth",
+        "checkpoint_sha256": {
+          "metric_depth_vit_small_800k.pth": "b34b2a2be9148054991cef7e417930e1320602ba7bc503b0ee4e7888543728f6"
+        },
+        "torch_version": "2.14.1+cu130",
+        "device": "cuda",
+        "gpu": {
+          "name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+          "total_memory": 6086262784,
+          "capability": [
+            8,
+            6
+          ]
+        },
+        "cuda_runtime": "13.0",
+        "torch_cpu_threads": 8,
+        "wrapper_sha256": "d049c19c3790855af2543bf94987ced6291da137dd75f01dbd629459fa391e23",
+        "shared_adapter_sha256": "3304cd5bb39a4b40e56eba8265f20ebc231ddeda03f8da68bd5054859ec73f42",
+        "model_metadata": {
+          "kind": "metric3d",
+          "model": "metric3d_vit_small",
+          "convention": "camera_z_m",
+          "calibration_size": [
+            640,
+            360
+          ],
+          "focal_convention": "mean_fx_fy_times_longest_side_ratio",
+          "distortion_handling": "no_undistortion",
+          "metric3d_saturation_is_unknown": true,
+          "precision": "cuda_fp16_autocast"
+        }
+      },
+      "mean_latency_s": 0.288645225199798,
+      "p95_latency_s": 0.30221482579945586,
+      "effective_fps_wall": 2.928316338751617,
+      "mean_AbsRel": 0.544993788444244,
+      "mean_RMSE_m": 3.1800833711885272,
+      "valid_coverage": 1.0,
+      "max_pair_delta_s": 0.0,
+      "peak_torch_cuda_allocated_mib": 612.30517578125,
+      "peak_torch_cuda_reserved_mib": 880.0,
+      "peak_process_rss_mib": 1663.68359375,
+      "p95_receipt_to_completion_wall_s": 0.41382648979943043,
+      "maximum_observed_capture_age_sim_s": 0.10799999999998988,
+      "transport_dropped_frames_including_initialization_and_preview": 6,
+      "schema": "gazebo_rgb_perception_v2",
+      "calibration_source": "verified_sdf_pinhole",
+      "camera_info_received": {
+        "rgb_info_received": true,
+        "depth_info_received": true
+      },
+      "dry_run_states": [
+        "BRAKE",
+        "BRAKE",
+        "BRAKE",
+        "STOP",
+        "BRAKE"
+      ],
+      "artifact_directory": "outputs/simulation/rgb_verification/final_metric3d_fp16"
+    }
+  },
+  "neural_flights": "NOT RUN: both stationary scale gates failed",
+  "packages": {
+    "torch": "2.14.1",
+    "torchvision": "0.29.2",
+    "numpy": "1.26.4",
+    "opencv-python": "4.11.0.86",
+    "timm": "0.9.16",
+    "mmcv": "1.7.2",
+    "depth-anything-3": "0.0.0",
+    "mavsdk": "3.17.4"
+  },
+  "qualification_rejections": {
+    "final_da3": "stationary metric/alignment/performance gate not passed for this exact camera/model/device",
+    "final_metric3d": "stationary metric/alignment/performance gate not passed for this exact camera/model/device",
+    "final_metric3d_fp16": "stationary metric/alignment/performance gate not passed for this exact camera/model/device"
+  },
+  "phone_control": {
+    "scope": "separate smartphone positive control; NOT simulation/Tello calibration; no GT scaling",
+    "models": {
+      "da3": {
+        "metrics": {
+          "n": 8,
+          "AbsRel": 0.09374645717008223,
+          "RMSE_m": 0.1281914024780464,
+          "delta1": 1.0,
+          "bias": 0.09374645717008223
+        },
+        "pred_m": [
+          1.4449541568756104,
+          1.447875738143921,
+          1.4353692531585693,
+          1.4352749586105347,
+          1.5137736797332764,
+          1.5234508514404297,
+          1.5093252658843994,
+          1.5071240663528442
+        ],
+        "gt_m": [
+          1.3146,
+          1.3232,
+          1.332,
+          1.3409,
+          1.3622,
+          1.3688,
+          1.3772,
+          1.3847
+        ]
+      },
+      "metric3d": {
+        "metrics": {
+          "n": 8,
+          "AbsRel": 0.5690863735840109,
+          "RMSE_m": 0.7689330032446698,
+          "delta1": 0.0,
+          "bias": 0.5690863735840109
+        },
+        "pred_m": [
+          2.0847856998443604,
+          2.0864322185516357,
+          2.0728700160980225,
+          2.0625574588775635,
+          2.1753153800964355,
+          2.1597747802734375,
+          2.1565632820129395,
+          2.1531214714050293
+        ],
+        "gt_m": [
+          1.3146,
+          1.3232,
+          1.332,
+          1.3409,
+          1.3622,
+          1.3688,
+          1.3772,
+          1.3847
+        ]
+      }
+    }
+  },
+  "gt_flights": {
+    "clear": {
+      "summary": {
+        "experiment": "clear",
+        "success": true,
+        "error": null,
+        "measurement_gaps": false,
+        "collision": false,
+        "contact_monitor_verified": true,
+        "minimum_clearance_m": 4.488801356685784,
+        "actual_stopping_distance_m": null,
+        "detection_to_stop_s": null,
+        "peak_velocity_m_s": 0.4626208223053188,
+        "travel_m": 1.0031477053623257,
+        "depth_decreased": true,
+        "safety_events": [],
+        "final_controller_state": "FORWARD",
+        "final_flight_mode": "OFFBOARD",
+        "final_vehicle_state": "landed_disarmed",
+        "perception": {
+          "mean_latency_s": 0.0,
+          "p95_latency_s": 0.0,
+          "effective_fps_wall": 7.577320475504318,
+          "maximum_frame_age_wall_s": 0.15457970799980103,
+          "dropped_frames": 0,
+          "state_transitions": 1,
+          "depth_evaluations": []
+        },
+        "depth_source": "gazebo_gt",
+        "supervisor_intervention_count": 0,
+        "collision_event_count": 0
+      },
+      "all_phase_minimum_clearance_m": 4.10621424016228,
+      "observed_navigation_realtime_factor": 0.24996643725933645,
+      "max_commanded_horizontal_m_s": 0.44999999999999996,
+      "ulog_max_horizontal_setpoint_m_s": 0.4506493806838989,
+      "state_entries": 2,
+      "ulog_groundtruth_peak_speed_m_s": 0.4597424864768982,
+      "ulog_groundtruth_last_navigation_second_max_speed_m_s": 0.4597424864768982,
+      "artifact_hashes": {
+        ".json": "c5dabc1118f63636479c875cd5a10074e8e8c66803a467f8957cd2af8bddbaf3",
+        ".ulg": "b34d3de660edb7df66d1851543e9ebcc0adab25c0cefbd8979d8f49b09006657",
+        ".png": "3e7e8f860e9597a2dafcfa19dfeb9b410fb4ee790be260973fcf625bbbb0372b"
+      }
+    },
+    "wall": {
+      "summary": {
+        "experiment": "wall",
+        "success": true,
+        "error": null,
+        "measurement_gaps": false,
+        "collision": false,
+        "contact_monitor_verified": true,
+        "minimum_clearance_m": 1.3937193620891648,
+        "actual_stopping_distance_m": 0.27522646644795223,
+        "detection_to_stop_s": 0.9920000000000009,
+        "peak_velocity_m_s": 0.47160990149368165,
+        "travel_m": 4.111058985202367,
+        "depth_decreased": true,
+        "safety_events": [],
+        "final_controller_state": "BRAKE",
+        "final_flight_mode": "OFFBOARD",
+        "final_vehicle_state": "landed_disarmed",
+        "perception": {
+          "mean_latency_s": 0.0,
+          "p95_latency_s": 0.0,
+          "effective_fps_wall": 7.511571931332287,
+          "maximum_frame_age_wall_s": 0.16785216100015532,
+          "dropped_frames": 0,
+          "state_transitions": 24,
+          "depth_evaluations": []
+        },
+        "depth_source": "gazebo_gt",
+        "supervisor_intervention_count": 0,
+        "collision_event_count": 0
+      },
+      "all_phase_minimum_clearance_m": 1.3937289632707408,
+      "observed_navigation_realtime_factor": 0.2499480387639206,
+      "max_commanded_horizontal_m_s": 0.44999999999999996,
+      "ulog_max_horizontal_setpoint_m_s": 0.45000001788139343,
+      "post_trigger_max_applied_forward_m_s": 0.0,
+      "forward_states_after_trigger": 0,
+      "ulog_post_trigger_samples": 19,
+      "ulog_post_trigger_max_horizontal_setpoint_m_s": 0.0,
+      "state_entries": 25,
+      "ulog_groundtruth_peak_speed_m_s": 0.5772945284843445,
+      "ulog_groundtruth_last_navigation_second_max_speed_m_s": 0.02455233968794346,
+      "artifact_hashes": {
+        ".json": "f3730fac3f7d8b836cc4b58854a0e85d8f5bc36e8dea3ea70846aaa2ee4bee74",
+        ".ulg": "b2091a6271ec83d7b34b83a45654bdd7bd5d700230688dea215e73b46e86870f",
+        ".png": "8e6266093899d21864a53c4667d40dbf7e10bdb1ab598adbfb67e91754b45b20"
+      }
+    },
+    "stale": {
+      "summary": {
+        "experiment": "stale",
+        "success": true,
+        "error": null,
+        "measurement_gaps": false,
+        "collision": false,
+        "contact_monitor_verified": true,
+        "minimum_clearance_m": 3.639951722089436,
+        "actual_stopping_distance_m": 0.27458684679399964,
+        "detection_to_stop_s": 1.0239999999999974,
+        "peak_velocity_m_s": 0.4692111376138176,
+        "travel_m": 1.8177609326541093,
+        "depth_decreased": true,
+        "safety_events": [
+          "sensor, telemetry or command timeout"
+        ],
+        "final_controller_state": "STOP",
+        "final_flight_mode": "OFFBOARD",
+        "final_vehicle_state": "landed_disarmed",
+        "perception": {
+          "mean_latency_s": 0.0,
+          "p95_latency_s": 0.0,
+          "effective_fps_wall": 3.7236733437838927,
+          "maximum_frame_age_wall_s": 16.385557928000708,
+          "dropped_frames": 0,
+          "state_transitions": 2,
+          "depth_evaluations": []
+        },
+        "depth_source": "gazebo_gt",
+        "supervisor_intervention_count": 0,
+        "collision_event_count": 0
+      },
+      "all_phase_minimum_clearance_m": 3.633965876763402,
+      "observed_navigation_realtime_factor": 0.24998260381269194,
+      "max_commanded_horizontal_m_s": 0.44999999999999996,
+      "ulog_max_horizontal_setpoint_m_s": 0.45000001788139343,
+      "post_trigger_max_applied_forward_m_s": 0.0,
+      "forward_states_after_trigger": 0,
+      "ulog_post_trigger_samples": 19,
+      "ulog_post_trigger_max_horizontal_setpoint_m_s": 0.0,
+      "state_entries": 3,
+      "ulog_groundtruth_peak_speed_m_s": 0.5655272006988525,
+      "ulog_groundtruth_last_navigation_second_max_speed_m_s": 0.015522535890340805,
+      "artifact_hashes": {
+        ".json": "baa91d3d4953bb714111f4848d17ff079d3e58e6a9fb2c43f3b094d7c216ea06",
+        ".ulg": "8ecf189aa587691eafd5578cedd0f2f53b8da4e7c9f3fe6da8c6353b7fed8155",
+        ".png": "579fa56b2450942c695bab686ca50afce8ea0f46672d5bc1ef9439511fc256a9"
+      }
+    }
+  },
+  "software_versions": {
+    "gazebo": "8.15.0",
+    "sensors": "8.3.0",
+    "transport": "13.7.0",
+    "msgs": "10.4.0"
+  },
+  "source_revisions": {
+    "da3": "3d835ec1a5802d64a8b8b15f817a1ab54809bfe4",
+    "metric3d": "eb5b6fac0dc155e4e52f576e304fbf11655ff339"
+  },
+  "native_reader_final_source_sha256": "9c714d03642a934050085f498b316cbb7829ff017d1e27070aff95e3a470184f",
+  "tests": {
+    "full_live_suite": {
+      "run": 147,
+      "passed": 147,
+      "skipped": 0,
+      "seconds": 41.871,
+      "log": "outputs/simulation/rgb_verification/all-tests-final.log"
+    },
+    "metric3d_neural_provider": {
+      "run": 1,
+      "passed": 1,
+      "seconds": 23.22,
+      "log": "outputs/simulation/rgb_verification/live-metric3d-provider-test.log"
+    },
+    "normal_suite": {
+      "run": 147,
+      "passed": 144,
+      "skipped": 3,
+      "seconds": 8.045,
+      "log": "outputs/simulation/rgb_verification/unit-tests-final.log"
+    }
+  },
+  "gui": {
+    "gazebo": "outputs/simulation/rgb_verification/verified_gazebo_gui.png",
+    "rgb_gt_preview": "outputs/simulation/rgb_verification/verified_live_rgb_preview.png",
+    "actual_neural_preview": "live_da3_preview.log: bounded actual DA3/RGB/GT preview returned 0; no flight commands"
+  },
+  "native_parent_cleanup": {
+    "native_child_exited_on_parent_death": true
+  },
+  "safety_limitations": [
+    "No DA3/Metric3D flight: stationary qualifications rejected",
+    "Initial GT attempt failed; fresh restart passed, exact initial heading cause not established",
+    "Inherited optional package conflicts remain; tested inference paths passed",
+    "Screen-recording load and physical Tello operations not tested"
+  ]
+}

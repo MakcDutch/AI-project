@@ -1,0 +1,52 @@
+{
+  "variant": "baseline",
+  "model": "fast504",
+  "eligible": [],
+  "audit": {
+    "windows": [
+      "development:no strict miss reduction",
+      "validation:no strict miss reduction"
+    ],
+    "adaptive": [
+      "development:no strict miss reduction",
+      "validation:no strict miss reduction"
+    ],
+    "components": [
+      "development:no strict miss reduction",
+      "validation:no strict miss reduction"
+    ],
+    "robust_min": [
+      "development:no strict miss reduction",
+      "validation:no strict miss reduction"
+    ],
+    "multiscale": [
+      "development:new false stops >2%",
+      "validation:no strict miss reduction",
+      "validation:new false stops >2%"
+    ],
+    "margin": [
+      "development:new false stops >2%",
+      "validation:no strict miss reduction",
+      "validation:new false stops >2%"
+    ],
+    "combined": [
+      "development:new false stops >2%",
+      "validation:no strict miss reduction",
+      "validation:new false stops >2%"
+    ],
+    "without_multiscale": [
+      "development:new false stops >2%",
+      "validation:no strict miss reduction",
+      "validation:new false stops >2%"
+    ],
+    "without_margin": [
+      "development:new false stops >2%",
+      "validation:no strict miss reduction",
+      "validation:new false stops >2%"
+    ]
+  },
+  "protocol_sha256": "d1bb43eee4c06eab4a6b9ecb99b6b67a4eb66aa38c3d3d758af7fe3987ba27c6",
+  "validation_sha256": "9f899c62e478c6cb9c4b496a6d513c0b773a10ead140562e36f1d6deaa907c89",
+  "test_opened": false,
+  "flight_qualified": false
+}

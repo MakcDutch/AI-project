@@ -1,0 +1,16 @@
+{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 2478,
+            "height": 1516,
+            "avg_frame_rate": "30/1",
+            "nb_frames": "3244"
+        }
+    ],
+    "format": {
+        "duration": "108.133333"
+    }
+}

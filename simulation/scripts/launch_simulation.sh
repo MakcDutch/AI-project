@@ -34,9 +34,9 @@ cleanup() {
 }
 trap cleanup EXIT INT TERM
 if [[ -n "$HEADLESS" ]]; then
-  setsid gz sim -s -r --headless-rendering "$PROJECT_ROOT/simulation/worlds/obstacle_world.sdf" &
+  setsid gz sim -s -r --headless-rendering "${AI_PROJECT_GZ_WORLD_FILE:-$PROJECT_ROOT/simulation/worlds/obstacle_world.sdf}" &
 else
-  setsid gz sim -r "$PROJECT_ROOT/simulation/worlds/obstacle_world.sdf" &
+  setsid gz sim -r "${AI_PROJECT_GZ_WORLD_FILE:-$PROJECT_ROOT/simulation/worlds/obstacle_world.sdf}" &
 fi
 GZ_JOB=$!
 cd "$PX4_ROOT"
