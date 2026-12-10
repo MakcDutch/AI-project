@@ -1,0 +1,103 @@
+{
+  "camera": "DJI Tello",
+  "size": [
+    960,
+    720
+  ],
+  "K": [
+    [
+      925.574096251904,
+      0.0,
+      489.9310137852574
+    ],
+    [
+      0.0,
+      925.2507524753407,
+      343.17278970050387
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dist": [
+    -0.01425470784532538,
+    0.05998069624699118,
+    -0.0008312414025138307,
+    0.0008183024235705152,
+    0.0
+  ],
+  "rms": 0.14364549066965873,
+  "pattern": [
+    9,
+    6
+  ],
+  "square_mm": 33.0,
+  "fov_deg": [
+    54.82,
+    42.52
+  ],
+  "per_view_rms": {
+    "calib_001.jpg": 0.08,
+    "calib_002.jpg": 0.0926,
+    "calib_003.jpg": 0.119,
+    "calib_004.jpg": 0.0749,
+    "calib_005.jpg": 0.0833,
+    "calib_006.jpg": 0.0815,
+    "calib_007.jpg": 0.114,
+    "calib_008.jpg": 0.1239,
+    "calib_009.jpg": 0.1261,
+    "calib_010.jpg": 0.1003,
+    "calib_011.jpg": 0.1139,
+    "calib_012.jpg": 0.1139,
+    "calib_013.jpg": 0.1224,
+    "calib_014.jpg": 0.1608,
+    "calib_015.jpg": 0.1467,
+    "calib_016.jpg": 0.0913,
+    "calib_017.jpg": 0.0842,
+    "calib_019.jpg": 0.0812,
+    "calib_020.jpg": 0.1243,
+    "calib_021.jpg": 0.1218,
+    "calib_022.jpg": 0.2504,
+    "calib_023.jpg": 0.1856,
+    "calib_024.jpg": 0.1916,
+    "calib_025.jpg": 0.1944,
+    "calib_026.jpg": 0.1844,
+    "calib_027.jpg": 0.2093,
+    "calib_028.jpg": 0.2634,
+    "calib_029.jpg": 0.1149,
+    "calib_030.jpg": 0.152
+  },
+  "images": [
+    "calib_001.jpg",
+    "calib_002.jpg",
+    "calib_003.jpg",
+    "calib_004.jpg",
+    "calib_005.jpg",
+    "calib_006.jpg",
+    "calib_007.jpg",
+    "calib_008.jpg",
+    "calib_009.jpg",
+    "calib_010.jpg",
+    "calib_011.jpg",
+    "calib_012.jpg",
+    "calib_013.jpg",
+    "calib_014.jpg",
+    "calib_015.jpg",
+    "calib_016.jpg",
+    "calib_017.jpg",
+    "calib_019.jpg",
+    "calib_020.jpg",
+    "calib_021.jpg",
+    "calib_022.jpg",
+    "calib_023.jpg",
+    "calib_024.jpg",
+    "calib_025.jpg",
+    "calib_026.jpg",
+    "calib_027.jpg",
+    "calib_028.jpg",
+    "calib_029.jpg",
+    "calib_030.jpg"
+  ]
+}

@@ -1,15 +1,34 @@
+"""Калібрування камери за знімками шахівниці.
+
+Телефон (як у жовтні, значення за замовчуванням):
+    python src/calibration/calibrate.py
+Tello:
+    python src/calibration/calibrate.py --images data/tello/calibration \
+        --out results/calib_tello_960.json --camera "DJI Tello"
+"""
+import argparse
 import glob
 import json
+import math
 import os
 
 import cv2
 import numpy as np
 
-IMG_DIR = "data/calibration/from_camera_check"
-PATTERN = (7, 7)
-SQUARE_MM = 52.0
-LONG_SIDE = 960
-OUT_JSON = "results/calib_iphone_960.json"
+ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+ap.add_argument("--images", default="data/calibration/from_camera_check", help="тека зі знімками шахівниці")
+ap.add_argument("--out", default="results/calib_iphone_960.json", help="куди зберегти JSON")
+ap.add_argument("--camera", default="smartphone (iPhone)", help="назва камери для JSON")
+ap.add_argument("--pattern", default="7x7", help="внутрішні кути шахівниці, напр. 7x7")
+ap.add_argument("--square-mm", type=float, default=52.0, help="розмір клітинки, мм")
+ap.add_argument("--long-side", type=int, default=960, help="до якого довгого боку масштабувати")
+args = ap.parse_args()
+
+IMG_DIR = args.images
+PATTERN = tuple(int(x) for x in args.pattern.lower().split("x"))
+SQUARE_MM = args.square_mm
+LONG_SIDE = args.long_side
+OUT_JSON = args.out
 
 objp = np.zeros((PATTERN[0] * PATTERN[1], 3), np.float32)
 objp[:, :2] = np.mgrid[0:PATTERN[0], 0:PATTERN[1]].T.reshape(-1, 2) * SQUARE_MM
@@ -57,8 +76,22 @@ print("distortion:", np.round(dist.ravel(), 4))
 print(f"reprojection RMS: {rms:.3f} px; through photos: average {errs.mean():.3f}, "
       f"The worst {errs.max():.3f} ({used[int(np.argmax(errs))]})")
 
-os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
+med = float(np.median(errs))
+bad = [(n, e) for n, e in zip(used, errs) if e > max(2 * med, 0.5)]
+if bad:
+    print("Знімки з помилкою > 2× медіани (можна прибрати й перекалібрувати):")
+    for n, e in sorted(bad, key=lambda t: -t[1]):
+        print(f"  {n}: {e:.3f} px")
+
+hfov = math.degrees(2 * math.atan(size[0] / (2 * K[0, 0])))
+vfov = math.degrees(2 * math.atan(size[1] / (2 * K[1, 1])))
+print(f"поле зору: {hfov:.1f}° по горизонталі, {vfov:.1f}° по вертикалі")
+
+os.makedirs(os.path.dirname(OUT_JSON) or ".", exist_ok=True)
 with open(OUT_JSON, "w") as f:
-    json.dump({"size": size, "K": K.tolist(), "dist": dist.ravel().tolist(),
-               "rms": rms, "images": used}, f, indent=2)
+    json.dump({"camera": args.camera, "size": size, "K": K.tolist(), "dist": dist.ravel().tolist(),
+               "rms": rms, "pattern": list(PATTERN), "square_mm": SQUARE_MM,
+               "fov_deg": [round(hfov, 2), round(vfov, 2)],
+               "per_view_rms": {n: round(float(e), 4) for n, e in zip(used, errs)},
+               "images": used}, f, indent=2, ensure_ascii=False)
 print("Saved:", OUT_JSON)

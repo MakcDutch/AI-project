@@ -1,3 +1,13 @@
+"""Ground truth для стіни з маркерами: відновлення геометрії (bundle adjustment)
++ масштаб із вимірів лінійкою між маркерами.
+
+Телефон (жовтень, значення за замовчуванням):
+    python src/validation/ground_truth.py
+Tello:
+    python src/validation/ground_truth.py --dir data/tello/val_frames \
+        --calib results/calib_tello_960.json --ruler 1-4:84,5-8:84,1-5:37
+"""
+import argparse
 import csv
 import json
 from pathlib import Path
@@ -7,13 +17,21 @@ import numpy as np
 from scipy.optimize import least_squares
 
 ROOT = Path(__file__).resolve().parents[2]
-VAL_DIR = ROOT / "data" / "validation"
-CALIB_JSON = ROOT / "results" / "calib_iphone_960.json"
+_ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+_ap.add_argument("--dir", default="data/validation", help="тека з markers.csv і frames.csv")
+_ap.add_argument("--calib", default="results/calib_iphone_960.json")
+_ap.add_argument("--ruler", default="1-4:102,5-8:98,1-5:52",
+                 help="відстані між маркерами лінійкою, см: 'a-b:см,...'")
+_args = _ap.parse_args()
+
+VAL_DIR = ROOT / _args.dir
+CALIB_JSON = ROOT / _args.calib
 MARKERS_CSV = VAL_DIR / "markers.csv"
 FRAMES_CSV = VAL_DIR / "frames.csv"
 OUT_CSV = VAL_DIR / "gt_points.csv"
 
-RULER_CM = {(1, 4): 102, (5, 8): 98, (1, 5): 52}
+RULER_CM = {tuple(int(v) for v in k.split("-")): float(cm)
+            for k, cm in (item.split(":") for item in _args.ruler.split(","))}
 
 USE_DISTORTION = False
 RESID_WARN_PX = 4.0
@@ -34,7 +52,7 @@ def load_tape():
     if FRAMES_CSV.exists():
         with open(FRAMES_CSV, newline="") as f:
             for r in csv.DictReader(f):
-                tape[r["image"]] = float(r["z_wall_m"])
+                tape[r["image"]] = float(r.get("z_wall_m") or r["distance_m"])
     return tape
 
 

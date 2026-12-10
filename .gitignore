@@ -17,3 +17,8 @@ outputs/simulation/*
 !outputs/simulation/*.json
 
 .venv-simulation/
+
+# Tello: сирі відео не комітимо
+data/tello/approach/*.avi
+# карти глибини Tello важкі (~1 МБ кожна) — лише локально
+results/tello_depth/*.npz
