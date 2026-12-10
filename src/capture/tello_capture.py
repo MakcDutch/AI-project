@@ -318,7 +318,7 @@ def run_video(link, out, name, marks):
     while True:
         # у режимі черги забираємо всі декодовані кадри, щоб індекси збігалися
         got = False
-        while True:
+        for _ in range(240):  # запобіжник: не застрягти, якщо кадри не закінчуються
             f = link.reader.frame
             if f is None:
                 break
@@ -392,7 +392,7 @@ def main():
                     help="calib: внутрішні кути шахівниці (друкована A4 — 9x6, дошка Яреми — 7x7)")
     ap.add_argument("--shots", help="photo: CSV зі списком кадрів (label,distance_m,target,height_m,note)")
     ap.add_argument("--name", default="approach_01", help="video: назва запису")
-    ap.add_argument("--marks", default="3.0,2.5,2.0,1.75,1.5,1.25,1.0,0.75,0.5",
+    ap.add_argument("--marks", default="3.5,3.0,2.5,2.0,1.75,1.5,1.25,1.0,0.75,0.5",
                     help="video: відстані позначок на підлозі по черзі, м")
     args = ap.parse_args()
 
