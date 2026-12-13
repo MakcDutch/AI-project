@@ -1,9 +1,8 @@
 """Моделі глибини на відео підльотів Tello -> пакети для replay-стенда.
 
 Для кожного запису з data/tello/approach:
-  1. проріджує відео (кожен N-й кадр, за замовчуванням 3, тобто ~10 кадрів/с),
-     бо повний float32-пакет на 30 кадрах/с важить гігабайти, а DA3 однаково
-     встигає лише ~6 кадрів/с;
+  1. проріджує відео (кожен N-й кадр, за замовчуванням 10, тобто ~3 кадри/с, плюс усі кадри з мітками),
+     бо кожен кадр пакета — 2.7 МБ float32, а камеру котили повільно (~6 см/с);
   2. проганяє обрані моделі (обгортки src/depth_models) на кожному кадрі;
   3. зберігає пакет у форматі v1 з docs/software/TEAM_INTEGRATION_HANDOFF.md
      через PredictionExporter Марка;
@@ -87,9 +86,12 @@ def decimate(src_dir, name, dst, every):
     if out_video.exists() and out_times.exists():
         return out_video, out_times
     dst.mkdir(parents=True, exist_ok=True)
+    marks = src_dir / f"{name}_marks.csv"
+    # кадри з мітками (точна відстань) зберігаємо завжди, незалежно від проріджування
+    mark_frames = {int(r["frame_index"]) for r in read_csv(marks)} if marks.exists() else set()
     writer, kept = None, []
     for frame in VideoReader(video, times):
-        if frame.index % every:
+        if frame.index % every and frame.index not in mark_frames:
             continue
         bgr = cv2.cvtColor(frame.rgb, cv2.COLOR_RGB2BGR)
         if writer is None:
@@ -109,7 +111,6 @@ def decimate(src_dir, name, dst, every):
         w = csv.writer(f)
         w.writerow(["frame_index", "source_frame_index", "timestamp_s"])
         w.writerows((i, s, f"{t:.4f}") for i, (s, t) in enumerate(kept))
-    marks = src_dir / f"{name}_marks.csv"
     if marks.exists():
         shutil.copyfile(marks, dst / "marks.csv")
     meta = src_dir / f"{name}_meta.json"
@@ -124,7 +125,8 @@ def main():
     ap.add_argument("--videos", default="data/tello/approach")
     ap.add_argument("--names", default="", help="через кому; за замовчуванням усі записи в --videos")
     ap.add_argument("--models", default="da3,metric3d")
-    ap.add_argument("--every", type=int, default=3, help="брати кожен N-й кадр")
+    ap.add_argument("--every", type=int, default=10,
+                    help="брати кожен N-й кадр (кадри з мітками беруться завжди)")
     ap.add_argument("--calib", default="results/calib_tello_960.json")
     ap.add_argument("--out", default="outputs/tello_handoff")
     ap.add_argument("--device", default=None)
