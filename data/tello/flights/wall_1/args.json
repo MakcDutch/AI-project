@@ -1,0 +1,11 @@
+{
+  "dry_run": false,
+  "step_cm": 20,
+  "speed_cms": 20,
+  "max_forward_m": 2.5,
+  "max_flight_s": 90.0,
+  "config": "src/eval/configs/tello_replay_1.8_roi.json",
+  "calib": "results/calib_tello_960.json",
+  "device": null,
+  "name": "wall_1"
+}

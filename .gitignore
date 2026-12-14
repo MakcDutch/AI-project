@@ -22,3 +22,6 @@ outputs/simulation/*
 data/tello/approach/*.avi
 # карти глибини Tello важкі (~1 МБ кожна) — лише локально
 results/tello_depth/*.npz
+
+# записи польотів (відео великі; журнали і args комітимо)
+data/tello/flights/*/flight.avi
